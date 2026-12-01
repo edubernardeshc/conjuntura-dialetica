@@ -6,208 +6,635 @@
   },
   "avisos_execucao": [
     "Busca na web sem cota (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite.",
-    "Sem cota na hora da chamada (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash.",
+    "Sem cota na hora da chamada (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash.",
     "Causa provável: limites do plano gratuito da API do Gemini (modelos Pro e busca na web costumam exigir o plano pago).",
-    "A verificação independente na web não funcionou em nenhum fato: todos os itens ficam 'não verificados'."
+    "A verificação independente na web não funcionou em nenhum fato: todos os itens ficam 'não verificados'.",
+    "O modelo de análise principal ('gemini-3.8-flash') não respondeu; foram usados: gemini-3.7-flash, gemini-3.5-flash-lite."
   ],
-  "manchete_do_dia": "Tensões geopolíticas, disputas territoriais e securitização militar reconfiguram o cenário internacional",
-  "resumo_executivo": "O cenário internacional registra intensa securitização e alinhamentos estratégicos. Na Europa, destacam-se a vitória da oposição na Espanha, o impasse orçamentário na UE, o fechamento de fronteiras na Estônia e parcerias bélicas. No Oriente Médio, Israel autoriza força internacional condicional em Gaza e o Paquistão envia tropas à Arábia Saudita. Na Ásia, China e Coreia do Norte coordenam-se frente a sanções. Multilateralmente, o Tribunal do Mar rejeita pedido da Argentina sobre as Malvinas e o TPI processa Duterte.",
+  "manchete_do_dia": "Tensões geopolíticas e reconfigurações econômicas marcam o cenário global",
+  "resumo_executivo": "A análise materialista das relações internacionais destaca o alinhamento estratégico entre Coreia do Norte e Pequim, o choque entre acumulação corporativa e segurança nacional nos EUA com o caso Nvidia, a militarização do flanco oriental europeu e o rearmamento na UE. No Oriente Médio, persistem crises humanitárias e o sufocamento operacional em Gaza e no Líbano. Na América do Sul e na Europa, verificam-se limites do direito internacional e guinadas políticas à direita.",
   "itens": [
     {
-      "regiao": "Europa",
-      "titulo": "Vitória da oposição conservadora e extrema-direita nas eleições espanholas",
+      "regiao": "Ásia",
+      "titulo": "Visita de Estado de Kim Jong Un a Pequim consolida alinhamento estratégico e interdependência econômica",
       "paises_iso3": [
-        "ESP"
+        "PRK",
+        "CHN"
       ],
       "fontes_ids": [
-        "N004",
-        "N007",
-        "N011",
-        "N012",
+        "N015",
         "N028",
-        "N031",
-        "N044",
-        "N050",
-        "N055",
-        "N056"
+        "N046",
+        "N054",
+        "N059"
       ],
       "fatos_verificaveis": [
-        "O Partido Popular (PP) e o Vox conquistaram maioria parlamentar conjunta nas eleições gerais antecipadas na Espanha, segundo a France 24 e Al Jazeera.",
-        "O primeiro-ministro Pedro Sánchez reconheceu a derrota eleitoral após a convocação de eleições precipitada pela rejeição de decretos de emergência habitacional e protestos populares, conforme noticiado pela DW e NPR.",
-        "O partido Vox obteve 52 assentos parlamentares, configurando-se como potencial parceiro em uma coalizão com o PP, segundo a Al Jazeera."
+        "O líder norte-coreano Kim Jong Un realiza sua primeira visita de Estado a Pequim para se encontrar com o presidente chinês Xi Jinping, segundo informações divulgadas pela mídia estatal de ambos os países e reproduzidas pela imprensa internacional.",
+        "O trem blindado de Kim cruzou a cidade fronteiriça chinesa de Dandong em direção à Estação Ferroviária de Pequim, de acordo com despachos de agências citados pela BBC e DW.",
+        "Fontes especializadas e agências de inteligência citadas pela imprensa reportam que a China responde pela quase totalidade do comércio exterior norte-coreano (estimado entre 90% e 98%), servindo de suporte econômico vital diante das sanções internacionais."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "Veículos públicos ocidentais (DW, France 24, NPR) enfatizam a crise habitacional, o custo de vida e os impactos da guinada política nas políticas de imigração e defesa europeias. A Al Jazeera foca na votação obtida pelo Vox e no término de oito anos de gestão socialista.",
-      "citacao": "sad day for Spain",
-      "citacao_fonte_id": "N011",
-      "contexto_historico": "O regime político espanhol estabelecido após 1978 alternou predominantemente PP e PSOE. A partir da crise financeira de 2008 e das políticas de austeridade, o parlamento fragmentou-se em novos blocos, levando Sánchez a governar desde 2018 via coalizões minoritárias dependentes de legendas à esquerda e de partidos regionalistas.",
-      "relacoes_de_trabalho": "O desgaste eleitoral da social-democracia vincula-se à pressão sobre a renda real provocada pela crise imobiliária e inflação. A plataforma do Vox defende restrições adicionais à imigração e prioridade para nacionais em habitação subsidiada, afetando a regulação da força de trabalho imigrante.",
+      "enquadramentos_comparados": "A mídia pública ocidental (BBC, DW, NPR, France 24) enquadra a visita sob a ótica diplomático-comportamental, destacando a dependência comercial e energética de Pyongyang em relação a Pequim e especulando se a China atuará como intermediária ou usará a Coreia do Norte como alavanca de barganha diante de Washington.",
+      "citacao": "China has long been North Korea's main diplomatic backer and economic pipeline",
+      "citacao_fonte_id": "N054",
+      "contexto_historico": "As relações bilaterais remontam à intervenção militar chinesa na Guerra da Coreia (1950-1953). Após oscilações e distanciamentos provocados pela aprovação de resoluções de sanções da ONU por Pequim em 2016 e 2017, os dois governos retomaram cúpulas de alto nível, articulando a dependência comercial norte-coreana com a manutenção de um Estado tampão estratégico no Leste Asiático.",
+      "relacoes_de_trabalho": "O isolamento internacional imposto por sanções condiciona a economia norte-coreana a uma inserção subordinada junto ao mercado chinês, com reflexos materiais diretos sobre a força de trabalho local e a estrutura de comércio fronteiriço.",
       "referencial": [
         {
-          "ficha_id": "T010",
-          "conceito": "As ideias da classe dominante",
-          "autor": "Karl Marx e Friedrich Engels",
-          "obra": "A Ideologia Alemã",
-          "ano": 1846,
-          "secao": "Parte I (Feuerbach), seção B, 'Classe dominante e ideias dominantes'",
-          "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
-          "trecho": "The ideas of the ruling class are in every epoch the ruling ideas",
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
           "idioma": "en",
-          "como_se_aplica": "O conceito permite analisar como discursos chauvinistas e anti-imigração operam no debate político para redirecionar o descontentamento derivado da crise econômica e habitacional."
+          "como_se_aplica": "O conceito auxilia na compreensão de como as disputas de poder entre grandes potências no Leste Asiático e os regimes de sanções moldam a aliança estratégica e a dependência regional de países periféricos."
         }
       ],
-      "contradicao_principal": "A tensão entre o encarecimento das condições materiais de reprodução da classe trabalhadora (moradia e custo de vida) e as exigências de rentabilidade do setor imobiliário e financeiro.",
-      "analise_materialista": "A derrota da coalizão socialista ilustra as contradições enfrentadas por gestões reformistas em administrar a crise imobiliária e a alta do custo de vida sem desarticular as bases de valorização do capital imobiliário. Embora a economia tenha registrado crescimento do PIB, a incapacidade de garantir acesso à moradia gerou mobilização popular e desgaste eleitoral. A leitura materialista sugere que partidos conservadores e de extrema-direita canalizam o mal-estar social resultante de restrições materiais mediante pautas chauvinistas e restrições migratórias, preservando intactas as estruturas de propriedade e acumulação.",
-      "explicacoes_alternativas": "Análises de perfil liberal-institucional atribuem a derrota a erros de cálculo político de Sánchez na convocação das eleições e ao desgaste de oito anos contínuos no Executivo sob forte polarização.",
+      "contradicao_principal": "A tensão entre os imperativos de segurança e soberania norte-coreanos, assegurados pelo desenvolvimento de armamentos, e o estrangulamento material decorrente do cerco econômico e das sanções internacionais.",
+      "analise_materialista": "A leitura materialista sugere que a visita de Estado de Kim Jong Un reflete a necessidade objetiva de reprodução econômica da Coreia do Norte, cujo comércio exterior depende estruturalmente da fronteira chinesa frente ao embargo liderado pelos EUA. Para o Estado chinês, a manutenção da estabilidade política e das trocas materiais com Pyongyang atua como anteparo contra o avanço da presença militar e das alianças ocidentais na península coreana. Ao invés de interpretar o encontro como mero jogo tático individual entre líderes, a análise materialista evidencia que a cooperação bilateral responde a determinações concretas de segurança territorial e circulação de mercadorias em uma periferia sob prolongado cerco militar e econômico.",
+      "explicacoes_alternativas": "Análises de relações internacionais de matriz liberal interpretam a viagem predominantemente como um cálculo tático de Pequim para obter trunfos de barganha diplomática pessoal antes de reuniões multilaterais com os Estados Unidos.",
       "hipoteses": [
-        "A eventual coalizão entre PP e Vox poderá direcionar políticas públicas para desregulamentação do setor habitacional e endurecimento no controle de fluxos migratórios.",
-        "Poderá ocorrer alinhamento mais explícito aos aumentos de gastos militares demandados pela OTAN."
+        "A consolidação de infraestruturas de transporte fronteiriço, como a recém-aberta ponte sobre o rio Yalu, visa estabilizar e ampliar canais comerciais bilaterais menos vulneráveis ao monitoramento ocidental."
       ],
-      "limites_da_evidencia": "Os despachos não definem os termos nem a confirmação final do acordo formal de governo entre PP e Vox.",
-      "confianca": "média",
+      "limites_da_evidencia": "Os compromissos materiais específicos e eventuais acordos econômicos ou militares firmados a portas fechadas entre as delegações não foram detalhados nas declarações oficiais disponíveis.",
+      "confianca": "baixa",
       "revisao_notas": [
-        "Ajustada a redação para manter precisão factual estrita com base nos relatos da DW, NPR e Al Jazeera.",
-        "Confirmada a compatibilidade do indicador de desemprego oficial e do referencial conceitual.",
-        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+        "Rebaixada a confiança de alta para média pela dependência exclusiva de fontes de um único campo (mídia pública ocidental) e ausência de verificação web independente.",
+        "Status de checagem alterado para não verificado conforme a regra 10 pela falta de verificação web e de fontes de campos distintos.",
+        "Ajustada a redação da análise materialista para tom analítico e probabilístico, evitando generalizações teleológicas."
       ],
       "fontes": [
         {
-          "id": "N004",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
-          "publicado": "2026-11-30",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss"
-        },
-        {
-          "id": "N007",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Spain’s far-right Vox leader celebrates Sanchez defeat",
-          "publicado": "2026-11-30",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss"
-        },
-        {
-          "id": "N011",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Pedro Sanchez concedes defeat in Spanish election",
-          "publicado": "2026-11-29",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss"
-        },
-        {
-          "id": "N012",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Spain’s conservative People’s Party celebrates election victory",
-          "publicado": "2026-11-29",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss"
+          "id": "N015",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+          "publicado": "2026-12-01",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "N028",
           "nome": "France 24",
           "campo": "Mídia pública ocidental (França)",
           "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "Spain’s right hails ‘sweeping change’ as Sanchez’s eight-year rule ends",
-          "publicado": "2026-11-30",
-          "url": "https://www.france24.com/en/europe/20261130-spain-snap-election-right-wing-win-pedro-sanchez"
+          "titulo_original": "'Status and an economic lifeline': North Korea's Kim meets Xi on China state visit",
+          "publicado": "2026-12-01",
+          "url": "https://www.france24.com/en/video/20261201-status-and-an-economic-lifeline-north-korea-s-kim-meets-xi-on-china-state-visit"
         },
         {
-          "id": "N031",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "Spain's Sanchez finally runs out of political lives as latest gamble fails to pay off",
-          "publicado": "2026-11-30",
-          "url": "https://www.france24.com/en/europe/20261130-spain-sanchez-finally-runs-out-of-political-lives-latest-gamble-fails-pay-off"
-        },
-        {
-          "id": "N044",
+          "id": "N046",
           "nome": "Deutsche Welle",
           "campo": "Mídia pública ocidental (Alemanha)",
           "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
-          "titulo_original": "As Spain votes, what could change for Europe?",
-          "publicado": "2026-11-28",
-          "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-xml-mrss"
+          "titulo_original": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
+          "publicado": "2026-11-30",
+          "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-world-4025-xml-mrss"
         },
         {
-          "id": "N050",
+          "id": "N054",
           "nome": "NPR World",
           "campo": "Mídia pública ocidental (EUA)",
           "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "Spain's conservative party wins, but will need far-right to govern",
-          "publicado": "2026-11-29",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives"
+          "titulo_original": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+          "publicado": "2026-12-01",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
         },
         {
-          "id": "N055",
+          "id": "N059",
           "nome": "NPR World",
           "campo": "Mídia pública ocidental (EUA)",
           "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "Spaniards vote in contentious election that could see far-right gains",
-          "publicado": "2026-11-29",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
-        },
-        {
-          "id": "N056",
-          "nome": "NPR World",
-          "campo": "Mídia pública ocidental (EUA)",
-          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "Why Spain's upcoming election matters to the world",
-          "publicado": "2026-11-28",
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world"
+          "titulo_original": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+          "publicado": "2026-11-30",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
         }
       ],
       "cobertura": {
         "fontes": 4,
-        "artigos": 10,
+        "artigos": 5,
         "campos": 4
       },
       "citacao_verificada": true,
       "dados": [
         {
-          "pais_iso3": "ESP",
-          "pais": "Spain",
-          "indicador": "SL.UEM.TOTL.ZS",
-          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
-          "valor": 10.376,
+          "pais_iso3": "CHN",
+          "pais": "China",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 37.9563878652312,
           "ano": "2025",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Indica a taxa de desemprego que pressiona as condições materiais e de vida da força de trabalho no país."
+          "por_que_importa": "Indica a relevância das trocas comerciais externas na composição econômica chinesa, base material de sua capacidade de sustentação comercial a parceiros vizinhos."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América do Norte",
+      "titulo": "CEO da Nvidia depõe no Congresso dos EUA em meio a tensões sobre segurança nacional e controle tecnológico",
+      "paises_iso3": [
+        "USA",
+        "CHN"
+      ],
+      "fontes_ids": [
+        "N008",
+        "N017",
+        "N027"
+      ],
+      "fatos_verificaveis": [
+        "O CEO da Nvidia, Jensen Huang, foi convocado para depor perante comitês do Congresso dos EUA, incluindo sessões a portas fechadas na Câmara e audiência pública no Senado, segundo apurado por Al Jazeera e BBC.",
+        "Os questionamentos de parlamentares concentram-se no cumprimento de controles de exportação de semicondutores para inteligência artificial e em investigações sobre possível desvio de chips para entidades chinesas.",
+        "A capitalização de mercado da Nvidia registrou fortes oscilações associadas aos desdobramentos corporativos e à intervenção do Executivo norte-americano em favor da recondução de Huang à liderança da empresa."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "Enquanto os veículos ocidentais (BBC, France 24) enfatizam os aspectos dramáticos do escândalo corporativo pessoal e os potenciais riscos à segurança nacional, a Al Jazeera dá maior destaque aos laços financeiros entre o Executivo norte-americano e o capital tecnológico, além da centralidade dos chips na rivalidade geopolítica.",
+      "citacao": "We remain committed to getting answers on the mass smuggling of NVIDIA products",
+      "citacao_fonte_id": "N008",
+      "contexto_historico": "Com o avanço das tecnologias de inteligência artificial, semicondutores de alto desempenho tornaram-se componentes estratégicos de infraestrutura econômica e militar. No quadro da disputa tecnológica entre Washington e Pequim, o governo dos EUA implementou sucessivas rodadas de barreiras à exportação e listas restritivas para conter a indústria chinesa de tecnologia avançada.",
+      "relacoes_de_trabalho": "A centralização do controle técnico, design e propriedade intelectual nas grandes corporações norte-americanas de tecnologia condiciona o trabalho de engenharia e desenvolvimento de software às diretrizes regulatórias e de segurança emanadas do aparelho de Estado.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "O conceito permite examinar a disputa pelo controle monopolista de tecnologias de ponta e como os aparatos estatais intervêm diretamente para preservar vantagens tecnológicas estratégicas no mercado mundial."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a tendência do capital monopolista à realização global de valor em mercados altamente lucrativos e as barreiras restritivas de segurança nacional impostas pelo Estado de origem.",
+      "analise_materialista": "A leitura materialista sugere que a intimação do dirigente da Nvidia reflete o choque entre a dinâmica privada de acumulação corporativa e os imperativos geopolíticos do Estado capitalista. Por um lado, o capital tecnológico visa maximizar seus lucros globais comercializando semicondutores em mercados de alta demanda como a China; por outro, o Estado norte-americano mobiliza restrições alfandegárias, auditorias e coerção institucional para assegurar que as forças produtivas de ponta permaneçam sob seu monopólio estratégico. A intervenção de figuras do Executivo evidencia como a reprodução do setor corporativo de semicondutores depende visceralmente da tutela regulatória e política estatal, desfazendo narrativas liberais sobre a autonomia estrita do mercado frente aos interesses geopolíticos de classe.",
+      "explicacoes_alternativas": "Enquadramentos institucionais interpretam as audiências parlamentares como mero exercício de conformidade jurídica, governança corporativa e checagem de conduta ética individual de executivos no cumprimento de leis de segurança.",
+      "hipoteses": [
+        "O escrutínio congressual sobre a Nvidia pode resultar em exigências mais rigorosas de rastreamento de cadeia de suprimentos e compliance, elevando os custos de distribuição de chips no mercado externo."
+      ],
+      "limites_da_evidencia": "Informações de inteligência e detalhes das investigações confidenciais sobre a intermediação de compras de chips por empresas terceiras continuam sob segredo oficial de Estado.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Rebaixada a confiança de alta para média em decorrência da ausência de verificação web independente e do caráter sigiloso de investigações de segurança citadas.",
+        "Status de checagem classificado como não verificado conforme a regra 10 (ausência de <verificacao_web>).",
+        "Adequada a aplicação do referencial teórico para afastar qualquer atribuição de opinião atual ao autor clássico, mantendo o conceito como instrumento analítico.",
+        "Revisadas as camadas de análise materialista e relações de trabalho para limitar afirmações a fatos rastreáveis nos textos."
+      ],
+      "fontes": [
+        {
+          "id": "N008",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
+          "publicado": "2026-12-01",
+          "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss"
+        },
+        {
+          "id": "N017",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+          "publicado": "2026-12-01",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N027",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Nvidia's Jensen Huang to appear for questioning on Capitol Hill",
+          "publicado": "2026-12-01",
+          "url": "https://www.france24.com/en/video/20261201-nvidia-s-jensen-huang-to-appear-for-questioning-on-capitol-hill"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 3,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "USA",
+          "pais": "United States",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 30769700000000,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Ilustra a escala da base econômica dos Estados Unidos, na qual se apoia o peso do mercado financeiro e a estrutura regulatória de seus monopólios tecnológicos."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Estônia fecha postos de fronteira com a Rússia sob alegações de segurança e sabotagem",
+      "paises_iso3": [
+        "EST",
+        "RUS"
+      ],
+      "fontes_ids": [
+        "N005",
+        "N022",
+        "N030",
+        "N035"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a Al Jazeera e a BBC, a Estônia fechou seus postos de fronteira terrestre e de pedestres com a Rússia por pelo menos seis meses.",
+        "Segundo o ministro do Interior estoniano, Igor Taro, citado pela Al Jazeera, a medida busca tornar o ambiente inamistoso para os serviços de inteligência russos.",
+        "A porta-voz do Ministério das Relações Exteriores da Rússia, Maria Zakharova, declarou à BBC que Moscou retalhará com medidas políticas e diplomáticas.",
+        "Segundo a BBC, autoridades estonianas atribuíram o gatilho da decisão a uma tentativa de ataque incendiário contra a empresa de defesa Threod Systems."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia ocidental e financiada pelo Catar enquadram o fechamento como resposta defensiva e assimétrica legítima contra a agressão e espionagem russas. O governo russo classifica a medida como uma tentativa de erguer uma nova Cortina de Ferro, prometendo retaliação diplomática.",
+      "citacao": "The decision is both ‘a protective measure and an asymmetric response’",
+      "citacao_fonte_id": "N005",
+      "contexto_historico": "Desde a dissolução da União Soviética em 1991 e a restauração da independência dos Estados bálticos, as relações entre Estônia e Rússia mantêm-se tensas. A Estônia integrou a OTAN e a União Europeia em 2004. O conflito na Ucrânia a partir de 2022 acelerou o desmantelamento de rotas comerciais, tráfego de vistos e conexões terrestres transfronteiriças na região báltica.",
+      "relacoes_de_trabalho": "Trabalhadores russófonos e famílias binacionais na região de Narva enfrentam o desmantelamento de suas condições de mobilidade, forçados a escolhas abruptas entre abandonar empregos na Estônia ou perder o contato com familiares idosos do lado russo.",
+      "referencial": [
+        {
+          "ficha_id": "T007",
+          "conceito": "O ser social determina a consciência",
+          "autor": "Karl Marx",
+          "obra": "Prefácio à Contribuição à Crítica da Economia Política",
+          "ano": 1859,
+          "secao": "Prefácio",
+          "url": "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm",
+          "trecho": "It is not the consciousness of men that determines their existence",
+          "idioma": "en",
+          "como_se_aplica": "Os discursos oficiais dos governos estoniano e russo refletem posições materiais de seus respectivos blocos em disputa."
+        }
+      ],
+      "contradicao_principal": "Contradição entre a necessidade de segurança militar e consolidação geopolítica euro-atlântica do Estado estoniano e a interdependência social e econômica histórica das populações russófonas na fronteira.",
+      "analise_materialista": "O fechamento da fronteira reflete a militarização crescente do flanco oriental. A leitura materialista sugere que o Estado estoniano, atuando como fronteira da integração ocidental, subordina laços econômicos e familiares locais às exigências da confrontação com a Rússia. A interrupção das vias de trânsito desorganiza redes de subsistência de comunidades de trabalhadores russófonos, priorizando a coesão ideológica e de segurança do bloco.",
+      "explicacoes_alternativas": "A leitura institucionalista sustenta que o fechamento é uma medida estritamente defensiva e necessária de proteção contra espionagem e sabotagem estatais estrangeiras em defesa da soberania nacional.",
+      "hipoteses": [
+        "O fechamento total da fronteira poderá acelerar o êxodo da população russófona restante na Estônia devido às dificuldades de manter laços familiares."
+      ],
+      "limites_da_evidencia": "As evidências limitam-se a anúncios governamentais e relatos jornalísticos de moradores, sem acesso a dados independentes sobre a real extensão das operações de inteligência citadas.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removida ficha V. I. Lenin, Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista) por falta de adesão estrita ao conceito de opressão colonial (tratando-se de disputas interimperialistas/fronteiriças na Europa).",
+        "Suavizado o tom determinista na análise materialista para 'sugere'.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N005",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Why is Estonia closing all border crossings with Russia?",
+          "publicado": "2026-12-01",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia?traffic_source=rss"
+        },
+        {
+          "id": "N022",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Estonia's border shutdown with Russia poses dilemma for families",
+          "publicado": "2026-11-30",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N030",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Families say farewell as Estonia shuts its border with Russia",
+          "publicado": "2026-12-01",
+          "url": "https://www.france24.com/en/europe/20261201-families-say-farewell-estonia-shuts-border-russia"
+        },
+        {
+          "id": "N035",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Families say farewell as Estonia closes border with Russia",
+          "publicado": "2026-12-01",
+          "url": "https://www.france24.com/en/video/20261201-families-say-farewell-as-estonia-closes-border-with-russia"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 4,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "EST",
+          "pais": "Estonia",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 8.313,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Indica o patamar de desemprego na Estônia, onde comunidades russófonas enfrentam pressão adicional de integração e deslocamento."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
       "regiao": "Oriente Médio",
-      "titulo": "Aprovação israelense de força internacional de estabilização em Gaza",
+      "titulo": "Relatório da ONU aponta indícios de crimes de guerra e contra a humanidade cometidos por Israel no Líbano",
+      "paises_iso3": [
+        "ISR",
+        "LBN"
+      ],
+      "fontes_ids": [
+        "N009",
+        "N034",
+        "N037",
+        "N051"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a ONU, o escritório de direitos humanos publicou relatório apontando bases razoáveis para crer que Israel cometeu crimes de guerra e contra a humanidade no Líbano.",
+        "Segundo o relatório citado pela Al Jazeera e NPR, as violações incluem assassinatos intencionais, desaparecimentos forçados e a destruição sistemática de vilarejos no sul do Líbano.",
+        "Segundo a NPR e o relatório, os ataques israelenses desde março mataram milhares de pessoas e deslocaram mais de um milhão no auge do conflito.",
+        "Segundo a Al Jazeera, o Ministério das Relações Exteriores de Israel rejeitou o relatório, classificando-o como viés e contendo conclusões falsas."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "Enquanto agências da ONU e mídias internacionais documentam assassinatos e destruição sob o arcabouço do direito internacional humanitário, o governo israelense enquadra as acusações como parcialidade pró-Hezbollah e nega irregularidades na condução de suas operações militares.",
+      "citacao": "reasonable grounds to believe that Israel committed war crimes",
+      "citacao_fonte_id": "N009",
+      "contexto_historico": "As raízes do conflito remetem a décadas de ocupação do sul do Líbano e ao surgimento do Hezbollah na década de 1980. O ciclo recente de hostilidades escalou significativamente, inserindo-se na dinâmica regional de confrontação entre Israel, apoiado pelos Estados Unidos, e o eixo regional ligado ao Irã.",
+      "relacoes_de_trabalho": "A destruição da infraestrutura civil e agrícola no sul do Líbano desorganiza a base material de subsistência de camponeses, trabalhadores rurais e pequenos produtores da região, gerando precarização extrema e deslocamento em massa.",
+      "referencial": [
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "Evidencia a relação de dominação e força militar desproporcional entre forças estatais soberanas e populações civis em territórios vizinhos oprimidos."
+        }
+      ],
+      "contradicao_principal": "Contradição entre a expansão militar estratégica de Israel e a preservação da soberania e da integridade física da população civil e infraestrutura do Líbano.",
+      "analise_materialista": "A campanha militar israelense no Líbano, caracterizada pela destruição sistemática de vilarejos e deslocamento forçado, manifesta o uso da força estatal na imposição de hegemonia geopolítica regional. A leitura materialista indica que a aniquilação de bases produtivas e residenciais no sul libanês atende a objetivos de reconfiguração territorial e eliminação de focos de resistência armada.",
+      "explicacoes_alternativas": "A explicação oficial israelense sustenta que as operações militares são estritamente defensivas, visando desmantelar infraestruturas militares do Hezbollah que utilizam escudos humanos civis.",
+      "hipoteses": [
+        "A destruição prolongada do sul do Líbano poderá consolidar uma zona tampão sob controle militar indireto."
+      ],
+      "limites_da_evidencia": "O relatório baseia-se em investigações forenses e testemunelhos, mas o acesso contínuo a zonas de conflito permanece restrito pelas hostilidades e pelo controle militar.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removida ficha V. I. Lenin, Imperialismo, fase superior do capitalismo por inadequação estrita ao texto da ficha (que trata do imperialismo e exportação de capital/monopólios industriais em sentido estrito).",
+        "Ajustados termos hiperbólicos na análise materialista.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N009",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "UN investigation says Israel likely committed war crimes in Lebanon",
+          "publicado": "2026-12-01",
+          "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss"
+        },
+        {
+          "id": "N034",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "🔴 Israel likely committed 'crimes against humanity' in Lebanon, UN report says",
+          "publicado": "2026-12-01",
+          "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah"
+        },
+        {
+          "id": "N037",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "UN report slams likely Israeli 'crimes against humanity' in Lebanon",
+          "publicado": "2026-12-01",
+          "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah"
+        },
+        {
+          "id": "N051",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "publicado": "2026-12-01",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 4,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "LBN",
+          "pais": "Lebanon",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 10.985,
+          "ano": "2023",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Ilustra a vulnerabilidade estrutural e econômica do mercado de trabalho libanês em meio a crises e conflitos bélicos."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América do Sul",
+      "titulo": "Tribunal internacional rejeita pedido argentino contra exploração petrolífera nas Malvinas",
+      "paises_iso3": [
+        "ARG",
+        "GBR"
+      ],
+      "fontes_ids": [
+        "N071"
+      ],
+      "fatos_verificaveis": [
+        "segundo a UN News, o Tribunal Internacional do Direito do Mar rejeitou o pedido da Argentina para interromper o projeto petrolífero Sea Lion ao norte das Ilhas Malvinas.",
+        "segundo a UN News, o tribunal argumentou que a questão não pode ser dissociada da disputa de soberania sobre as ilhas."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A fonte institucional da ONU enquadra o litígio sob a ótica estritamente jurídica do direito internacional marítimo e dos limites de jurisdição sobre soberania disputada.",
+      "citacao": "",
+      "citacao_fonte_id": "",
+      "contexto_historico": "A disputa de soberania sobre as Ilhas Malvinas remonta ao século XIX e culminou na Guerra das Malvinas de 1982. A exploração de hidrocarbonetos na plataforma continental adjacente tem sido fonte de atrito diplomático contínuo entre Buenos Aires e Londres.",
+      "relacoes_de_trabalho": "A exploração petrolífera offshore mobiliza frações altamente tecnificadas e capital-intensivas da classe trabalhadora ligada à extração de energia, operando em enclaves sob forte controle corporativo britânico na região.",
+      "referencial": [
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "Ilustra o litígio entre uma nação de perfil dependente e uma potência detentora de projeção geopolítica e militar colonial remanescente."
+        }
+      ],
+      "contradicao_principal": "A oposição entre a reivindicação de soberania territorial e integridade econômica da Argentina e os interesses corporativos e estatais britânicos na apropriação de recursos energéticos offshore.",
+      "analise_materialista": "A leitura materialista sugere que o veredito reflete os limites do direito internacional em desafiar as relações de força geopolíticas consolidadas. A exploração petrolífera nas Malvinas assegura a apropriação de riqueza para o capital britânico e transnacional de energia, contornando a pretensão regulatória do Estado argentino por meio do respaldo do aparato político-militar de Londres.",
+      "explicacoes_alternativas": "A perspectiva institucional liberal argumenta que tribunais internacionais aplicam regras neutras baseadas em tratados marítimos, separando questões processuais de jurisdição ambiental e soberania territorial estrita.",
+      "hipoteses": [
+        "A contínua exploração de hidrocarbonetos na região consolida de fato a infraestrutura de ocupação econômica britânica, enfraquecendo a posição negociadora argentina a longo prazo."
+      ],
+      "limites_da_evidencia": "A evidência restringe-se a um despacho curto da ONU, sem detalhar os fundamentos jurídicos extensos da decisão ou os acordos contratuais das petroleiras envolvidas.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Removida citação para evitar trechos inadequados. Rebaixada confiança para baixa devido à fonte única. Substituído 'fluxos de valor' por 'apropriação de riqueza' para maior precisão conceitual."
+      ],
+      "fontes": [
+        {
+          "id": "N071",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
+          "publicado": "2026-11-28",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": false,
+      "dados": [
+        {
+          "pais_iso3": "ARG",
+          "pais": "Argentina",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 683097891618.597,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Contextualiza a escala macroeconômica da economia argentina frente aos custos de contenciosos internacionais e à necessidade de controle de recursos naturais."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "União Europeia mobiliza poder financeiro para rearmamento e compras de defesa",
+      "paises_iso3": [
+        "ROU"
+      ],
+      "fontes_ids": [
+        "N038"
+      ],
+      "fatos_verificaveis": [
+        "segundo a France 24, a Romênia solicitou €16,7 bilhões em financiamento de defesa da UE por meio do esquema de empréstimos SAFE, que exige que 65% do valor final do produto origine-se em países europeus.",
+        "segundo a France 24, 19 países utilizam a Cláusula de Escape para Despesas de Defesa para desviar 1,5% do PIB de suas trajetórias de gastos públicos."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública francesa enquadra o financiamento como um instrumento de consolidação e poder financeiro europeu frente às pressões de segurança, enfatizando a exigência de conteúdo industrial interno.",
+      "citacao": "",
+      "citacao_fonte_id": "",
+      "contexto_historico": "O processo de integração europeia pós-Guerra Fria avança para estruturas de cooperação militar e industrial de defesa, impulsionado por tensões geopolíticas recentes no flanco oriental do continente e pela exigência de rearmamento estatal.",
+      "relacoes_de_trabalho": "A expansão dos gastos militares canaliza fundos públicos para o setor de defesa europeu, elevando a demanda por trabalho qualificado em engenharia e manufatura, ao mesmo tempo em que pressiona os orçamentos sociais via desvios fiscais.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Evidencia a fusão entre o poder do Estado e o capital financeiro e industrial na modalidade de grandes esquemas de crédito para o setor bélico."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a canalização de recursos públicos massivos para a produção militar e a restrição de gastos sociais nos Estados-membros.",
+      "analise_materialista": "A análise materialista aponta que os mecanismos financeiros da UE atuam como garantidores da rentabilidade do setor industrial de defesa europeu, exigindo especificamente que a cadeia de valor permaneça internalizada no bloco. A cláusula de escape orçamentário transfere o custo da rearmamentação para o conjunto da classe trabalhadora através de contrações fiscais indiretas.",
+      "explicacoes_alternativas": "A visão institucional e liberal defende que o rearmamento financiado é uma resposta defensiva necessária e racional para garantir a segurança coletiva e a estabilidade regional diante de ameaças externas.",
+      "hipoteses": [
+        "A obrigatoriedade de 65% de origem europeia nos produtos financiados visa proteger os complexos industriais centrais contra a concorrência externa, em especial dos Estados Unidos."
+      ],
+      "limites_da_evidencia": "A notícia traz dados gerais sobre o montante e a cláusula de escape, mas carece de detalhamento sobre o impacto distributivo exato nos orçamentos setoriais romenos.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Removida citação. Rebaixada confiança para baixa devido a fonte única. Removida referência específica a Alemanha e França na hipótese por extrapolar as evidências da notícia."
+      ],
+      "fontes": [
+        {
+          "id": "N038",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Defence: EU deploys its financial power",
+          "publicado": "2026-12-01",
+          "url": "https://www.france24.com/en/video/20261201-defence-eu-deploys-its-financial-power"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": false,
+      "dados": [
+        {
+          "pais_iso3": "ROU",
+          "pais": "Romania",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 428677977854.826,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mostra o peso do volume de empréstimos solicitados em relação ao PIB total da Romênia."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Autorização de tropas internacionais em Gaza e sufocamento operacional da UNRWA",
       "paises_iso3": [
         "ISR",
         "PSE",
         "USA"
       ],
       "fontes_ids": [
-        "N009",
-        "N029",
-        "N033"
+        "N023",
+        "N065",
+        "N069"
       ],
       "fatos_verificaveis": [
-        "O gabinete de transição de Israel aprovou a entrada de um destacamento piloto da Força Internacional de Estabilização (ISF) em Gaza, condicionando seu escopo ao desarmamento do Hamas, segundo a Al Jazeera e France 24.",
-        "A força multinacional foi autorizada pela Resolução 2803 do Conselho de Segurança da ONU no âmbito do plano proposto pelos Estados Unidos, prevendo contingentes iniciais de países parceiros como Uganda e Marrocos sob comando norte-americano fora do enclave, segundo a Al Jazeera.",
-        "O ministro da Segurança Nacional de Israel, Itamar Ben-Gvir, votou contra o envio alegando que o desarmamento prévio de armas deveria anteceder qualquer presença internacional, segundo a Al Jazeera."
+        "Segundo a BBC World, o chefe interino da UNRWA, Christian Saunders, declarou esperar que o novo governo israelense proporcione um recomeço nas relações, após o banimento das operações da agência em Israel e em Jerusalém Oriental ocupada.",
+        "Segundo a BBC World, Israel aprovou um projeto-piloto para permitir uma força de segurança multinacional na Faixa de Gaza, planejada no acordo de cessar-fogo liderado pelos EUA.",
+        "Segundo a UN News, o Conselho de Segurança avalizou o plano mediado pelos EUA supervisionado por um Conselho de Paz norte-americano, enquanto ataques e restrições à ajuda humanitária persistem."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A Al Jazeera contextualiza a decisão frente à continuidade das baixas civis e à devastação no enclave, evidenciando o caráter tutelado da missão. A France 24 enfoca os aspectos da política interna israelense e a limitação do mandato conferido pelo gabinete em relação ao texto original da ONU.",
-      "citacao": "disarming Hamas",
-      "citacao_fonte_id": "N009",
-      "contexto_historico": "A Faixa de Gaza tem enfrentado décadas de bloqueio econômico e militar imposto por Israel. As hostilidades em larga escala iniciadas em 2023 destruíram a infraestrutura básica e a atividade produtiva local, abrindo espaço para propostas diplomáticas internacionais que gerenciam a contenção de segurança sob parâmetros definidos pelas potências aliadas.",
-      "relacoes_de_trabalho": "A destruição da infraestrutura física do território inviabilizou postos de trabalho e atividades produtivas autônomas em Gaza, convertendo grande parcela da população em dependente de auxílio humanitário e de intervenções externas.",
+      "enquadramentos_comparados": "A UN News adota uma postura institucional de denúncia humanitária dos ataques e restrições, enquanto a BBC World enquadra o conflito através de lentes liberais-institucionais, ponderando as acusações estatais israelenses contra a UNRWA e as perspectivas de reconfiguração política sob o novo governo israelense.",
+      "citacao": "I don't need for Israel to publicly embrace Unrwa.",
+      "citacao_fonte_id": "N023",
+      "contexto_historico": "A UNRWA foi criada pela Assembleia Geral da ONU em 1949 para prestar assistência aos refugiados palestinos. A região de Gaza permanece sob bloqueio desde 2007, sofrendo expropriação contínua de terras e fragmentação territorial.",
+      "relacoes_de_trabalho": "A população de Gaza, desprovida de meios autônomos de subsistência, depende de ajuda humanitária internacional e de empregos precários, sofrendo com o desemprego estrutural agravado pelas restrições de circulação de mercadorias e pessoas impostas por Israel.",
       "referencial": [
         {
           "ficha_id": "T037",
@@ -219,50 +646,49 @@
           "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
           "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
           "idioma": "en",
-          "como_se_aplica": "O conceito fornece baliza teórica para interpretar como a imposição de supervisão militar e financeira externa inviabiliza o exercício pleno de soberania sobre o território."
+          "como_se_aplica": "A inserção de forças internacionais e o controle externo sobre o território de Gaza refletem a manutenção de tutela sobre populações dependentes."
         }
       ],
-      "contradicao_principal": "O antagonismo entre as demandas palestinas por soberania e autodeterminação e o controle militar e de segurança externo coordenado por Israel com apoio dos Estados Unidos.",
-      "analise_materialista": "A autorização condicional de forças terceirizadas responde ao cálculo estratégico israelense de manter controle operacional sobre o território palestino reduzindo perdas e custos de ocupação direta. Ao vetar a reconstrução até o completo desarmamento de grupos armados e requerer contingentes de Estados periféricos, a potência ocupante e os EUA estabelecem um regime de contenção militarizado. Sob a ótica materialista, a fórmula mantém a subordinação geopolítica e econômica de Gaza sem reconstituir bases de soberania ou viabilidade econômica para a população palestina.",
-      "explicacoes_alternativas": "A narrativa liberal-institucional argumenta que a força de estabilização é o mecanismo prático viável para viabilizar assistência humanitária, desescalar o conflito e construir condições de governança neutra.",
+      "contradicao_principal": "O choque entre a necessidade elementar de reprodução social da população palestiniana em Gaza e a estratégia de expropriação e desmantelamento institucional promovida pelo Estado de Israel.",
+      "analise_materialista": "A leitura materialista sugere que a restrição à UNRWA e o controle do fluxo de ajuda e combustível funcionam como mecanismos de asfixia econômica e demográfica, alinhados à dinâmica de expropriação territorial. A introdução de uma força de estabilização internacional atua como mediação para gerenciar o espaço ocupado, garantindo a contenção militar sem alterar as relações fundamentais de dominação.",
+      "explicacoes_alternativas": "A narrativa oficial ocidental e israelense atribui as restrições à UNRWA estritamente a falhas de segurança e infiltração de grupos armados, defendendo a força multinacional como medida de pacificação técnica.",
       "hipoteses": [
-        "A atuação da força internacional em zonas restritas enfrentará resistência da população e de militantes caso atue como extensão da ocupação militar.",
-        "O governo de Israel usará o mecanismo de autorizações contingentadas como ferramenta de barganha perante a comunidade internacional."
+        "A dependência de financiamento externo poderá limitar a capacidade da UNRWA de manter suas funções essenciais."
       ],
-      "limites_da_evidencia": "As notícias não detalham o cronograma exato de desembarque das tropas nem a aceitação do contingente por outras facções locais.",
+      "limites_da_evidencia": "Faltam dados detalhados sobre a composição exata, o comando operacional e as regras de engajamento da força multinacional aprovada.",
       "confianca": "média",
       "revisao_notas": [
-        "Revisada a atribuição das fontes nos fatos verificáveis para vincular estritamente às reportagens fornecidas.",
-        "Verificada a consistência do referencial V. I. Lenin, Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista) e dos dados de desemprego da Palestina.",
+        "Removidas menções a datas não suportadas diretamente pelas notícias fornecidas (ex: Nakba de 1948).",
+        "Ajustada a análise para evitar tom determinista.",
         "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
       ],
       "fontes": [
         {
-          "id": "N009",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Israel approves pilot entry of foreign force in Gaza for ‘disarming Hamas’",
+          "id": "N023",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
           "publicado": "2026-11-30",
-          "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "id": "N029",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "Live: Israel approves 'initial pilot' deployment of Gaza stabilisation force",
+          "id": "N065",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
           "publicado": "2026-11-30",
-          "url": "https://www.france24.com/en/middle-east/20261130-live-israel-gaza-access-international-stabilisation-force"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168899"
         },
         {
-          "id": "N033",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+          "id": "N069",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
           "publicado": "2026-11-29",
-          "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians"
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168896"
         }
       ],
       "cobertura": {
@@ -280,287 +706,35 @@
           "valor": 24.42,
           "ano": "2022",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Demonstra o nível de desestruturação e desemprego formal estrutural na Palestina pré-colapso recente."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Ásia",
-      "titulo": "Alinhamento diplomático e coordenação estratégica entre Coreia do Norte e China",
-      "paises_iso3": [
-        "PRK",
-        "CHN"
-      ],
-      "fontes_ids": [
-        "N016",
-        "N027"
-      ],
-      "fatos_verificables": [
-        "A mídia estatal da Coreia do Norte e da China anunciou que Kim Jong Un visitará a China a convite do presidente Xi Jinping, sem detalhar datas exatas.",
-        "A viagem representa a sétima visita de Kim Jong Un à China desde 2011 e o segundo encontro entre os dois líderes no ano.",
-        "O anúncio sucede encontros de Xi Jinping com os líderes dos EUA e da Rússia na cúpula da APEC em Shenzhen."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A BBC enfatiza os desdobramentos diplomáticos para eventuais negociações de denuclearização com os EUA e o recente avanço do programa atômico norte-coreano. A France 24 foca na expansão da cooperação bilateral e no histórico de visitas de Kim à China.",
-      "citacao": "on the invitation of President Xi Jinping, according to both countries' state media",
-      "citacao_fonte_id": "N016",
-      "contexto_historico": "As relações entre Pequim e Pyongyang mantêm histórico de aliança formalizada no tratado de 1961. Em 2019, as conversas entre EUA e Coreia do Norte em Hanói fracassaram sobre os termos de desarmamento e alívio de sanções. A infraestrutura de fronteira, como a ponte sobre o Rio Yalu em Dandong, é eixo relevante do comércio bilateral.",
-      "relacoes_de_trabalho": "A economia norte-coreana opera sob severo regime de sanções ocidentais. A busca de integração logística e comercial na fronteira com a China visa manter fluxos de circulação e abastecimento diante das restrições de mercado.",
-      "referencial": [
-        {
-          "ficha_id": "T014",
-          "conceito": "Imperialismo como estágio monopolista do capitalismo",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 7",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
-          "trecho": "imperialism is the monopoly stage of capitalism",
-          "idioma": "en",
-          "como_se_aplica": "Auxilia na interpretação da aproximação diplomática entre um Estado sancionado e uma potência regional em meio à rivalidade geopolítica e disputas de hegemonia."
-        }
-      ],
-      "contradicao_principal": "Oposição entre o regime de sanções e pressão pela denuclearização liderado por Washington e a busca da Coreia do Norte por dissuasão militar e suporte econômico via China.",
-      "analise_materialista": "A aproximação entre Pyongyang e Pequim responde a interesses de segurança e sustentação econômica no Nordeste Asiático. Frente ao bloqueio financeiro e às sanções encabeçadas pelos EUA, a Coreia do Norte busca o comércio transfronteiriço e o respaldo diplomático chinês. Para a China, a estabilidade na península coreana funciona como um tampão geográfico contra a presença militar norte-americana na região, resguardando suas linhas logísticas. As iniciativas de infraestrutura na fronteira refletem a tentativa de mitigar o estrangulamento econômico externo.",
-      "explicacoes_alternativas": "Leituras diplomáticas liberais interpretam o encontro principalmente como sinalização tática para fortalecer a posição de barganha de Pyongyang antes de eventuais tratativas diretas com o governo dos EUA.",
-      "hipoteses": [
-        "A Coreia do Norte busca coordenação política com Pequim para assegurar a ampliação de fluxos comerciais na fronteira em troca de alinhamento em temas de segurança regional."
-      ],
-      "limites_da_evidencia": "Os detalhes da agenda, datas específicas e os eventuais acordos firmados não foram divulgados pelas mídias oficiais.",
-      "confianca": "média",
-      "revisao_notas": [
-        "Rebaixado status de checagem para parcialmente corroborado por contar apenas com mídias públicas de um mesmo bloco geopolítico (ocidental) citando relatórios estatais e sem verificação web.",
-        "Ajustada a confiança para média devido à ausência de datas e termos concretos da visita.",
-        "Removido dado de emprego vulnerável por falta de aderência direta ao fato noticiado.",
-        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
-      ],
-      "fontes": [
-        {
-          "id": "N016",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "Kim Jong Un to visit China, says state media",
-          "publicado": "2026-11-30",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "N027",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "North Korean leader Kim Jong Un to visit China, says state media",
-          "publicado": "2026-11-30",
-          "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china"
-        }
-      ],
-      "cobertura": {
-        "fontes": 2,
-        "artigos": 2,
-        "campos": 2
-      },
-      "citacao_verificada": true,
-      "dados": [],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "América Latina",
-      "titulo": "Tribunal do Mar rejeita ação da Argentina contra exploração petrolífera nas Malvinas",
-      "paises_iso3": [
-        "ARG",
-        "GBR"
-      ],
-      "fontes_ids": [
-        "N062"
-      ],
-      "fatos_verificables": [
-        "O Tribunal Internacional do Direito do Mar rejeitou o pedido da Argentina para paralisar o projeto petrolífero Sea Lion ao norte das Ilhas Malvinas.",
-        "A corte fundamentou a decisão afirmando que a medida cautelar não poderia ser dissociada da controvérsia principal sobre a soberania das ilhas."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A UN News adota enquadramento institucional e técnico-jurídico, enfatizando os limites jurisdicionais do tribunal diante de litígios soberanos não resolvidos.",
-      "citacao": "rejected Argentina’s request to halt the Sea Lion oil project",
-      "citacao_fonte_id": "N062",
-      "contexto_historico": "A soberania sobre as Ilhas Malvinas/Falklands é objeto de disputa entre Argentina e Reino Unido, que culminou no conflito armado de 1982. O governo britânico exerce o controle administrativo de fato e autoriza concessões de exploração de recursos naturais na região.",
-      "relacoes_de_trabalho": "A exploração de petróleo offshore emprega tecnologia de ponta e força de trabalho especializada coordenada por corporações transnacionais da indústria extrativa.",
-      "referencial": [
-        {
-          "ficha_id": "T020",
-          "conceito": "Nações oprimidas e nações opressoras",
-          "autor": "V. I. Lenin",
-          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
-          "ano": 1920,
-          "secao": "Teses",
-          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
-          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
-          "idioma": "en",
-          "como_se_aplica": "Aplica-se para analisar como a assimetria jurisdicional e territorial afeta as disputas sobre recursos naturais entre potências globais e estados dependentes."
-        }
-      ],
-      "contradicao_principal": "Conflito entre a reivindicação de soberania territorial da Argentina e o exercício de jurisdição de fato do Reino Unido para exploração de recursos energéticos.",
-      "analise_materialista": "Em análise preliminar baseada em fonte única, a decisão do tribunal explicita as limitações multilaterais diante do domínio territorial exercido por potências centrais. A rejeição do pedido paralisa a contestação legal imediata e favorece a continuidade do projeto petrolífero Sea Lion sob autorização britânica. Esse arranjo assegura a apropriação de recursos energéticos na plataforma continental disputada, limitando a capacidade argentina de intervir sobre a gestão do excedente econômico regional.",
-      "explicacoes_alternativas": "Análises estritamente jurídicas argumentam que o tribunal apenas respeitou limites formais de sua competência, já que conceder a liminar exigiria decidir previamente sobre o mérito da soberania territorial.",
-      "hipoteses": [
-        "A manutenção dos projetos extrativos sob autorização britânica visa consolidar fatos econômicos consumados na área de disputa marítima."
-      ],
-      "limites_da_evidencia": "A evidência limita-se a um despacho sumário da UN News, sem detalhes sobre a reação diplomática argentina ou cronogramas de produção.",
-      "confianca": "baixa",
-      "revisao_notas": [
-        "Alterado status de checagem para não verificado por se tratar de fonte única sem confirmação independente ou verificação web.",
-        "Rebaixada a confiança para baixa em observância à regra de evidência escassa.",
-        "Reescrita a análise materialista para torná-la curta (até 80 palavras) e explicitamente preliminar.",
-        "Substituída a ficha teórica Karl Marx, O Capital, Livro I por V. I. Lenin, Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista) por melhor adequação conceitual às assimetrias entre Estados.",
-        "Removido o dado de comércio exterior da Argentina por ausência de relação direta com o veredito jurídico."
-      ],
-      "fontes": [
-        {
-          "id": "N062",
-          "nome": "UN News",
-          "campo": "Instituição multilateral (ONU)",
-          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
-          "titulo_original": "Tribunal rejects Argentina’s bid to halt oil drilling off Falkland Islands (Malvinas)",
-          "publicado": "2026-11-28",
-          "url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
-        }
-      ],
-      "cobertura": {
-        "fontes": 1,
-        "artigos": 1,
-        "campos": 1
-      },
-      "citacao_verificada": true,
-      "dados": [],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "África",
-      "titulo": "Disputa por cobalto e impactos socioambientais em Kolwezi",
-      "paises_iso3": [
-        "COD"
-      ],
-      "fontes_ids": [
-        "N051"
-      ],
-      "fatos_verificaveis": [
-        "Vinte e sete moradores de Kolwezi moveram ação judicial contra a mineradora chinesa Zijin (proprietária da mina COMMUS) e o governo congolês alegando contaminação e danos à saúde, segundo a reportagem da NPR.",
-        "A RD Congo produz mais de 70% do cobalto mundial, de acordo com a NPR.",
-        "Pesquisa da organização Source International citada pela NPR indicou o dobro dos níveis recomendados de material particulado fino no ar próximo à mina COMMUS.",
-        "O Cobalt Institute afirmou que as questões ambientais são complexas e que empresas realizam monitoramento e mitigação."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A rádio pública norte-americana NPR destaca o sofrimento humano, os impactos ambientais e as alegações contra a empresa chinesa Zijin. O Cobalt Institute (entidade patronal) enfatiza a complexidade técnica e as ações corporativas de monitoramento.",
-      "citacao": "We have a right to a clean environment",
-      "citacao_fonte_id": "N051",
-      "contexto_historico": "A RD Congo carrega um histórico de expropriação de recursos desde o período colonial belga. Na economia contemporânea, tornou-se nó estratégico na cadeia global de suprimentos devido às reservas de cobalto e cobre, cruciais para a produção de baterias recarregáveis.",
-      "relacoes_de_trabalho": "Moradores das imediações das minas enfrentam degradação de suas condições sanitárias e de saúde, afetando a reprodução social da força de trabalho local sem a devida compensação sanitária ou financeira.",
-      "referencial": [
-        {
-          "ficha_id": "T031",
-          "conceito": "Exploração do campesinato colonial pelo capital imperialista",
-          "autor": "Ho Chi Minh",
-          "obra": "Relatório sobre as questões nacional e colonial (V Congresso da Internacional Comunista)",
-          "ano": 1924,
-          "secao": "Relatório",
-          "url": "https://www.marxists.org/reference/archive/ho-chi-minh/works/1924/07/08.htm",
-          "trecho": "the native peoples are unremittingly exploited by French imperialist capital",
-          "idioma": "en",
-          "como_se_aplica": "Auxilia a analisar a exploração de populações locais e territórios periféricos por capital extrativo voltado ao mercado internacional."
-        },
-        {
-          "ficha_id": "T016",
-          "conceito": "Sistema mundial de opressão colonial e estrangulamento financeiro",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo (Prefácio às edições francesa e alemã)",
-          "ano": 1920,
-          "secao": "Prefácio",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/pref02.htm",
-          "trecho": "a world system of colonial oppression and of the financial strangulation",
-          "idioma": "en",
-          "como_se_aplica": "Oferece enquadramento sobre a assimetria global entre países exportadores de matérias-primas e potências industriais consumidoras de recursos minerais."
-        }
-      ],
-      "contradicao_principal": "Oposição entre a acumulação de capital no setor extrativo transnacional e a garantia de saúde e sobrevivência das comunidades locais.",
-      "analise_materialista": "Segundo reportagem da NPR (fonte única), a disputa em Kolwezi indica, em análise preliminar, contradições na extração de minerais estratégicos para cadeias globais de tecnologia. O capital minerador externaliza impactos socioambientais sobre residentes locais, enquanto o Estado enfrenta dificuldades regulatórias diante da dependência de receitas do setor primário-exportador. A resistência judicial de moradores reflete a luta pela preservação de suas condições materiais de vida e reprodução.",
-      "explicacoes_alternativas": "A abordagem liberal sustentada pela indústria argumenta que os desafios ambientais decorrem da complexidade operacional do setor minerador e defende que o investimento privado é fundamental para o desenvolvimento econômico regional.",
-      "hipoteses": [
-        "O governo congolês pode hesitar em aplicar sanções severas à mineradora para evitar o desestímulo a novos investimentos estrangeiros no setor mineral."
-      ],
-      "limites_da_evidencia": "Ausência de acesso direto às peças da defesa da mineradora Zijin e a dados epidemiológicos oficiais do governo congolês.",
-      "confianca": "baixa",
-      "revisao_notas": [
-        "Ajustada a análise materialista para refletir o caráter preliminar e limitar a extensão devido à dependência de fonte única (NPR).",
-        "Rebaixada a confiança de média para baixa pela ausência de verificação cruzada e dados complementares."
-      ],
-      "fontes": [
-        {
-          "id": "N051",
-          "nome": "NPR World",
-          "campo": "Mídia pública ocidental (EUA)",
-          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "Communities say race for Congo's cobalt is poisoning their lives",
-          "publicado": "2026-11-29",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives"
-        }
-      ],
-      "cobertura": {
-        "fontes": 1,
-        "artigos": 1,
-        "campos": 1
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "COD",
-          "pais": "Congo, Dem. Rep.",
-          "indicador": "NE.TRD.GNFS.ZS",
-          "nome_indicador": "Comércio exterior (% do PIB)",
-          "valor": 87.3342878785207,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Demonstra a expressiva inserção e dependência do país no comércio exterior primário-exportador."
+          "por_que_importa": "Ilustra o colapso econômico e o desemprego na Cisjordânia e Faixa de Gaza conforme dados oficiais armazenados."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
       "regiao": "Europa",
-      "titulo": "Aprovação de flexibilização da exportação de armas na Suíça",
+      "titulo": "Vitória do bloco conservador na Espanha e impactos na política externa para a Palestina",
       "paises_iso3": [
-        "CHE"
+        "ESP"
       ],
       "fontes_ids": [
-        "N021"
+        "N011",
+        "N057",
+        "N060"
       ],
       "fatos_verificaveis": [
-        "Eleitores na Suíça aprovaram em referendo a flexibilização das regras de exportação de armas com 54,3% dos votos favoráveis, segundo a BBC.",
-        "A alteração permite vendas de armamentos para 36 países ocidentais em conflito e elimina a exigência de autorização prévia para reexportação por terceiros.",
-        "As exportações para a Ucrânia continuam proibidas e a Rússia permanece sob embargo, conforme relata a BBC.",
-        "A Suíça figurou como a 19ª maior exportadora global de armas entre 2021 e 2025, com 0,4% do mercado, segundo dados do SIPRI citados pela BBC."
+        "Segundo a Al Jazeera, o bloco de direita liderado pelo Partido Popular venceu as eleições legislativas na Espanha, encerrando o governo do Partido Socialista (PSOE) de Pedro Sánchez.",
+        "Segundo a NPR, o líder do Partido Popular, Alberto Núñez Feijóo, precisará formar uma coalizão com o partido de extrema-direita Vox para atingir a maioria governista.",
+        "Segundo a Al Jazeera, o governo de Sánchez havia adotado medidas institucionais de apoio à causa palestina, incluindo o embargo de armas a Israel e o apoio financeiro à UNRWA."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A BBC contrasta o discurso dos defensores da reforma (focado na competitividade industrial e na integração à segurança ocidental) com os argumentos da oposição de esquerda e ONGs, que alertam para a corrosão da neutralidade e riscos de violações de direitos humanos.",
-      "citacao": "vital to keep Switzerland's arms industry competitive",
-      "citacao_fonte_id": "N021",
-      "contexto_historico": "A Suíça adotou historicamente uma política formal de neutralidade militar e diplomática. Contudo, as alterações no cenário de segurança europeu pós-2022 e a retração nas compras de armamentos suíços por parceiros europeus geraram pressões políticas da indústria bélica local pela alteração do marco regulatório.",
-      "relacoes_de_trabalho": "Trabalhadores e corporações do complexo industrial-militar suíço buscam assegurar a viabilidade econômica de seus negócios e empregos integrando-se mais proximamente às cadeias globais de suprimento militar.",
+      "enquadramentos_comparados": "A Al Jazeera enfoca as implicações da mudança de governo para o movimento pró-palestina e os retrocessos em direitos internacionais, enquanto a NPR privilegia a dinâmica interna da disputa eleitoral, a crise de habitação e a ascensão da extrema-direita ao poder governamental.",
+      "citacao": "A change in Spain’s government policy on Palestine could be a challenge.",
+      "citacao_fonte_id": "N011",
+      "contexto_historico": "A Espanha transicionou para uma democracia liberal parlamentarista após o fim da ditadura franquista em 1975. Sob o governo de Pedro Sánchez, o Estado espanhol buscou demarcar posições diplomáticas mais críticas em relação às políticas de Israel na Europa.",
+      "relacoes_de_trabalho": "A classe trabalhadora espanhola enfrenta inflação, precarização e crise de habitação, fatores que alimentaram a insatisfação popular e a polarização política explorada por diferentes correntes partidárias.",
       "referencial": [
-        {
-          "ficha_id": "T014",
-          "conceito": "Imperialismo como estágio monopolista do capitalismo",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 7",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
-          "trecho": "imperialism is the monopoly stage of capitalism",
-          "idioma": "en",
-          "como_se_aplica": "Ajuda a compreender como imperativos de competitividade e reprodução do capital na indústria bélica pressionam por alterações em normas de exportação."
-        },
         {
           "ficha_id": "T008",
           "conceito": "Modo de produção condiciona a vida social e política",
@@ -571,263 +745,234 @@
           "url": "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm",
           "trecho": "conditions the general process of social, political and intellectual life",
           "idioma": "en",
-          "como_se_aplica": "Permite examinar como demandas econômicas de acumulação do setor industrial repercutem em mudanças na legislação e na orientação política de defesa."
+          "como_se_aplica": "A alternância de governos e a guinada à direita expressam os reflexos de crises econômicas sobre a superestrutura política e institucional do Estado."
         }
       ],
-      "contradicao_principal": "Conflito entre as exigências de rentabilidade comercial da indústria bélica e o princípio diplomático tradicional da neutralidade estatal.",
-      "analise_materialista": "Segundo dados reportados pela BBC, a aprovação do referendo sugere que necessidades de competitividade da indústria militar suíça impulsionaram a revisão legislativa sobre a exportação de armas. A leitura materialista indica que a queda nas vendas para compradores europeus após 2022 pressionou o Estado a flexibilizar restrições comerciais, alinhando a produção local ao mercado ocidental de defesa, enquanto a proibição mantida para a Ucrânia reflete conciliações políticas internas.",
-      "explicacoes_alternativas": "A perspectiva institucional sustenta que o eleitorado suíço apenas adaptou a legislação de segurança nacional à nova conjuntura geopolítica europeia pós-2022, garantindo a sustentabilidade da indústria bélica como pilar de autodefesa.",
+      "contradicao_principal": "A contradição entre a solidariedade de setores da população espanhola à causa palestina e os interesses geopolíticos alinhados à OTAN e ao capital financeiro defendidos pelo bloco conservador e pela extrema-direita.",
+      "analise_materialista": "A guinada eleitoral à direita na Espanha reflete as limitações da gestão social-democrata em resolver crises estruturais internas, como a especulação imobiliária e o desemprego, gerando desgaste político. A coalizão entre o Partido Popular e a extrema-direita Vox tende a realinhar a política externa espanhola a diretrizes eurocêntricas tradicionais, ameaçando reverter medidas de embargo de armas e restrições comerciais a Israel.",
+      "explicacoes_alternativas": "Analistas liberais atribuem o resultado eleitoral puramente a uma alternância democrática e ao descontentamento com a gestão econômica cotidiana de Sánchez, desvinculando o resultado das diretrizes de política externa.",
       "hipoteses": [
-        "A autorização de reexportação sem consulta prévia facilitará a chegada indireta de equipamentos suíços a zonas de conflito secundárias."
+        "A pressão de movimentos sociais poderá frear a reversão completa de decretos de embargo de armas e o apoio institucional à causa palestina."
       ],
-      "limites_da_evidencia": "A matéria da BBC não apresenta valores monetários exatos da perda de receita das empresas suíças de defesa no período recente.",
+      "limites_da_evidencia": "Ainda não há confirmação sobre a estrutura definitiva da coalizão de governo nem sobre quais decretos específicos da era Sánchez serão revogados de imediato.",
       "confianca": "média",
       "revisao_notas": [
-        "Rebaixada a confiança de alta para média por ser baseada em fonte única sem confirmação em verificacao_web.",
-        "Ajustado o texto da análise materialista para pontuar a atribuição à BBC e ponderar as ilações analíticas."
-      ],
-      "fontes": [
-        {
-          "id": "N021",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "Switzerland votes to ease strict arms export rules",
-          "publicado": "2026-11-29",
-          "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "cobertura": {
-        "fontes": 1,
-        "artigos": 1,
-        "campos": 1
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "CHE",
-          "pais": "Switzerland",
-          "indicador": "NE.TRD.GNFS.ZS",
-          "nome_indicador": "Comércio exterior (% do PIB)",
-          "valor": 147.162051317959,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Indica a elevada inserção da economia suíça no comércio internacional."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Europa",
-      "titulo": "Impasse Orçamentário na UE: Tensão entre Militarização, Coesão e Fiscalidade Digital",
-      "paises_iso3": [
-        "USA",
-        "UKR"
-      ],
-      "fontes_ids": [
-        "N047"
-      ],
-      "fatos_verificaveis": [
-        "A cúpula sobre o orçamento plurianual da União Europeia (2028-2034) foi encerrada sem acordo após abandono de reuniões por Dinamarca, Suécia, Bélgica e Áustria, segundo a Deutsche Welle.",
-        "A Alemanha condicionou sua aprovação ao orçamento a um empréstimo adicional de 45 bilhões de euros para a Ucrânia até 2027, enfrentando oposição de Hungria, Chéquia, Bulgária e Eslováquia, cujo premiê acusou Berlim de chantagem.",
-        "Segundo a reportagem, a proposta da Comissão Europeia prevê redução das despesas em agricultura e coesão de 59,1% para 42,4% e elevação em competitividade e defesa de 17,7% para 27,7%, além de uma taxa de 3% sobre receitas digitais de Big Techs norte-americanas."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A mídia pública alemã (Deutsche Welle) enfatiza a exigência da Alemanha por disciplina fiscal e foco em defesa, registrando também a acusação do premiê eslovaco de que a postura alemã constitui 'chantagem' e as objeções da Irlanda à tributação de Big Techs dos EUA.",
-      "citacao": "Europe needs to exercise a sense of proportion",
-      "citacao_fonte_id": "N047",
-      "contexto_historico": "As negociações do Quadro Financeiro Plurianual da UE contrapõem historicamente os países contribuintes líquidos aos beneficiários dos fundos de coesão. O agravamento do conflito na Ucrânia acelerou a tentativa das potências centrais de reorientar o orçamento comunitário para a indústria de defesa e a competitividade tecnológica.",
-      "relacoes_de_trabalho": "A redução proposta nos fundos de coesão e agricultura afeta negativamente as transferências para regiões periféricas da UE, enquanto a tentativa de taxação digital busca capturar valor gerado por monopólios transnacionais que operam com baixa tributação efetiva.",
-      "referencial": [
-        {
-          "ficha_id": "T014",
-          "conceito": "Imperialismo como estágio monopolista do capitalismo",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 7",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
-          "trecho": "imperialism is the monopoly stage of capitalism",
-          "idioma": "en",
-          "como_se_aplica": "A reorientação de recursos orçamentários para defesa e a disputa por impostos sobre multinacionais digitais refletem a competição entre blocos e capitais monopolistas centrais."
-        }
-      ],
-      "contradicao_principal": "Disputa entre os estados contribuintes líquidos liderados pela Alemanha (que exigem austeridade e gastos de segurança) e os estados dependentes dos fundos agrários e de coesão regional.",
-      "analise_materialista": "O travamento do orçamento da UE reflete a dificuldade estrutural de reconciliar a austeridade fiscal exigida pelo capital financeiro e pelos contribuintes líquidos do bloco com as crescentes demandas de gastos militares e assistência financeira à Ucrânia. A reconfiguração orçamentária — reduzindo coesão e agricultura para inflar o complexo industrial-militar e a competitividade — demonstra a securitização da economia europeia. Além disso, a proposta de imposto digital sobre multinacionais de tecnologia dos EUA (estimada pela notícia em 5 bilhões de euros anuais) expõe uma fratura intra-capitalista: busca capturar parte dos lucros monopolistas norte-americanos para aliviar o orçamento comunitário, mas enfrenta a resistência interna de economias como a Irlanda, cuja atração de capital depende de regimes fiscais favorecidos.",
-      "explicacoes_alternativas": "Análises institucionais interpretam a interrupção das conversas como a barganha regular de bastidores e o ritual político típico de negociações da UE sob regra de unanimidade.",
-      "hipoteses": [
-        "A redução de verbas agrárias e regionais pode aprofundar assimetrias internas e alimentar fricções políticas no Leste e Sul da UE."
-      ],
-      "limites_da_evidencia": "Não há dados públicos sobre as reuniões a portas fechadas nem estimativas oficiais consolidadas sobre a contrapartida dos EUA ao imposto digital.",
-      "confianca": "média",
-      "revisao_notas": [
-        "Reforçada a atribuição explícita à fonte noticiosa para os valores numéricos citados no texto."
-      ],
-      "fontes": [
-        {
-          "id": "N047",
-          "nome": "Deutsche Welle",
-          "campo": "Mídia pública ocidental (Alemanha)",
-          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
-          "titulo_original": "Divisions deepen between EU member states after tense budget summit",
-          "publicado": "2026-11-27",
-          "url": "https://www.dw.com/en/divisions-deepen-between-eu-member-states-after-tense-budget-summit/a-80078599?maca=en-rss-en-world-4025-xml-mrss"
-        }
-      ],
-      "cobertura": {
-        "fontes": 1,
-        "artigos": 1,
-        "campos": 1
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "UKR",
-          "pais": "Ukraine",
-          "indicador": "NE.TRD.GNFS.ZS",
-          "nome_indicador": "Comércio exterior (% do PIB)",
-          "valor": 77.1802739924807,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Ilustra o elevado peso do comércio exterior na Ucrânia no contexto de assistência financeira externa."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Europa",
-      "titulo": "Fechamento da Fronteira Estônia-Rússia após Alegações de Sabotagem contra Indústria Militar",
-      "paises_iso3": [
-        "EST",
-        "RUS"
-      ],
-      "fontes_ids": [
-        "N037"
-      ],
-      "fatos_verificaveis": [
-        "A Estônia determinou o fechamento da fronteira com a Rússia em 72 horas alegando atos de sabotagem russos, incluindo tentativa de destruir uma fábrica de drones estoniana, segundo a France 24.",
-        "Moscou negou o envolvimento nos ataques, comparou a medida ao erguimento de uma nova 'Cortina de Ferro' e prometeu resposta, conforme a mesma fonte."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A France 24 enquadra o ato da Estônia como resposta defensiva a agressões híbridas, registrando a reação russa que nega as alegações e acusa o Ocidente de isolacionismo.",
-      "citacao": "new Iron curtain and threatens a responce",
-      "citacao_fonte_id": "N037",
-      "contexto_historico": "Desde 2022, os países bálticos têm intensificado o isolamento diplomático e infraestrutural em relação à Rússia, reforçando a vigilância de fronteiras e a produção interna de insumos de defesa.",
-      "relacoes_de_trabalho": "O bloqueio fronteiriço gera transtornos imediatos à mobilidade de civis e trabalhadores na zona fronteiriça de Narva, interrompendo fluxos de trabalho transfronteiriços.",
-      "referencial": [],
-      "contradicao_principal": "Antagonismo geopolítico e militar na fronteira entre o flanco leste da OTAN e a Federação Russa.",
-      "analise_materialista": "Análise preliminar (evidência escassa): O fechamento da fronteira pela Estônia reflete o endurecimento da dinâmica de securitização na borda da OTAN com a Rússia. A alegação de sabotagem contra uma fábrica local de drones evidencia o papel central que indústrias militar-tecnológicas assumiram no atrito regional. A medida consolida o desacoplamento físico e econômico entre os Estados Bálticos e o espaço russo, impondo custos sobre a circulação regional de pessoas e mercadorias.",
-      "explicacoes_alternativas": "A perspectiva liberal-institucional sustenta que o encerramento da fronteira constitui ato soberano de segurança nacional estritamente preventivo diante de ameaças híbridas concretas.",
-      "hipoteses": [
-        "O encerramento do posto fronteiriço pode se tornar permanente se a tensão militar ao longo do Báltico continuar a escaladas."
-      ],
-      "limites_da_evidencia": "Matéria com informações escassas, carecendo de detalhes técnicos ou investigações independentes sobre os danos alegados à fábrica de drones.",
-      "confianca": "baixa",
-      "revisao_notas": [
-        "Confirmada a manutenção do limite de extensão da análise para evidência escassa (abaixo de 80 palavras)."
-      ],
-      "fontes": [
-        {
-          "id": "N037",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "Estonia - Closing the Russian Border: Fair or Folly?",
-          "publicado": "2026-11-29",
-          "url": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly"
-        }
-      ],
-      "cobertura": {
-        "fontes": 1,
-        "artigos": 1,
-        "campos": 1
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "EST",
-          "pais": "Estonia",
-          "indicador": "NE.TRD.GNFS.ZS",
-          "nome_indicador": "Comércio exterior (% do PIB)",
-          "valor": 155.759916645579,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Demonstra a elevada dependência do comércio exterior na estrutura econômica da Estônia."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Oriente Médio",
-      "titulo": "Conflito saudita-houthi e envio de contingente militar do Paquistão",
-      "paises_iso3": [
-        "SAU",
-        "YEM",
-        "PAK"
-      ],
-      "fontes_ids": [
-        "N022",
-        "N054"
-      ],
-      "fatos_verificaveis": [
-        "Os Houthis afirmaram ter atacado instalações de gás e o porto de Jeddah, enquanto a coligação liderada pela Arábia Saudita relatou ataques a alvos no porto de Ras Isa e a interceptação de três mísseis de cruzeiro, segundo a BBC.",
-        "O exército do Paquistão anunciou o envio de tropas para a Arábia Saudita para reforçar a defesa do reino sob compromissos de cooperação militar e acordos pré-existentes, segundo a NPR.",
-        "Arábia Saudita, Turquia e Paquistão reafirmaram seu apoio mútuo com base no Tratado de Defesa Conjunta de Meca, que estabelece que um ataque a um membro é considerado um ataque a todos, segundo a NPR."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A BBC enfatiza os impactos logísticos dos ataques houthi sobre as rotas petrolíferas do Mar Vermelho e os deslocamentos forçados no Iêmen. A NPR prioriza a articulação militar entre Paquistão, Turquia e Arábia Saudita e a declaração de defesa das cidades sagradas.",
-      "citacao": "treats an attack on one member as an attack on all",
-      "citacao_fonte_id": "N054",
-      "contexto_historico": "O conflito no Iêmen intensificou-se a partir da intervenção da coligação liderada por Riad em 2015. O controle da costa do Mar Vermelho e do estreito de Bab al-Mandab é historicamente estratégico para o fluxo de hidrocarbonetos rumo ao mercado internacional.",
-      "relacoes_de_trabalho": "O conflito armado atinge uma população iemenita com elevado desemprego e ampla prevalência de ocupações vulneráveis, onde o colapso produtivo aprofunda a precarização das condições de sobrevivência e deslocamentos compulsórios.",
-      "referencial": [
-        {
-          "ficha_id": "T014",
-          "conceito": "Imperialismo como estágio monopolista do capitalismo",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 7",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
-          "trecho": "imperialism is the monopoly stage of capitalism",
-          "idioma": "en",
-          "como_se_aplica": "O conceito fornece categorias para analisar disputas geopolíticas pelo controle de rotas marítimas vitais à circulação global de commodities energéticas."
-        }
-      ],
-      "contradicao_principal": "A contradição entre a necessidade de assegurar a livre circulação de mercadorias no Mar Vermelho e a capacidade de forças regionais de obstruir rotas estratégicas de exportação de petróleo.",
-      "analise_materialista": "A leitura materialista sugere que a intensificação bélica decorre da disputa pelo controle dos eixos de circulação de petróleo. Diante da ameaça às exportações marítimas pelo Mar Vermelho, a Arábia Saudita mobiliza alianças externas para resguardar sua base de valorização energética. Sob essa ótica, a atuação de tropas paquistanesas cumpre a função de terceirizar encargos de segurança territorial, permitindo a Riad tentar amortecer custos militares diretos enquanto preserva a infraestrutura petrolífera essencial à receita estatal.",
-      "explicacoes_alternativas": "Abordagens institucionalistas e diplomáticas consideram os desdobramentos como cumprimento de tratados de defesa coletiva e salvaguarda simbólico-religiosa das cidades de Meca e Medina frente a grupos armados irregulares.",
-      "hipoteses": [
-        "O envio de forças paquistanesas pode envolver contrapartidas bilaterais de assistência financeira ou suprimento preferencial de petróleo por Riad, não detalhadas publicamente."
-      ],
-      "limites_da_evidencia": "Nenhuma das fontes detalha o efetivo do contingente paquistanês deslocado, a duração da missão ou a extensão real de eventuais danos materiais causados em território saudita.",
-      "confianca": "média",
-      "revisao_notas": [
-        "Removida a ficha V. I. Lenin, Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista), pois a categoria de dependência colonial forçava o enquadramento da cooperação militar entre Arábia Saudita e Paquistão sem respaldo nas evidências.",
-        "Suavizado o tom afirmativo da análise materialista, explicitando que se trata de uma leitura teórica e hipótese analítica sobre divisão de encargos militares.",
+        "Preservados os fatos e a estrutura de campos, ajustando o tom da análise materialista para manter rigor conceitual e evitar extrapoladores acríticos.",
         "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
       ],
       "fontes": [
         {
-          "id": "N022",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-          "publicado": "2026-11-29",
-          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+          "id": "N011",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "What does Spain’s shift to the right mean for the pro-Palestine movement?",
+          "publicado": "2026-12-01",
+          "url": "https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss"
         },
         {
-          "id": "N054",
+          "id": "N057",
           "nome": "NPR World",
           "campo": "Mídia pública ocidental (EUA)",
           "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "titulo_original": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+          "publicado": "2026-11-30",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+        },
+        {
+          "id": "N060",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Spain's conservative party wins, but will need far-right to govern",
           "publicado": "2026-11-29",
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 3,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "ESP",
+          "pais": "Spain",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 10.376,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mostra o patamar do desemprego na economia espanhola que tensiona as condições de vida da classe trabalhadora conforme dados oficiais."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Cortes de financiamento norte-americano e o impacto nos programas de HIV na África",
+      "paises_iso3": [
+        "USA"
+      ],
+      "fontes_ids": [
+        "N004",
+        "N045",
+        "N062"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a Al Jazeera, a assistência internacional para o HIV caiu 18 por cento em 2025, após a administração Trump anunciar o fechamento da USAID em janeiro de 2025.",
+        "Segundo a Deutsche Welle, um estudo em Uganda e Zimbabwe demonstrou quedas acentuadas em serviços de prevenção, testes e profilaxia pré-exposição (PrEP) após o fim do apoio financeiro dos EUA.",
+        "Segundo a ONU, cerca de 41 milhões de pessoas viviam com HIV no último ano, e os alvos de redução para 2030 enfrentam barreiras devido a cortes de financiamento e desigualdades."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública ocidental (Deutsche Welle) enfatiza os dados micro e macroeconômicos de impacto em organizações locais específicas. A mídia financiada pelo Catar (Al Jazeera) e a ONU situam o corte na USAID como um fator estrutural que compromete as metas globais de desenvolvimento sustentável e o direito universal à saúde.",
+      "citacao": "International HIV assistance fell by 18 percent in 2025",
+      "citacao_fonte_id": "N004",
+      "contexto_historico": "Desde o lançamento do programa PEPFAR em 2003, os Estados Unidos têm desempenhado um papel central no financiamento de redes de tratamento e prevenção de HIV no Sul Global, funcionando como uma alavanca de influência geopolítica e sanitária em países dependentes.",
+      "relacoes_de_trabalho": "Trabalhadores da saúde baseados em comunidades e educadores de pares em países africanos enfrentam o desmantelamento de postos de trabalho e o aumento da precarização com o fechamento de centros de atendimento.",
+      "referencial": [
+        {
+          "ficha_id": "T015",
+          "conceito": "Exportação de capital",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 4",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch04.htm",
+          "trecho": "Typical of the latest stage of capitalism, when monopolies rule, is the export of capital",
+          "idioma": "en",
+          "como_se_aplica": "A dependência sanitária de nações em relação aos fluxos de capital e ajuda pública externa exemplifica a vulnerabilidade financeira perante potências centrais."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a centralização de recursos nas mãos do Estado hegemônico (EUA) e a necessidade urgente de reprodução da força de trabalho e preservação da vida nas nações periféricas.",
+      "analise_materialista": "A interrupção de repasses da USAID ilustra como a reprodução da vida de frações da classe trabalhadora na periferia do sistema capitalista permanece atrelada aos ciclos orçamentários e às flutuações políticas do centro imperialista. A retirada de fundos força a desarticulação de redes de saúde pública comunitária, transferindo os custos sociais da reprodução da força de trabalho para famílias já empobrecidas.",
+      "explicacoes_alternativas": "Analistas liberais atribuem a crise unicamente a escolhas administrativas pontuais de governos e à necessidade de ajuste fiscal doméstico nos EUA, desconsiderando a assimetria estrutural na divisão internacional do trabalho e da saúde.",
+      "hipoteses": [
+        "A descontinuidade dos programas de PrEP e tratamento poderá gerar um aumento a médio prazo nos custos de saúde pública para os governos africanos afetados."
+      ],
+      "limites_da_evidencia": "Os estudos disponíveis cobrem organizações específicas, limitando a generalização quantitativa exata para todo o continente africano.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Correção de erro de digitação no número de pessoas vivendo com HIV ('41 milhão' para '41 milhões'). Substituição da ficha V. I. Lenin, Imperialismo, fase superior do capitalismo por V. I. Lenin, Imperialismo, fase superior do capitalismo, mais adequada para fluxos de ajuda financeira externa.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N004",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "HIV infections rise in several countries as prevention funding falls",
+          "publicado": "2026-12-01",
+          "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls?traffic_source=rss"
+        },
+        {
+          "id": "N045",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Africa's HIV fight crumbles as US funding cuts bite",
+          "publicado": "2026-11-30",
+          "url": "https://www.dw.com/en/africa-s-hiv-fight-crumbles-as-us-funding-cuts-bite/a-80095832?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N062",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Access is key to ending AIDS, UN warns, in call to action",
+          "publicado": "2026-11-30",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168904"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 3,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "USA",
+          "pais": "United States",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 30769700000000,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra a imensa capacidade econômica do Estado hegemônico que decide retirar o financiamento externo."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Ataques à infraestrutura ferroviária e risco de expropriação de propriedades na Ucrânia",
+      "paises_iso3": [
+        "UKR",
+        "RUS"
+      ],
+      "fontes_ids": [
+        "N052",
+        "N067"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a NPR, com a interrupção de voos civis devido à guerra, a população ucraniana depende de trens, alvo de ataques russos em movimento desde o ano anterior.",
+        "Segundo a ONU, monitores de direitos humanos indicam que milhares de ucranianos que fugiriam de suas casas durante a invasão russa enfrentam riscos de confisco ilegal de propriedades em regiões ocupadas."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A NPR enquadra a situação a partir da adaptação cotidiana da população civil frente aos ataques à infraestrutura de transporte. A ONU adota uma perspectiva focada em direitos humanos, destacando a ilegalidade potencial de confiscamentos de moradias em áreas sob ocupação.",
+      "citacao": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally",
+      "citacao_fonte_id": "N067",
+      "contexto_historico": "O conflito armado na Ucrânia, deflagrado em grande escala em 2022, reconfigurou as cadeias logísticas do país e provocou o deslocamento forçado de milhões de pessoas, gerando disputas jurídicas e materiais sobre o controle de terras e ativos imobiliários nas zonas de combate e ocupação.",
+      "relacoes_de_trabalho": "Trabalhadores ferroviários na Ucrânia operam sob risco contínuo de ataques militares, garantindo o funcionamento do principal meio de transporte de passageiros e cargas remanescente.",
+      "referencial": [
+        {
+          "ficha_id": "T021",
+          "conceito": "Direito das nações à autodeterminação",
+          "autor": "V. I. Lenin",
+          "obra": "O direito das nações à autodeterminação",
+          "ano": 1914,
+          "secao": "seção 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch01.htm",
+          "trecho": "the political separation of these nations from alien national bodies",
+          "idioma": "en",
+          "como_se_aplica": "O contexto de ocupação e deslocamento forçado sublinha o impacto sobre a integridade territorial e a soberania das populações afetadas."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a soberania territorial da Ucrânia e a ofensiva militar e administrativa da Federação Russa sobre territórios disputados.",
+      "analise_materialista": "A destruição da infraestrutura ferroviária e a iminência de expropriações de habitações revelam como o conflito militar destrói as condições materiais de reprodução da classe trabalhadora local. A apropriação de imóveis em zonas ocupadas opera como um mecanismo de reconfiguração forçada da propriedade e do controle sobre o espaço social.",
+      "explicacoes_alternativas": "A narrativa oficial russa tende a enquadrar as ações militares como medidas defensivas ou de integração administrativa de territórios históricos, enquanto aliados ocidentais interpretam os fatos estritamente como violações do direito internacional humanitário.",
+      "hipoteses": [
+        "A indefinição jurídica sobre o destino das propriedades de deslocados poderá gerar litígios de longo prazo no pós-guerra."
+      ],
+      "limites_da_evidencia": "As notícias fornecem dados gerais sobre riscos de confisco e ataques logísticos, sem detalhar o volume financeiro exato das perdas materiais ou a extensão jurídica total das ordens de expropriação.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Substituição da ficha V. I. Lenin, Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista) por V. I. Lenin, O direito das nações à autodeterminação para refletir com mais precisão a questão da soberania e integridade territorial face a ocupações.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N052",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Ukrainians adapt to Russian attacks on railway system",
+          "publicado": "2026-12-01",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system"
+        },
+        {
+          "id": "N067",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+          "publicado": "2026-11-30",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168897"
         }
       ],
       "cobertura": {
@@ -838,85 +983,64 @@
       "citacao_verificada": true,
       "dados": [
         {
-          "pais_iso3": "YEM",
-          "pais": "Yemen, Rep.",
-          "indicador": "SL.EMP.VULN.ZS",
-          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
-          "valor": 45.5903738313045,
+          "pais_iso3": "UKR",
+          "pais": "Ukraine",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 214233312784.397,
           "ano": "2025",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Indica a elevada proporção de trabalho vulnerável na estrutura socioeconômica iemenita."
-        },
-        {
-          "pais_iso3": "SAU",
-          "pais": "Saudi Arabia",
-          "indicador": "NE.TRD.GNFS.ZS",
-          "nome_indicador": "Comércio exterior (% do PIB)",
-          "valor": 57.9182238579808,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Demonstra o elevado peso do comércio exterior na dinâmica econômica saudita."
+          "por_que_importa": "Ilustra a contração e a vulnerabilidade da base econômica ucraniana em meio ao conflito prolongado."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
-      "regiao": "Europa",
-      "titulo": "Cooperação industrial bélica entre Alemanha e Ucrânia na produção de drones",
+      "regiao": "Ásia",
+      "titulo": "Expulsão de diplomatas suíços pela Coreia do Norte após sanções sobre acampamento juvenil",
       "paises_iso3": [
-        "DEU",
-        "UKR"
+        "PRK",
+        "CHE"
       ],
       "fontes_ids": [
-        "N042"
+        "N044"
       ],
       "fatos_verificaveis": [
-        "O ministro da Defesa alemão anunciou investimento de cerca de 34 milhões de euros para a fabricação do drone ucraniano 'Babka' na Alemanha, segundo a Deutsche Welle.",
-        "A empresa alemã Wingcopter e a ucraniana Shadow Flytech criaram uma joint venture para viabilizar o projeto, inserido na Aliança de Drones entre União Europeia e Ucrânia, segundo a Deutsche Welle."
+        "Segundo a Deutsche Welle, a Coreia do Norte ordenou a saída do embaixador da Suíça, Sylvain Astier, em 48 horas e anunciou o fechamento de sua missão diplomática em Pyongyang.",
+        "Segundo a Deutsche Welle, a Suíça havia reaberto sua missão em Pyongyang em 19 de outubro de 2026, após mais de seis anos fechada devido à pandemia de COVID-19.",
+        "Segundo a Deutsche Welle, a medida ocorreu após o governo suíço impor sanções a um acampamento juvenil norte-coreano (Songdowon) acusado de submeter crianças ucranianas a doutrinação ideológica.",
+        "Segundo a Korea Central News Agency citada pela Deutsche Welle, Kim Yo Jong declarou que a decisão suíça foi um 'ato hostil aberto' e uma violação da soberania."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A Deutsche Welle enquadra a cooperação como transferência virtuosa de experiência tática ucraniana em troca da infraestrutura industrial e financeira alemã.",
-      "citacao": "combine Ukrainian technologies proven in combat with Europe's industrial production capabilities",
-      "citacao_fonte_id": "N042",
-      "contexto_historico": "Após a invasão russa em 2022, a produção ucraniana de drones expandiu-se em larga escala para suprir necessidades bélicas assimétricas, evoluindo de poucas dezenas de projetos para centenas de empresas locais.",
-      "relacoes_de_trabalho": "O arranjo fabril conecta a engenharia de software e combate ucraniana com operários da indústria de manufatura e tecnologia aeroespacial na Alemanha.",
-      "referencial": [
-        {
-          "ficha_id": "T013",
-          "conceito": "Mercado mundial e produção cosmopolita",
-          "autor": "Karl Marx e Friedrich Engels",
-          "obra": "Manifesto do Partido Comunista",
-          "ano": 1848,
-          "secao": "cap. 1",
-          "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
-          "trecho": "given a cosmopolitan character to production and consumption in every country",
-          "idioma": "en",
-          "como_se_aplica": "Auxilia na compreensão da internacionalização das cadeias de suprimento e do caráter transnacional da produção na indústria armamentista contemporânea."
-        }
-      ],
-      "contradicao_principal": "A contradição entre a urgência militar de produção massiva e barata de armamentos e a busca de rentabilidade e contratos de longo prazo pelo complexo industrial de defesa europeu.",
-      "analise_materialista": "Análise preliminar (fonte única): A leitura materialista sugere que a instalação da manufatura do drone 'Babka' na Alemanha busca salvaguardar a produção contra bombardeios na Ucrânia. Para os capitais de defesa alemães, a joint venture incorpora tecnologias testadas em combate, reduzindo custos de pesquisa e posicionando fornecedores privados para captar encomendas estatais de segurança.",
-      "explicacoes_alternativas": "A visão oficial e liberal sustenta que o acordo atende estritamente a imperativos de solidariedade defensiva e soberania militar para repelir a agressão territorial russa.",
+      "enquadramentos_comparados": "A mídia pública ocidental (Deutsche Welle) enquadra a expulsão como uma reação da Coreia do Norte a medidas de sanções ligadas ao conflito na Ucrânia, enquanto fontes estatais norte-coreanas qualificam a sanção suíça como agressão e violação da soberania.",
+      "citacao": "an open hostile act towards our country",
+      "citacao_fonte_id": "N044",
+      "contexto_historico": "As relações entre a Coreia do Norte e potências ocidentais combinam sanções econômicas e isolamento diplomático. Pyongyang mantém laços estratégicos e militares com Moscou, reabrindo canais de intercâmbio que atraem escrutínio de governos europeus.",
+      "relacoes_de_trabalho": "O acampamento Songdowon opera como espaço de cooperação estatal entre burocracias da Coreia do Norte e da Rússia, sem inserção direta em cadeias de valor capitalistas tradicionais.",
+      "referencial": [],
+      "contradicao_principal": "O choque entre a soberania estatal proclamada pela Coreia do Norte e as sanções e pressões diplomáticas exercidas por Estados ocidentais.",
+      "analise_materialista": "A sanção suíça reflete o alinhamento de Berna com o bloco ocidental nas disputas em torno da guerra na Ucrânia. Para Pyongyang, a soberania sobre seu território é central para sua reprodução política; a intervenção ideológica via sanções é tratada como agressão econômica e política, desencadeando a retaliação diplomática.",
+      "explicacoes_alternativas": "A narrativa liberal sustenta que a Suíça atua na defesa de normas de direitos humanos e proteção infantil, sendo a reação norte-coreana um sintoma de desrespeito às regras internacionais.",
       "hipoteses": [
-        "A criação de joint ventures fora da Ucrânia pode indicar a estruturação duradoura de centros de produção bélica protegidos para conflitos de longo curso na Europa Oriental."
+        "A medida de expulsão visa sinalizar alinhamento com Moscou diante do adensamento das sanções ocidentais."
       ],
-      "limites_da_evidencia": "Matéria baseada exclusivamente em declarações de autoridades e executivos via mídia pública alemã, sem dados sobre cronogramas de entrega ou partilha de propriedade intelectual.",
+      "limites_da_evidencia": "A cobertura restringe-se a um único veículo ocidental e declarações oficiais, carecendo de dados diretos sobre os impactos econômicos internos da medida.",
       "confianca": "baixa",
       "revisao_notas": [
-        "Citação textual corrigida de 'combining' para 'combine', restaurando a exatidão literal do texto de Deutsche Welle.",
-        "Corrigida a justificativa do indicador fabril da Ucrânia, que é de 2025 e não 'anterior à aceleração do conflito'.",
-        "Análise materialista resumida para menos de 80 palavras, cumprindo o limite exigido para notícias de fonte única."
+        "Removidos julgamentos de valor na descrição dos fatos, atribuindo corretamente à fonte.",
+        "Removidos dados oficiais e fichas teóricas por falta de aderência direta e rigorosa aos fatos relatados.",
+        "Reduzida a confiança para baixa devido à fonte única."
       ],
       "fontes": [
         {
-          "id": "N042",
+          "id": "N044",
           "nome": "Deutsche Welle",
           "campo": "Mídia pública ocidental (Alemanha)",
           "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
-          "titulo_original": "Ukraine's expertise comes in handy for international drone alliances",
-          "publicado": "2026-11-28",
-          "url": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-world-4025-xml-mrss"
+          "titulo_original": "Why North Korea expelled Switzerland's diplomats",
+          "publicado": "2026-11-30",
+          "url": "https://www.dw.com/en/why-north-korea-expelled-switzerland-s-diplomats/a-80097522?maca=en-rss-en-world-4025-xml-mrss"
         }
       ],
       "cobertura": {
@@ -925,41 +1049,31 @@
         "campos": 1
       },
       "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "UKR",
-          "pais": "Ukraine",
-          "indicador": "NV.IND.MANF.ZS",
-          "nome_indicador": "Indústria de transformação (% do PIB)",
-          "valor": 8.31869736566018,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Mostra o peso da indústria de transformação no PIB ucraniano em 2025, evidenciando a contração da base fabril sob o esforço de guerra."
-        }
-      ],
+      "dados": [],
       "numeros_nao_verificados": []
     },
     {
       "regiao": "Ásia",
-      "titulo": "Julgamento de Duterte no TPI e a repressão estatal nas Filipinas",
+      "titulo": "Início do julgamento do ex-presidente Rodrigo Duterte no Tribunal Penal Internacional",
       "paises_iso3": [
         "PHL"
       ],
       "fontes_ids": [
-        "N017"
+        "N058"
       ],
       "fatos_verificaveis": [
-        "Segundo a BBC World, o ex-presidente filipino Rodrigo Duterte, de 81 anos, vai a julgamento no Tribunal Penal Internacional (TPI) em Haia por supostos crimes contra a humanidade.",
-        "As acusações decorrem de sua campanha antidrogas, na qual milhares de suspeitos de tráfico foram mortos.",
-        "Se for condenado, Duterte será o primeiro ex-chefe de Estado ou de governo a ser condenado pelo TPI."
+        "Segundo a NPR, o ex-presidente das Filipinas Rodrigo Duterte tornou-se o ex-chefe de Estado asiático a ir a julgamento no Tribunal Penal Internacional (TPI) em Haia.",
+        "Segundo a NPR, Duterte enfrenta três acusações de crimes contra a humanidade por suposta atuação em execuções extrajudiciais em sua campanha antidrogas.",
+        "Segundo a NPR, grupos de direitos humanos estimam cerca de 30.000 mortes desde 2016, enquanto dados oficiais apontam pouco mais de 6.000 óbitos em operações policiais.",
+        "Segundo levantamentos citados pela NPR, pesquisas de opinião nas Filipinas apontam divisão sobre o legado de Duterte e a responsabilidade penal."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A BBC World enquadra o caso sob uma perspectiva liberal-institucional de direitos humanos e responsabilidade internacional, enfatizando o caráter inédito do julgamento de um ex-líder asiático no TPI.",
-      "citacao": "Former Philippine president Rodrigo Duterte is going on trial for alleged crimes against humanity",
-      "citacao_fonte_id": "N017",
-      "contexto_historico": "Rodrigo Duterte governou as Filipinas entre 2016 e 2022, promovendo uma política de segurança marcada pela violência estatal no combate ao narcotráfico, tema que motivou o início de investigações no âmbito do TPI.",
-      "relacoes_de_trabalho": "A política de segurança focou predominantemente áreas urbanas periféricas, atingindo trabalhadores da economia informal e setores precarizados da classe trabalhadora.",
+      "enquadramentos_comparados": "A mídia pública norte-americana enquadra o julgamento como um passo para a responsabilização de líderes e o fortalecimento da justiça internacional, enquanto apoiadores locais enquadram o TPI como voltado a submeter nações do Sul Global.",
+      "citacao": "We call it International Colonial Court",
+      "citacao_fonte_id": "N058",
+      "contexto_historico": "A chamada 'guerra às drogas' nas Filipinas envolveu violência policial e miliciana, servindo como política de segurança e controle social durante a administração de Duterte entre 2016 e 2022.",
+      "relacoes_de_trabalho": "A violência estatal recaiu primordialmente sobre trabalhadores informais, desempregados e moradores de periferias urbanas marginalizadas.",
       "referencial": [
         {
           "ficha_id": "T019",
@@ -971,30 +1085,32 @@
           "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
           "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
           "idioma": "en",
-          "como_se_aplica": "O conceito permite analisar o uso do aparato de segurança estatal na contenção coercitiva de contradições sociais e na repressão de frações empobrecidas da classe trabalhadora."
+          "como_se_aplica": "O aparato repressivo do Estado e a atuação policial manifestam o exercício do poder estatal e a gestão de conflitos sociais nas periferias urbanas."
         }
       ],
-      "contradicao_principal": "Contradição entre o uso do poder repressivo pelo Estado nacional e a supervisão de organismos jurídicos internacionais liberais.",
-      "analise_materialista": "Análise preliminar (evidência escassa): A ação do TPI em relação a Duterte reflete a tensão entre instâncias jurídicas internacionais e governos de países periféricos. A política repressiva operou como instrumento de controle social ostensivo sobre setores precarizados da força de trabalho sob a justificativa do combate ao crime. A atuação do TPI busca mediar excessos estatais sem alterar a estrutura socioeconômica subjacente que produz a marginalização no país.",
-      "explicacoes_alternativas": " A leitura institucional sustenta que a atuação do TPI evidencia a eficácia do direito internacional e a prevalência da responsabilidade universal por violações graves de direitos humanos.",
+      "contradicao_principal": "O conflito entre a soberania jurídica nacional reivindicada por setores políticos locais e a jurisdição de tribunais internacionais.",
+      "analise_materialista": "A 'guerra às drogas' operou como método de disciplinamento e eliminação física de populações empobrecidas nas periferias do capitalismo filipino. O processo no TPI evidencia contradições nas instâncias multilaterais de governança global em relação a lideranças periféricas.",
+      "explicacoes_alternativas": "A perspectiva liberal-institucionalista vê o julgamento como aplicação do Direito global e proteção universal dos direitos humanos contra a impunidade.",
       "hipoteses": [
-        "O julgamento pode impactar o equilíbrio de forças entre os grupos políticos tradicionais e os setores alinhados a organismos internacionais nas Filipinas."
+        "O processo no TPI pode influenciar a polarização política interna nas Filipinas entre facções oligárquicas."
       ],
-      "limites_da_evidencia": "Matéria sucinta de fonte única, sem detalhes sobre os argumentos da defesa de Duterte ou o posicionamento oficial do atual governo filipino.",
-      "confianca": "baixa",
+      "limites_da_evidencia": "A matéria baseia-se em estimativas divergentes de mortalidade e relatos de ativistas e partidários, sem acesso a auditorias independentes completas dos processos judiciais.",
+      "confianca": "média",
       "revisao_notas": [
-        "Mantida a qualificação de análise preliminar devido à escassez de fontes.",
-        "Ajustada a redação do referencial teórico para evitar imputação de julgamento ao autor sobre o fato presente."
+        "Atribuídas todas as afirmações factuais à fonte (NPR).",
+        "Ajustada a confiança para média devido à dependência de estimativas não verificadas de mortalidade.",
+        "Mantida a ficha V. I. Lenin, O Estado e a Revolução com aplicação restrita ao papel do aparato de Estado.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
       ],
       "fontes": [
         {
-          "id": "N017",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+          "id": "N058",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Can Duterte's 'drug war' trial restore faith in international justice?",
           "publicado": "2026-11-30",
-          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice"
         }
       ],
       "cobertura": {
@@ -1003,78 +1119,33 @@
         "campos": 1
       },
       "citacao_verificada": true,
-      "dados": [],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Europa",
-      "titulo": "Recurso judicial de Nicolas Sarkozy sobre financiamento eleitoral",
-      "paises_iso3": [
-        "FRA",
-        "LBY"
-      ],
-      "fontes_ids": [
-        "N026"
-      ],
-      "fatos_verificaveis": [
-        "Segundo a France 24, um tribunal de Paris decidirá sobre o recurso do ex-presidente francês Nicolas Sarkozy no caso relativo ao suposto financiamento líbio de sua campanha eleitoral de 2007.",
-        "Sarkozy nega irregularidades e cumpriu 20 dias de prisão no ano passado antes de ser liberado para aguardar a decisão sobre o recurso.",
-        "Sarkozy exerceu a presidência da França no período de 2007 a 2012."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A France 24 enquadra a matéria no acompanhamento do trâmite processual do recurso, ressaltando explicitamente a negação de ilícitos por parte do ex-presidente.",
-      "citacao": "Paris court to rule Monday on former French President Nicolas Sarkozy’s appeal",
-      "citacao_fonte_id": "N026",
-      "contexto_historico": "Nicolas Sarkozy presidiu a França entre 2007 e 2012, período marcado pela participação central do Estado francês na intervenção militar na Líbia em 2011.",
-      "relacoes_de_trabalho": "O financiamento de campanhas eleitorais relaciona-se à disputa por fundos e influência sobre a máquina estatal, impactando indiretamente as diretrizes econômicas e a regulação das relações de trabalho no país.",
-      "referencial": [],
-      "contradicao_principal": "Contradição entre os mecanismos formais de controle da democracia representativa metropolitana e a suspeita de aportes financeiros externos procedentes de governos periféricos.",
-      "analise_materialista": "Análise preliminar (evidência escassa): As alegações relativas ao financiamento da campanha de 2007 indicam conexões entre a competição política eleitoral no Estado francês e recursos de origem externa. A investigação expõe as vulnerabilidades dos processos eleitorais centrais a fluxos financeiros internacionais, enquanto a tramitação judicial reflete as disputas de institucionalidade e integridade no seio das elites políticas metropolitanas.",
-      "explicacoes_alternativas": "A perspectiva institucional argumenta que o julgamento do recurso demonstra a independência do Poder Judiciário francês e a aplicação isonômica da lei a ex-ocupantes de cargos públicos.",
-      "hipoteses": [
-        "A resolução do recurso influenciará a organização das correntes políticas de direita na França e as normas de prestação de contas de campanhas."
-      ],
-      "limites_da_evidencia": "Despacho curto de fonte única, desprovido de pormenores técnicos sobre as provas apresentadas pela acusação ou sobre a fundamentação do recurso.",
-      "confianca": "baixa",
-      "revisao_notas": [
-        "Removida a citação do referencial teórico (Karl Marx e Friedrich Engels, A Ideologia Alemã) para evitar enquadramento forçado de um processo judicial sobre financiamento eleitoral em categorias de ideologia.",
-        "Reiterada a condição de análise preliminar dada a brevidade da notícia original."
-      ],
-      "fontes": [
+      "dados": [
         {
-          "id": "N026",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "Paris court to rule on Nicolas Sarkozy’s appeal in Libyan campaign funding case",
-          "publicado": "2026-11-30",
-          "url": "https://www.france24.com/en/france/20261130-paris-court-nicolas-sarkozy-appeal-libyan-campaign-funding-case"
+          "pais_iso3": "PHL",
+          "pais": "Philippines",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 33.6220638491652,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Indica a alta proporção de emprego vulnerável na força de trabalho filipina."
         }
       ],
-      "cobertura": {
-        "fontes": 1,
-        "artigos": 1,
-        "campos": 1
-      },
-      "citacao_verificada": false,
-      "dados": [],
       "numeros_nao_verificados": []
     }
   ],
-  "data": "2026-11-30",
-  "gerado_em": "2026-11-30T04:35:12+00:00",
+  "data": "2026-12-01",
+  "gerado_em": "2026-12-01T11:22:33+00:00",
   "modo": "completo",
   "modelos": [
-    "gemini-3.6-flash",
     "gemini-3.7-flash",
-    "gemini-3.8-flash"
+    "gemini-3.5-flash-lite"
   ],
-  "modelo": "gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash",
+  "modelo": "gemini-3.7-flash, gemini-3.5-flash-lite",
   "fontes_consultadas": {
     "Brasil de Fato": "erro_http_404",
     "Peoples Dispatch": "desatualizado",
-    "TeleSUR English": "erro_http_404",
+    "TeleSUR English": "erro_http_413",
     "Africa Is a Country": "ok",
     "Al Jazeera English": "ok",
     "BBC World": "ok",
@@ -1084,9 +1155,9 @@
     "NPR World": "ok",
     "UN News": "ok"
   },
-  "total_noticias_coletadas": 67,
-  "textos_integrais_lidos": 18,
+  "total_noticias_coletadas": 72,
+  "textos_integrais_lidos": 19,
   "fatos_verificados_na_web": 0,
-  "duracao_minutos": 65.5,
+  "duracao_minutos": 25.1,
   "aviso_metodologico": "Referencial teórico declarado: marxismo-leninismo-maoísmo (Marx, Engels, Lenin, Mao Tsé-Tung e Ho Chi Minh). Os trechos citados são curtos e conferidos nas páginas do Marxists Internet Archive; os conceitos são ferramentas de leitura, não provas. Análise gerada por IA a partir de notícias de fontes com perfis editoriais distintos. Números vêm do Banco Mundial (preenchidos pelo código, não pelo modelo). Links e citações são conferidos automaticamente. A verificação na web é uma checagem auxiliar. O contexto histórico vem do conhecimento geral do modelo e deve ser conferido. A análise materialista é uma interpretação, não um fato."
 }
