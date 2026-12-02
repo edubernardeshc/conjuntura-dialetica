@@ -1,0 +1,1089 @@
+{
+  "biblioteca": {
+    "fichas_total": 38,
+    "fichas_conferidas": 38,
+    "ignoradas": []
+  },
+  "avisos_execucao": [
+    "Busca na web sem cota (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite.",
+    "Sem cota na hora da chamada (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.5-flash, gemini-3.6-flash.",
+    "Causa provável: limites do plano gratuito da API do Gemini (modelos Pro e busca na web costumam exigir o plano pago).",
+    "A verificação independente na web não funcionou em nenhum fato: todos os itens ficam 'não verificados'."
+  ],
+  "manchete_do_dia": "Escalada de conflitos regionais, militarização geopolítica e disputas por infraestrutura marcam o cenário internacional",
+  "resumo_executivo": "O noticiário de economia política internacional destaca ataques russos à infraestrutura ucraniana, a visita de Estado de Kim Jong Un à China para mitigar o cerco ocidental, relatórios da ONU sobre destruição no Líbano e a militarização da órbita terrestre. Destacam-se também a interceptação de petroleiro no Mar Arábico, pressões dos EUA por gastos no Ártico, contradições na terceirização migratória, reforma eleitoral na Índia, crise no Iêmen, projetos energéticos no Mediterrâneo Oriental, fechamento de fronteira pela Estônia e ataques da junta militar em Mianmar.",
+  "itens": [
+    {
+      "regiao": "Europa",
+      "titulo": "Ataques russos atingem infraestrutura ucraniana e avariam representação diplomática alemã em Kiev",
+      "paises_iso3": [
+        "RUS",
+        "UKR",
+        "DEU"
+      ],
+      "fontes_ids": [
+        "N011",
+        "N016",
+        "N027",
+        "N030",
+        "N034"
+      ],
+      "fatos_verificaveis": [
+        "Ataques com mísseis e drones atingiram Kharkiv e Kiev em 2 de dezembro de 2026, resultando em pelo menos seis mortos em um terminal de ônibus em Kharkiv e oito em Kiev, segundo autoridades ucranianas.",
+        "Danos provocados por explosões e destroços em Kiev atingiram a área central próxima à Ópera Nacional e danificaram o prédio da embaixada da Alemanha, segundo o presidente Volodymyr Zelensky e relatos locais.",
+        "A residência do embaixador britânico em Kiev sofreu avarias por estilhaços no dia anterior (1 de dezembro), segundo declaração do premiê britânico citada pela BBC.",
+        "O Ministério da Defesa da Rússia declarou ter atacado alvos de infraestrutura de energia e logística em Sumy, Odesa e no Mar Negro, sem confirmar ataques contra Kiev ou Kharkiv e reiterando que não mira alvos civis."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "Autoridades ucranianas e mídia ocidental (BBC, France 24) enquadram os bombardeios como campanha deliberada de terror contra centros urbanos e civis antes do inverno. Comunicados militares russos sustentam tratar-se de ataques de precisão voltados a neutralizar capacidades energéticas e logísticas de uso dual.",
+      "citacao": "energy and logistics infrastructure facilities",
+      "citacao_fonte_id": "N016",
+      "contexto_historico": "Desde a invasão em larga escala em fevereiro de 2022, os ataques contra as redes de distribuição elétrica, transporte e abastecimento têm sido empregados de forma recorrente pela Rússia como instrumento de desgaste logístico e desestabilização da retaguarda socioeconômica ucraniana durante os meses de inverno.",
+      "relacoes_de_trabalho": "Os bombardeios incidem diretamente sobre as condições de trabalho e segurança de operários e servidores dos serviços essenciais (transportes urbanos, manutenção de redes de energia e equipes de emergência), submetidos a jornadas sob risco iminente de bombardeios.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Permite analisar a destruição de infraestruturas estratégicas e o cerco militar como expressões da disputa interimperialista pelo controle territorial e esferas de influência na periferia europeia."
+        }
+      ],
+      "contradicao_principal": "A oposição entre o esforço russo de desestruturar materialmente a sustentação da guerra pelo Estado ucraniano e a tentativa ocidental de preservar as linhas de suprimento e as representações institucionais em Kiev.",
+      "analise_materialista": "O direcionamento de ataques contra terminais de passageiros, entroncamentos logísticos e matriz energética afeta a base material de reprodução cotidiana da força de trabalho e a mobilidade urbana na Ucrânia. A degradação da infraestrutura pública reduz a capacidade operativa interna e onera financeiramente os Estados centrais da OTAN, que arcam com o socorro financeiro e técnico. O impacto em instalações diplomáticas da Alemanha e do Reino Unido explicita a fricção direta nas fronteiras institucionais do bloco ocidental, embora ambos os lados evitem declarar o incidente como ato deliberado de guerra contra representações estrangeiras.",
+      "explicacoes_alternativas": "Abordagens jurídicas e liberais explicam as ações estritamente como crimes de guerra e violações do direito internacional humanitário, concebendo os ataques como tática de intimidação moral contra populações civis.",
+      "hipoteses": [
+        "Os danos físicos em instalações diplomáticas alemãs podem aumentar a pressão interna em Berlim para autorizar novos pacotes de defesa antiaérea.",
+        "A intensificação de ataques logísticos antecede tentativas de paralisação de movimentações militares ucranianas antes do congelamento do terreno no inverno."
+      ],
+      "limites_da_evidencia": "Os despachos não esclarecem se os danos à embaixada alemã resultaram de impacto direto de munição russa ou de destroços decorrentes de interceptações pela artilharia antiaérea ucraniana.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustado 'status_checagem' para 'parcialmente corroborado' para registrar a divergência oficial russa, que nega ataques a civis e não menciona ações em Kiev ou Kharkiv.",
+        "Revisada a descrição de 'como_se_aplica' em V. I. Lenin, Imperialismo, fase superior do capitalismo para evitar afirmações generalizantes sobre intenções e focar na destruição de infraestrutura na disputa interimperialista.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N011",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Several people killed in Russian strike on Ukraine bus station",
+          "publicado": "2026-12-02",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss"
+        },
+        {
+          "id": "N016",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+          "publicado": "2026-12-02",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N027",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Russian strike kills six at Kharkiv bus station, Zelensky demands sanctions",
+          "publicado": "2026-12-02",
+          "url": "https://www.france24.com/en/video/20261202-russian-strike-kills-six-at-kharkiv-bus-station-zelensky-demands-sanctions"
+        },
+        {
+          "id": "N030",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Russia unleashes deadly drone attack on central Kyiv, damaging German embassy",
+          "publicado": "2026-12-02",
+          "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv"
+        },
+        {
+          "id": "N034",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
+          "publicado": "2026-12-02",
+          "url": "https://www.france24.com/en/video/20261202-people-are-extremely-scared-deadly-russian-drone-attack-hits-central-kyiv"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 5,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Kim Jong Un realiza visita de Estado à China para consolidar cooperação estratégica e comercial",
+      "paises_iso3": [
+        "PRK",
+        "CHN"
+      ],
+      "fontes_ids": [
+        "N019",
+        "N052",
+        "N058"
+      ],
+      "fatos_verificaveis": [
+        "Kim Jong Un realizou sua primeira visita categorizada oficialmente como 'visita de Estado' à China desde que assumiu a liderança da Coreia do Norte em 2011, encontrando-se com Xi Jinping em Pequim.",
+        "Ambos os governos concordaram em expandir a cooperação econômica, comercial e o intercâmbio entre partidos e órgãos governamentais.",
+        "Segundo dados das alfândegas chinesas citados pela BBC, o comércio bilateral alcançou US$ 2,7 bilhões no último ano, sendo US$ 2,3 bilhões compostos por exportações da China para a Coreia do Norte.",
+        "A recente abertura da nova ponte sobre o rio Yalu consolida uma rota terrestre prioritária para o fluxo comercial transfronteiriço."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A imprensa ocidental destaca a visita como busca chinesa de alavancagem geopolítica diante dos EUA e contraposição ao recente alinhamento militar entre Pyongyang e Moscou. A cobertura sino-norte-coreana prioriza a continuidade histórica da aliança e a construção de estabilidade mútua ante incertezas externas.",
+      "citacao": "the most special, sincere and durable strategic relations",
+      "citacao_fonte_id": "N019",
+      "contexto_historico": "A China atua como principal parceiro econômico e suporte diplomático da Coreia do Norte há décadas, fornecendo suprimentos vitais de energia e alimentos sob regimes rigorosos de sanções internacionais impostos pela ONU devido aos ensaios nucleares de Pyongyang.",
+      "relacoes_de_trabalho": "O comércio bilateral organiza-se sobre a troca de bens industriais e matérias-primas intermediárias sob regimes de estrita subordinação estatal da força de trabalho norte-coreana e forte assimetria de produtividade industrial a favor das plantas chinesas.",
+      "referencial": [
+        {
+          "ficha_id": "T037",
+          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses, ponto 11",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "idioma": "en",
+          "como_se_aplica": "O conceito elucida a relação assimétrica em que a soberania política norte-coreana convive com profunda dependência material e comercial de suprimentos energéticos e industriais da potência vizinha."
+        }
+      ],
+      "contradicao_principal": "A necessidade de a Coreia do Norte garantir suporte material vital da China para manter a estabilidade interna versus o receio de subordinação econômica e limitação de sua autonomia estratégica.",
+      "analise_materialista": "O enquadramento diplomático formal como 'visita de Estado' consolida o canal de suprimento material indispensável para mitigar o cerco econômico ocidental contra Pyongyang. O fluxo comercial de US$ 2,7 bilhões reflete a dependência norte-coreana de insumos básicos chineses. Para Pequim, a sustentação da infraestrutura transfronteiriça (ponte do rio Yalu) preserva a Coreia do Norte como zona-tampão estável diante de bases e forças militares pró-ocidentais na península coreana, além de contrabalançar a influência que a Rússia vinha acumulando com acordos de cooperação militar com Pyongyang.",
+      "explicacoes_alternativas": "Analistas diplomáticos convencionais enfatizam laços de afinidade ideológica partidária ou motivações de projeção pessoal de liderança para negociar concessões pontuais com Washington.",
+      "hipoteses": [
+        "A inauguração de rotas terrestres modernas sinaliza maior tolerância prática das autoridades alfandegárias chinesas a transações que contornam o monitoramento internacional de sanções.",
+        "O governo norte-coreano busca alternar incentivos entre Moscou e Pequim para barganhar investimentos em infraestrutura e importação de combustíveis."
+      ],
+      "limites_da_evidencia": "Os comunicados oficiais conjuntos omitem compromissos orçamentários exatos, quotas de fornecimento de combustíveis ou termos específicos de apoio financeiro acordados nas reuniões fechadas.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Verificadas cifras de comércio exterior bilateral citadas no texto, confirmadas como reprodução de dados da alfândega chinesa reportados pela BBC.",
+        "Mantida aplicação da ficha V. I. Lenin, Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista), delimitando com precisão o conceito de independência política sob dependência econômica sem atribuir julgamentos ao autor original.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N019",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "North Korea and China pledged closer ties in Kim's first state visit",
+          "publicado": "2026-12-02",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N052",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "publicado": "2026-12-02",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+        },
+        {
+          "id": "N058",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
+          "publicado": "2026-12-01",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 3,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Relatório da ONU sobre crimes de guerra no Líbano e militarização territorial",
+      "paises_iso3": [
+        "ISR",
+        "LBN"
+      ],
+      "fontes_ids": [
+        "N049",
+        "N055",
+        "N068"
+      ],
+      "fatos_verificaveis": [
+        "O Alto Comissariado da ONU para os Direitos Humanos publicou relatório apontando motivos razoáveis para crer que Israel cometeu crimes de guerra e possíveis crimes contra a humanidade no Líbano entre março e junho de 2026.",
+        "O documento da ONU documenta a transferência forçada de centenas de milhares de pessoas no sul do Líbano e a destruição sistemática de 60 aldeias e 23 mil casas pelas forças israelenses.",
+        "O relatório da ONU também determinou que o Hezbollah cometeu possíveis crimes de guerra com ataques indiscriminados e direcionados contra civis no norte de Israel.",
+        "O governo israelense rejeitou categoricamente o relatório, classificando suas conclusões como viesadas e o embaixador em Genebra denominou o documento como 'ode ao Hezbollah'."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública ocidental (DW e NPR) reporta as acusações detalhadas da ONU contra Israel e o Hezbollah, ressaltando o valor do relatório para investigações internacionais futuras. A ONU (UN News) enfatiza a urgência de responsabilização jurídica, reparação às vítimas e fim da impunidade. A diplomacia israelense enquadra a investigação como um ato de parcialidade ideológica que favoreceria o Hezbollah.",
+      "citacao": "forcible transfer",
+      "citacao_fonte_id": "N049",
+      "contexto_historico": "O conflito armado entre Israel e o Hezbollah no Líbano remonta aos anos 1980, quando a organização foi criada como força guerrilheira durante a ocupação militar israelense do sul do Líbano. A região de fronteira tem sido palco de recorrentes incursões e conflitos diretos.",
+      "relacoes_de_trabalho": "A destruição massiva de habitações, infraestruturas civis e terras agrícolas no sul do Líbano desorganiza drasticamente as condições materiais de reprodução da vida das populações trabalhadoras e camponesas locais, ampliando o deslocamento forçado e a vulnerabilidade social.",
+      "referencial": [
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "O conceito auxilia na análise das assimetrias de poder militar e intervenção entre uma potência militar regional e populações de um Estado periférico submetidas à destruição territorial."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a estratégia militar e territorial do Estado israelense e o direito à integridade física, à habitação e à sobrevivência da população civil no Líbano.",
+      "analise_materialista": "A leitura materialista sugere que a destruição sistemática de dezenas de vilarejos e milhares de moradias no sul do Líbano atua como desarticulação deliberada das bases materiais de sustentação comunitária e reprodutiva da população local. Conforme ressaltado pelo Alto Comissariado da ONU, o deslocamento forçado e as táticas de terra arrasada afetam desproporcionalmente frações camponesas e trabalhadoras sem proteção estatal. A paralela condução de ataques por milícias do Hezbollah contra centros urbanos no norte de Israel demonstra a interconexão de ações militares no teatro regional. A recusa das autoridades israelenses em cooperar com os investigadores multilaterais reflete o insulamento geopolítico exercido por Estados com forte suporte militar quando confrontados por normativas jurídicas internacionais.",
+      "explicacoes_alternativas": "A doutrina de defesa israelense argumenta que a infraestrutura militar e os depósitos de armas do Hezbollah foram inseridos em áreas civis, tornando a destruição de edificações uma necessidade operacional para neutralizar ameaças a seu território.",
+      "hipoteses": [
+        "A inviabilização prolongada das condições de habitação no sul do Líbano visa consolidar uma zona desabitada de contenção fronteiriça a longo prazo."
+      ],
+      "limites_da_evidencia": "A ausência de acesso concedido pelas autoridades israelenses à equipe da ONU impediu inspeções diretas e entrevistas no território do norte de Israel.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustado o status de checagem e resumo para precisão em relação às fontes multilaterais e matérias jornalísticas fornecidas.",
+        "Mantida a estrutura conceitual e restrito o enquadramento analítico às evidências diretamente extraídas dos relatórios da ONU contidos nas notícias.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N049",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Israel might have committed war crimes in Lebanon — UN",
+          "publicado": "2026-12-01",
+          "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N055",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "publicado": "2026-12-01",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+        },
+        {
+          "id": "N068",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+          "publicado": "2026-12-01",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168906"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 3,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Global",
+      "titulo": "Militarização da órbita terrestre e competição geopolítica de tecnologias espaciais",
+      "paises_iso3": [
+        "USA",
+        "CHN",
+        "RUS"
+      ],
+      "fontes_ids": [
+        "N006",
+        "N025"
+      ],
+      "fatos_verificaveis": [
+        "O Pentágono confirmou formalmente ter implantado armas de controle espacial em órbita terrestre para defender forças militares dos EUA contra ações hostis.",
+        "Reportagem citando fontes anônimas e declarações do Pentágono afirmam que a China realizou um teste de sistema de arma espacial cinética em órbita baixa em outubro de 2026.",
+        "A porta-voz do Ministério dos Negócios Estrangeiros da China, Mao Ning, declarou que o país defende o uso pacífico do espaço e se opõe à sua militarização e corrida armamentista.",
+        "Reportagens da imprensa alemã citando inteligência ocidental afirmam que a Rússia estaria preparando o lançamento de um satélite com dispositivo nuclear, alegação não confirmada por Moscou."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública ocidental (BBC) e redes internacionais (Al Jazeera) ressaltam a escalada da militarização orbital e os riscos à segurança nacional e infraestrutura digital global. Os governos ocidentais justificam suas ações como defesa necessária, enquanto a diplomacia chinesa sustenta formalmente uma postura de oposição à corrida armamentista no espaço.",
+      "citacao": "China has always upheld the peaceful use of outer space",
+      "citacao_fonte_id": "N025",
+      "contexto_historico": "A competição pelo domínio do espaço sideral teve início na Guerra Fria entre EUA e União Soviética. No século XXI, o crescimento exponencial do número de satélites ativos transformou a órbita terrestre em componente fundamental das telecomunicações civis, economia digital e logística militar.",
+      "relacoes_de_trabalho": "A expansão militar no espaço impulsiona e mobiliza setores de alta tecnologia do complexo industrial-militar, envolvendo contingentes especializados de engenheiros, cientistas de dados e trabalhadores de indústrias extrativas de minerais estratégicos.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "O conceito permite examinar a disputa entre potências centrais pelo controle estratégico de infraestruturas tecnológicas cruciais para o capital monopolista internacional."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a infraestrutura espacial enquanto suporte de utilidade pública e comunicação global e sua transformação em área estratégica de confronto militar geopolítico.",
+      "analise_materialista": "A leitura materialista sugere que a implantação e o teste de sistemas armamentistas no espaço refletem a extensão da rivalidade inter-imperialista para as infraestruturas críticas da economia global. O espaço orbital converteu-se na espinha dorsal das comunicações, geolocalização e inteligência operacional. A integração entre corporações privadas de tecnologia de dados e os departamentos estatais de defesa demonstra como a acumulação de capital no setor de tecnologia da informação está profundamente vinculada à preservação da hegemonia e do poder estratégico das grandes potências.",
+      "explicacoes_alternativas": "Na ótica das relações internacionais tradicionais, o desenvolvimento de armas de controle espacial decorre de um dilema de segurança estrutural, no qual a vulnerabilidade dos ativos orbitais obriga os Estados a investir em capacidades de dissuasão e defesa preventiva.",
+      "hipoteses": [
+        "A intensificação da militarização orbital deve elevar custos operacionais e de seguros para satélites civis e comerciais nos próximos anos."
+      ],
+      "limites_da_evidencia": "Especificações técnicas das armas espaciais implantadas pelos EUA e os relatórios sobre as capacidades espaciais russas e chinesas são mantidos sob sigilo militar, dependendo em parte de matérias com fontes anônimas.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Rebaixado o 'status_checagem' para 'parcialmente corroborado' devido à dependência de fontes anônimas para o teste chinês e relatos de inteligência não confirmados sobre o projeto russo.",
+        "Ajustado o resumo de checagem para explicitar as assimetrias na confirmação oficial entre as ações dos EUA, China e Rússia.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N006",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "As US, China deploy weapons into orbit, Is a space war on the horizon?",
+          "publicado": "2026-12-02",
+          "url": "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon?traffic_source=rss"
+        },
+        {
+          "id": "N025",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "China tested a new space-based weapon, Pentagon says",
+          "publicado": "2026-12-02",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Interceptação de petroleiro no Mar Arábico e repressão a rotas paralelas de hidrocarbonetos",
+      "paises_iso3": [
+        "RUS",
+        "IRN"
+      ],
+      "fontes_ids": [
+        "N023"
+      ],
+      "fatos_verificaveis": [
+        "A Força Naval da União Europeia (Operação Atalanta) abordou o petroleiro Soufia 1 a cerca de 100 km da costa de Omã, constatando que a embarcação navegava sem bandeira, segundo a BBC (BBC World).",
+        "A inspeção foi realizada por tropas espanholas com a cooperação do capitão, encontrando a embarcação sem carga e com 24 tripulantes a bordo, segundo a BBC (BBC World).",
+        "O navio sofreu sanções do Reino Unido, EUA e União Europeia por envolvimento na exportação de petróleo russo e possui histórico de transporte de bruto iraniano e russo para a China, segundo a BBC (BBC World)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC e a União Europeia enquadram a abordagem como aplicação legítima do direito marítimo contra a evasão de sanções. A ausência de declarações de autoridades russas ou iranianas na matéria limita a comparação direta.",
+      "citacao": "tightening the net around Moscow's shadow fleet",
+      "citacao_fonte_id": "N023",
+      "contexto_historico": "A aplicação de regimes de sanções e restrições de preços sobre exportações de petróleo levou à formação de frotas comerciais paralelas para manter o fluxo de combustíveis fósseis rumo a mercados na Ásia.",
+      "relacoes_de_trabalho": "Os 24 tripulantes a bordo atuam sob registros flexíveis ou inexistentes, expostos a riscos de fiscalização militar, detenção e instabilidade jurídica sem proteção regulatória formal.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia na leitura da disputa coercitiva entre blocos pelo controle e bloqueio de rotas marítimas de commodities energéticas."
+        }
+      ],
+      "contradicao_principal": "Conflito entre a coerção estatal para bloquear receitas de exportação de adversários geopolíticos e a necessidade de economias sancionadas escoarem matérias-primas por circuitos alternativos.",
+      "analise_materialista": "Com base na evidência de fonte única (BBC World), a análise possui caráter preliminar. A interceptação do petroleiro reflete a disputa pelo controle das cadeias globais de suprimento de hidrocarbonetos. As sanções e abordagens navais operam como mecanismos extraeconômicos de coerção estatal para elevar os custos do comércio exterior da Rússia e do Irã. Por outro lado, a navegação de frotas paralelas atende à demanda de mercados importadores por energia. A ação militar direta em rotas marítimas evidencia que a regulação do mercado de energia depende do aparato coercitivo dos Estados centrais.",
+      "explicacoes_alternativas": "A interpretação liberal-institucional argumenta que a operação busca unicamente assegurar o cumprimento da Convenção das Nações Unidas sobre o Direito do Mar contra embarcações sem registro formal.",
+      "hipoteses": [
+        "Ações de interceptação podem incentivar a adoção de novas estratégias de alteração de registro de embarcações pelas redes de navegação afetadas."
+      ],
+      "limites_da_evidencia": "Análise limitada ao despacho de um único veículo público britânico (BBC), sem confirmação por parte das autoridades de Omã, Rússia ou Irã.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Atualizado status de checagem para não verificado por ausência de checagem web ou fonte independente.",
+        "Destacado na análise materialista o caráter preliminar por dependência de fonte única (BBC World).",
+        "Rebaixado o nível de confiança de média para baixa devido às limitações de evidência."
+      ],
+      "fontes": [
+        {
+          "id": "N023",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+          "publicado": "2026-12-02",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "IRN",
+          "pais": "Iran, Islamic Rep.",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 60.2426223967467,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra a relevância do comércio exterior na economia iraniana submetida a regimes de sanções."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América do Norte",
+      "titulo": "Pressão dos EUA para expansão de gastos militares dos aliados no Ártico",
+      "paises_iso3": [
+        "USA",
+        "CAN",
+        "GBR"
+      ],
+      "fontes_ids": [
+        "N018"
+      ],
+      "fatos_verificaveis": [
+        "Uma minuta da nova estratégia para o Ártico do Departamento de Defesa dos EUA pressiona Canadá, Reino Unido e aliados da OTAN a ampliarem os gastos militares na região, segundo a BBC (BBC World).",
+        "O rascunho do documento acusa o Canadá de descumprir compromissos na modernização do NORAD e exige a reconstrução de suas forças armadas, segundo a BBC (BBC World).",
+        "O plano prevê a cobrança de capacidades militares adicionais do Reino Unido para o patrulhamento do trecho marítimo entre Groenlândia, Islândia e Reino Unido (GIUK Gap), segundo a BBC (BBC World)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC destaca o tom coercitivo da diretriz do Pentágono e atritos com parceiros. Leituras analíticas dividem-se entre a visão de segurança coletiva da OTAN e a crítica à pressão unilateral dos EUA sobre aliados.",
+      "citacao": "Canada's present contributions to the defense of North America are insufficient",
+      "citacao_fonte_id": "N018",
+      "contexto_historico": "O desgelo no Ártico abriu rotas de navegação e acesso a recursos naturais, intensificando a concorrência estratégica entre grandes potências na região polar.",
+      "relacoes_de_trabalho": "A pressão por maiores orçamentos de defesa direciona recursos públicos para a indústria de armamentos e sistemas militares em detrimento de investimentos sociais civis nos países afetados.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Ilustra a competição geopolítica por recursos e rotas na região polar e a pressão dos EUA para repassar custos militares aos aliados."
+        }
+      ],
+      "contradicao_principal": "Tensão entre o objetivo hegemônico dos EUA de redistribuir custos da infraestrutura militar e a relutância de economias aliadas em comprometer fundos públicos em um contexto de atritos comerciais.",
+      "analise_materialista": "Por se basear em minuta não oficial obtida por fonte única (BBC World), a análise tem caráter preliminar. A diretriz militar expressa a relevância econômica e geopolítica do Ártico com a abertura de passagens marítimas. Ao pressionar Canadá e Reino Unido, a liderança estadunidense busca repassar o encargo financeiro da contenção estratégica a parceiros juniores na OTAN. Sob o prisma materialista, essa exigência canaliza fundos estatais para complexos industriais-militares e expõe contradições entre Estados centrais na alocação de capital e defesa.",
+      "explicacoes_alternativas": "A perspectiva tradicional de segurança internacional sustenta que o realinhamento de gastos busca garantir a interoperabilidade da aliança militar diante da modernização da presença russa e chinesa no Ártico.",
+      "hipoteses": [
+        "A pressão dos EUA pode levar o Canadá a condicionar o aumento de gastos de defesa a concessões em disputas comerciais bilaterais."
+      ],
+      "limites_da_evidencia": "Baseado exclusivamente em rascunho não publicado obtido pela BBC, sem confirmação das autoridades dos países citados.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Ajustado o status de checagem para não verificado diante da ausência de documento oficial público.",
+        "Destacado na análise o caráter preliminar pela dependência de rascunho vazado a uma única fonte (BBC World).",
+        "Rebaixada a confiança de média para baixa devido à natureza não conclusiva do documento vazado."
+      ],
+      "fontes": [
+        {
+          "id": "N018",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "US considering new Arctic strategy that would push allies to ramp up security spending",
+          "publicado": "2026-12-02",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "CAN",
+          "pais": "Canada",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 63.5105049692227,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Indica o grau de abertura e integração comercial da economia canadense diante de pressões externas."
+        },
+        {
+          "pais_iso3": "GBR",
+          "pais": "United Kingdom",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 4002587541846.01,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Dimensiona a produção econômica do Reino Unido frente às exigências de ampliação de despesas militares."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Incêndio em abrigo expõe contradições da terceirização do controle migratório dos EUA",
+      "paises_iso3": [
+        "USA",
+        "CAF"
+      ],
+      "fontes_ids": [
+        "N026"
+      ],
+      "fatos_verificaveis": [
+        "Um incêndio atingiu um prédio na capital da República Centro-Africana (Bangui) que abrigava migrantes deportados dos EUA, segundo a BBC.",
+        "Ao menos cinco pessoas ficaram feridas após pular de janelas para escapar das chamas, segundo um migrante ouvido pela Reuters e citado pela BBC.",
+        "O Departamento de Segurança Interna dos EUA (DHS) afirmou que remoções para terceiros países são uma ferramenta essencial de segurança pública, segundo a BBC."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC destaca os impactos humanitários e as denúncias de grupos de direitos humanos sobre o envio de migrantes a terceiros países sem laços prévios, contrapondo com a declaração oficial do DHS sobre segurança pública.",
+      "citacao": "third country removals are an essential public safety tool",
+      "citacao_fonte_id": "N026",
+      "contexto_historico": "Acordos de terceirização do controle migratório para países terceiros têm sido empregados por governos dos EUA e de outras potências ocidentais para gerir fluxos populacionais despossuídos.",
+      "relacoes_de_trabalho": "Trabalhadores migrantes despossuídos, expulsos de seus países por crises econômicas e conflitos, têm sua mobilidade criminalizada e a custódia transferida a terceiros países.",
+      "referencial": [
+        {
+          "ficha_id": "T037",
+          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses, ponto 11",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "idioma": "en",
+          "como_se_aplica": "O conceito auxilia na interpretação da dependência de Estados periféricos ao aceitarem a custódia de deportados sob acordos com potências centrais."
+        },
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "Permite analisar a assimetria entre nações centrais que gerem fronteiras e nações dependentes que recebem populações removidas."
+        }
+      ],
+      "contradicao_principal": "A contradição entre as políticas de contenção migratória do centro e a precariedade das infraestruturas dos países receptores terceirizados.",
+      "analise_materialista": "Análise preliminar: A leitura materialista sugere que a remoção de migrantes dos EUA para terceiros países periféricos, como a República Centro-Africana, reflete uma estratégia de externalização do controle de fronteiras. Em vez de absorver ou arcar com os custos sociais da força de trabalho excedente e despossuída, o Estado norte-americano transfere a responsabilidade de custódia para governos periféricos, expondo essa população a instalações precárias.",
+      "explicacoes_alternativas": "A justificativa oficial dos EUA sustenta que as remoções para terceiros países constituem medida necessária de segurança pública para afastar indivíduos sem permanência legal regularizada.",
+      "hipoteses": [
+        "Os acordos de transferência de deportados envolvem contrapartidas financeiras ou diplomáticas indiretas entre os governos envolvidos."
+      ],
+      "limites_da_evidencia": "Matéria baseada em relato de única emissora (BBC) citando a Reuters e grupo ativista, sem manifestação do Departamento de Estado dos EUA sobre o incêndio nem verificação independente do local.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Removida a seleção de dados oficiais da CAF (SL.EMP.VULN.ZS) por não ter relação direta demonstrada com os fatos da matéria.",
+        "Ajustado o tom da análise materialista para tom analítico e enquadrado como análise preliminar devido à limitação de fonte única."
+      ],
+      "fontes": [
+        {
+          "id": "N026",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+          "publicado": "2026-12-02",
+          "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Reforma eleitoral na Índia redefine equilíbrio de poder entre regiões",
+      "paises_iso3": [
+        "IND"
+      ],
+      "fontes_ids": [
+        "N040",
+        "N050"
+      ],
+      "fatos_verificaveis": [
+        "A câmara baixa do Parlamento da Índia (Lok Sabha) aprovou emenda constitucional por 363 votos a 166 para expandir o parlamento e redesenhar distritos eleitorais, segundo a DW e a NPR.",
+        "O projeto prevê o aumento da Lok Sabha de 543 assentos para até 824 ou 850, reservando 33% dos assentos para mulheres, segundo a DW e a NPR.",
+        "Oposição e críticos apontam riscos de gerrymandering e redução do peso político relativo dos estados do sul frente ao norte mais populoso, segundo a DW e a NPR."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A DW enfatiza as críticas relativas à falta de controle judicial sobre a comissão de delimitação e questionamentos ao uso de verba pública, enquanto a NPR detalha as divergências demográficas e eleitorais entre o norte e o sul da Índia.",
+      "citacao": "A compromised Delimitation Commission can draw the constituency boundaries",
+      "citacao_fonte_id": "N040",
+      "contexto_historico": "O número de assentos por estado no Parlamento indiano esteve congelado com base no censo de 1971 para evitar penalizar estados do sul que implementaram políticas de controle populacional.",
+      "relacoes_de_trabalho": "Críticos e trabalhadores questionam a alocação de recursos públicos na expansão da classe política legislativa em detrimento de investimentos em serviços sociais e infraestrutura básica.",
+      "referencial": [
+        {
+          "ficha_id": "T010",
+          "conceito": "As ideias da classe dominante",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "A Ideologia Alemã",
+          "ano": 1846,
+          "secao": "Parte I (Feuerbach), seção B, 'Classe dominante e ideias dominantes'",
+          "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
+          "trecho": "The ideas of the ruling class are in every epoch the ruling ideas",
+          "idioma": "en",
+          "como_se_aplica": "Permite analisar como pautas inclusivas legítimas podem ser integradas ao discurso oficial para respaldar reorganizações institucionais amplas."
+        },
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "O conceito serve para examinar a alteração das regras eleitorais como ajuste no aparato estatal frente às disputas entre elites regionais."
+        }
+      ],
+      "contradicao_principal": "A disputa entre a proporcionalidade demográfica estrita na representação e a preservação do equilíbrio político inter-regional no federalismo indiano.",
+      "analise_materialista": "A leitura materialista sugere que a emenda para expansão parlamentar e delimitação distrital reflete uma reorganização do aparato estatal frente às assimetrias demográficas e regionais. A vinculação da reserva de vagas para mulheres ao processo de delimitação atua como elemento de legitimação política. A redivisão das cadeiras com base na população tende a deslocar o peso legislativo para os estados do norte, alterando o equilíbrio de poder com o sul economicamente diferenciado.",
+      "explicacoes_alternativas": "A posição governamental sustenta que a medida é indispensável para viabilizar a cota feminina de um terço e para adequar o número de parlamentares ao crescimento populacional do país.",
+      "hipoteses": [
+        "O redesenho dos distritos eleitorais pela comissão poderá favorecer eleitoralmente o partido governante nas eleições de 2029."
+      ],
+      "limites_da_evidencia": "A aprovação final ainda depende do Senado indiano e da ratificação por metade dos estados, e os mapas distritais concretos ainda não foram desenhados.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Status de checagem alterado para 'parcialmente corroborado' pois as fontes (DW e NPR) pertencem ao mesmo campo de mídia pública ocidental.",
+        "Removida a seleção de dados de emprego vulnerável da Índia por falta de vinculação direta com a reforma eleitoral.",
+        "Nível de confiança ajustado para 'média' diante da tramitação incompleta da reforma.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N040",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Will India's election map reform tilt the political playing field?",
+          "publicado": "2026-12-02",
+          "url": "https://www.dw.com/en/will-india-s-election-map-reform-tilt-the-political-playing-field/a-80118942?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N050",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "publicado": "2026-12-02",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Avanço houthi, separatismo sulista e aprofundamento da crise humanitária no Iêmen",
+      "paises_iso3": [
+        "YEM"
+      ],
+      "fontes_ids": [
+        "N007",
+        "N060"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a ONU (UN News), mais de 380 mil pessoas foram deslocadas no Iêmen desde agosto de 2026 e mais de 18 milhões enfrentam insegurança alimentar aguda.",
+        "De acordo com a Al Jazeera (Al Jazeera English), as forças houthi avançaram a cerca de 60 quilômetros de Áden e cercaram a cidade de Taiz.",
+        "O Conselho Transicional do Sul (STC) realizou ato público em Áden reivindicando a independência do sul do Iêmen (Al Jazeera English).",
+        "O plano de ajuda humanitária da ONU para o Iêmen recebeu menos de 25% dos US$ 2 bilhões necessários em 2026 (UN News)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera foca a dinâmica político-militar de bastidores e os interesses estratégicos regionais (como a atuação dos Emirados Árabes Unidos e da Arábia Saudita junto às facções iemenitas). A ONU prioriza a dimensão humanitária, enfatizando o colapso do cessar-fogo, o desfinanciamento da ajuda e a prisão arbitrária de seus funcionários.",
+      "citacao": "More than 18 million people face acute food insecurity",
+      "citacao_fonte_id": "N060",
+      "contexto_historico": "O Iêmen permaneceu dividido entre dois Estados até a unificação em 1990, seguida por uma guerra civil secessionista em 1994 que deixou ressentimentos políticos não resolvidos no sul. A eclosão do conflito atual em 2014, com a tomada de Sanaa pelos Houthis e a intervenção da coalizão liderada pela Arábia Saudita em 2015, fragmentou o país. O STC, fundado em 2017 com apoio dos Emirados Árabes Unidos, tomou Áden em 2019 e mantém rivalidades recorrentes com o governo apoiado por Riade.",
+      "relacoes_de_trabalho": "A destruição da infraestrutura produtiva e o cerco a centros urbanos empurraram a força de trabalho iemenita para a precarização extrema e o desemprego estrutural, com populações enfrentando salários atrasados e colapso de serviços básicos.",
+      "referencial": [
+        {
+          "ficha_id": "T037",
+          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses, ponto 11",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "idioma": "en",
+          "como_se_aplica": "Aplica-se para descrever como a autoridade estatal iemenita opera sob forte dependência de apoio militar e financeiro externo."
+        }
+      ],
+      "contradicao_principal": "A contradição entre os projetos geopolíticos e militares das potências regionais e a necessidade material de sobrevivência da população iemenita.",
+      "analise_materialista": "O recrudescimento dos conflitos no Iêmen expressa a fratura de um Estado periférico submetido à disputa geopolítica por rotas marítimas estratégicas. O avanço houthi expõe a debilidade do governo apoiado pela Arábia Saudita, enquanto o STC instrumentaliza os reveses governamentais para pleitear a secessão do sul, amparado por interesses dos EAU. A dependência externa e a ausência de base produtiva autônoma deixam o país vulnerável ao colapso humanitário.",
+      "explicacoes_alternativas": "Abordagens liberais argumentam que o impasse decorre da falta de vontade política das lideranças em cumprir acordos diplomáticos ou do extremismo de grupos armados, minimizando os determinantes materiais e a interferência de capitais e armas estrangeiras.",
+      "hipoteses": [
+        "A pressão militar houthi pode forçar negociações bilaterais diretas com a Arábia Saudita, enfraquecendo a autoridade do PLC."
+      ],
+      "limites_da_evidencia": "A indisponibilidade de dados econômicos atualizados em tempo real dificulta a mensuração exata do impacto imediato das interrupções logísticas.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Rebaixada a confiança de alta para média devido à escassez de dados econômicos em tempo real.",
+        "Removida a ficha Mao Tsé-Tung, Sobre a Contradição por inadequação estrito-sensu ao fato.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N007",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Yemen’s southern separatists see opening for resurgence after Houthi gains",
+          "publicado": "2026-12-02",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/2/yemens-southern-separatists-see-opening-for-resurgence-after-houthi-gains?traffic_source=rss"
+        },
+        {
+          "id": "N060",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+          "publicado": "2026-12-02",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168917"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "YEM",
+          "pais": "Yemen, Rep.",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 45.5903738313045,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Indica a elevada proporção de trabalhadores em situação de extrema vulnerabilidade no mercado de trabalho iemenita."
+        }
+      ],
+      "numeros_nao_verificados": [
+        "25%"
+      ]
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Projeto de infraestrutura energética no Mediterrâneo Oriental e disputas geopolíticas entre Grécia, Chipre, Israel e Turquia",
+      "paises_iso3": [
+        "GRC",
+        "CYP",
+        "ISR",
+        "TUR"
+      ],
+      "fontes_ids": [
+        "N048"
+      ],
+      "fatos_verificaveis": [
+        "O projeto Great Sea Interconnector (GSI) prevê conectar as redes elétricas da Grécia, Chipre e Israel por cabo submarino (Deutsche Welle).",
+        "O trecho Grécia-Chipre tem custo estimado em €1,9 bilhão, contando com €657 milhões em financiamento da União Europeia (Deutsche Welle).",
+        "A Turquia contesta o projeto citando direitos sobre áreas marítimas definidos em acordo com a Líbia firmado em 2019 (Deutsche Welle).",
+        "Em agosto de 2026, o grupo francês de investimentos em infraestrutura Meridiam adquiriu participação no projeto GSI (Deutsche Welle)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Deutsche Welle apresenta o projeto como essencial para a segurança energética da UE e a integração de renováveis, retratando as objeções turcas através do prisma de controvérsias de soberania marítima e rivalidade geopolítica no Mediterrâneo.",
+      "citacao": "The GSI, formerly known as the EuroAsia Interconnector, would link the three countries' electricity networks",
+      "citacao_fonte_id": "N048",
+      "contexto_historico": "A ilha de Chipre está dividida desde 1974, após intervenção militar turca e a criação da autoproclamada República Turca do Norte de Chipre, reconhecida apenas por Ancara. A descoberta de campos de gás natural na região e a assinatura de acordos marítimos concorrentes acirraram as disputas por zonas econômicas exclusivas.",
+      "relacoes_de_trabalho": "Grandes projetos de infraestrutura energética mobilizam capital financeiro central e exigem mão de obra especializada da indústria pesada sob regimes contratuais corporativos.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Aplica-se à disputa entre blocos estatais e capitais privados pelo controle de rotas de integração energética e expansão de mercados no Mediterrâneo."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a necessidade de expansão da infraestrutura energética para valorização do capital europeu e os limites geopolíticos das jurisdições estatais contestadas.",
+      "analise_materialista": "O projeto Great Sea Interconnector ilustra a tentativa do capital europeu e financeiro internacional (evidenciada pela subvenção da UE e entrada do fundo francês Meridiam) de integrar redes elétricas e assegurar fluxos energéticos no Mediterrâneo Oriental. Contudo, essa infraestrutura avança sobre geografias marítimas disputadas. A oposição turca expressa a resistência de uma potência regional contra empreendimentos que a contornem, utilizando pressões navais e reivindicações de jurisdição para garantir sua participação na renda energética regional e defender posições geopolíticas.",
+      "explicacoes_alternativas": "Análises de direito internacional interpretam o conflito como um litígio puramente técnico-jurídico sobre a delimitação das plataformas continentais sob a UNCLOS, abstraindo as determinações econômicas subjacentes.",
+      "hipoteses": [
+        "A exigência turca de notificação prévia por escrito visa criar um precedente formal de consentimento que fortaleça suas pretensões de jurisdição marítima."
+      ],
+      "limites_da_evidencia": "A análise baseia-se em um único despacho jornalístico europeu, carecendo de posicionamentos diretos das concessionárias e do governo turco.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Mantida a estrutura sem alterações substantivas; ajustado o texto para evitar juízos sem respaldo na única fonte."
+      ],
+      "fontes": [
+        {
+          "id": "N048",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Greece-Cyprus-Israel power cable faces political and financial hurdles",
+          "publicado": "2026-12-01",
+          "url": "https://www.dw.com/en/greece-cyprus-israel-power-cable-faces-political-and-financial-hurdles/a-80105761?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "GRC",
+          "pais": "Greece",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 83.4516228818392,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o grau de integração dos fluxos externos na economia grega."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Estônia prepara fechamento de fronteira com a Rússia sob acusação de guerra híbrida",
+      "paises_iso3": [
+        "EST",
+        "RUS"
+      ],
+      "fontes_ids": [
+        "N028"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a France 24, a Estônia prepara o fechamento de sua fronteira terrestre com a Rússia em resposta a um aumento de ataques de sabotagem e formas de guerra híbrida.",
+        "Segundo a mesma fonte, a decisão estaria alinhada com medidas anteriores tomadas pela Finlândia."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública ocidental (France 24) enquadra o fechamento da fronteira como uma medida defensiva diante da 'guerra híbrida' atribuída ao Estado russo.",
+      "citacao": "an appropriate response to the escalating threat of Russia",
+      "citacao_fonte_id": "N028",
+      "contexto_historico": "Desde a escalada do conflito na Ucrânia em 2022, os países bálticos e a Finlândia têm militarizado progressivamente suas fronteiras com a Rússia e restringido o trânsito de pessoas e mercadorias, no âmbito da estratégia de contenção da OTAN na Europa Oriental.",
+      "relacoes_de_trabalho": "O fechamento de fronteiras interrompe rotas de trânsito regional e afeta fluxos transfronteiriços de trabalhadores e comércio menor.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "A rivalidade geopolítica expressa disputas de esferas de influência entre potências na Europa Oriental."
+        }
+      ],
+      "contradicao_principal": "A oposição entre a estratégia de segurança e contenção militar imposta na fronteira oriental e os fluxos econômicos e de trânsito transfronteiriços tradicionais.",
+      "analise_materialista": "O fechamento da fronteira terrestre pela Estônia expressa a integração dos Estados bálticos à estrutura da OTAN e da União Europeia, isolando o espaço econômico russo. A leitura materialista sugere que a narrativa de 'guerra híbrida' opera como mecanismo ideológico para justificar a restrição de circulação, alinhando a soberania estoniana aos interesses estratégicos do bloco atlântico.",
+      "explicacoes_alternativas": "A explicação liberal sustenta que o fechamento de fronteiras é estritamente uma medida defensiva de proteção do Estado de direito contra interferências externas.",
+      "hipoteses": [
+        "O fechamento total da fronteira visa acelerar a desconexão econômica entre os Estados bálticos e a economia russa, em linha com as sanções ocidentais."
+      ],
+      "limites_da_evidencia": "A evidência baseia-se em uma única entrevista com analista institucional, carecendo de dados oficiais do governo estoniano sobre os incidentes de sabotagem alegados.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Removido tom definitivo da análise materialista, substituindo 'é a expressão' por 'expressa'.",
+        "Ajustado o referencial V. I. Lenin, Imperialismo, fase superior do capitalismo para evitar jargão interimperialista estrito e focar na leitura de esferas de influência."
+      ],
+      "fontes": [
+        {
+          "id": "N028",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Estonia border closure: After escalating Russian 'sabotage attacks' & other forms of hybrid warfare",
+          "publicado": "2026-12-02",
+          "url": "https://www.france24.com/en/tv-shows/spotlight/20261202-estonia-border-closure-after-escalating-russian-sabotage-attacks-other-forms-of-hybrid-warfare"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "RUS",
+          "pais": "Russian Federation",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 33.7100508676248,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mostra a abertura econômica russa e sua inserção comercial global anterior ao fechamento progressivo de fronteiras."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Junta militar de Mianmar intensifica ataques aéreos e provoca crise humanitária",
+      "paises_iso3": [
+        "MMR"
+      ],
+      "fontes_ids": [
+        "N062",
+        "N069"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a ONU (UNICEF e UN News), mais de uma dezena de crianças foram mortas em ataques aéreos recentes em Mianmar, incluindo um ataque próximo a uma escola na região de Magway.",
+        "Segundo a ONU, strikes adicionais atingiram um local de casamento, um mercado e residências nos estados de Shan e Rakhine.",
+        "Segundo a ONU, o chefe de direitos humanos Volker Türk declarou que a junta militar continua sua campanha de violência apesar de decisão anterior da Corte Internacional de Justiça sobre o povo rohingya."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A ONU enquadra os eventos através de uma ótica humanitária e de direitos humanos, cobrando proteção a civis e o cumprimento de resoluções internacionais.",
+      "citacao": "campaign of violence",
+      "citacao_fonte_id": "N069",
+      "contexto_historico": "Mianmar encontra-se em guerra civil generalizada desde o golpe de Estado de fevereiro de 2021 pelas Forças Armadas (Tatmadaw), gerando deslocamento de populações e fragmentação do controle territorial.",
+      "relacoes_de_trabalho": "O conflito armado destrói infraestruturas produtivas locais, mercados e redes de abastecimento agrícola, precarizando a subsistência de camponeses e trabalhadores urbanos.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "A violência estatal exercida reflete o uso do aparato repressivo de Estado para preservar o poder político frente a oposições armadas."
+        }
+      ],
+      "contradicao_principal": "O antagonismo entre a junta militar no poder e as aspirações de oposição e sobrevivência das minorias étnicas e da população local.",
+      "analise_materialista": "A ofensiva da junta militar evidencia que o exercício do poder estatal em contextos de crise apoia-se em coerção militar direta para conter a desagregação do controle territorial sobre zonas de interesse econômico. A incapacidade das instituições multilaterais de deter a violência expõe os limites diplomáticos perante Estados soberanos armados.",
+      "explicacoes_alternativas": "A perspectiva liberal institucionalista atribui o conflito a um déficit democrático e à falta de diálogo político entre facções internas, defendendo intervenção diplomática.",
+      "hipoteses": [
+        "A intensificação dos bombardeios reflete a perda de controle terrestre da junta sobre áreas periféricas, levando ao uso do poder aéreo."
+      ],
+      "limites_da_evidencia": "Os relatórios baseiam-se em estimativas de agências humanitárias em zonas de conflito de acesso restrito.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustado o tom da análise materialista para manter a sobriedade factual.",
+        "Preservados os dados oficiais vazios por falta de indicadores diretos no corpus.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N062",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+          "publicado": "2026-12-02",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168915"
+        },
+        {
+          "id": "N069",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+          "publicado": "2026-11-30",
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168905"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 2,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    }
+  ],
+  "data": "2026-12-02",
+  "gerado_em": "2026-12-02T17:51:58+00:00",
+  "modo": "completo",
+  "modelos": [
+    "gemini-3.6-flash",
+    "gemini-3.8-flash",
+    "gemini-3.5-flash-lite"
+  ],
+  "modelo": "gemini-3.6-flash, gemini-3.8-flash, gemini-3.5-flash-lite",
+  "fontes_consultadas": {
+    "Brasil de Fato": "erro_http_404",
+    "Peoples Dispatch": "desatualizado",
+    "TeleSUR English": "erro_http_413",
+    "Africa Is a Country": "ok",
+    "Al Jazeera English": "ok",
+    "BBC World": "ok",
+    "The Guardian World": "erro_http_403",
+    "France 24": "ok",
+    "Deutsche Welle": "ok",
+    "NPR World": "ok",
+    "UN News": "ok"
+  },
+  "total_noticias_coletadas": 71,
+  "textos_integrais_lidos": 20,
+  "fatos_verificados_na_web": 0,
+  "duracao_minutos": 21.2,
+  "aviso_metodologico": "Referencial teórico declarado: marxismo-leninismo-maoísmo (Marx, Engels, Lenin, Mao Tsé-Tung e Ho Chi Minh). Os trechos citados são curtos e conferidos nas páginas do Marxists Internet Archive; os conceitos são ferramentas de leitura, não provas. Análise gerada por IA a partir de notícias de fontes com perfis editoriais distintos. Números vêm do Banco Mundial (preenchidos pelo código, não pelo modelo). Links e citações são conferidos automaticamente. A verificação na web é uma checagem auxiliar. O contexto histórico vem do conhecimento geral do modelo e deve ser conferido. A análise materialista é uma interpretação, não um fato."
+}
