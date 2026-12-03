@@ -1,0 +1,1060 @@
+{
+  "biblioteca": {
+    "fichas_total": 38,
+    "fichas_conferidas": 38,
+    "ignoradas": []
+  },
+  "avisos_execucao": [
+    "Busca na web sem cota (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite.",
+    "Sem cota na hora da chamada (erro 429) nos modelos: gemini-3.7-flash, gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash.",
+    "Causa provável: limites do plano gratuito da API do Gemini (modelos Pro e busca na web costumam exigir o plano pago).",
+    "A verificação independente na web não funcionou em nenhum fato: todos os itens ficam 'não verificados'."
+  ],
+  "manchete_do_dia": "Tensões geopolíticas globais, conflitos regionais e reestruturações estatais marcam o cenário internacional nas Américas, Ásia, Europa, Oriente Médio e África",
+  "resumo_executivo": "Investigações nos EUA expõem desvios tecnológicos para a China, enquanto na Ásia ocorrem a cúpula Xi-Kim e debates de defesa no Japão. A Europa lida com a escalada na Ucrânia e julgamentos na França. O Oriente Médio registra ataques Houthis e tensões na Síria. Na África, destacam-se a diplomacia turca na Líbia, reformas na Etiópia e o drama migratório no Senegal. A América Latina enfrenta a projeção penal de El Salvador no Haiti e a expansão de economias ilícitas na Amazônia.",
+  "itens": [
+    {
+      "regiao": "América do Norte",
+      "titulo": "Investigação no Senado dos EUA expõe desvios da Nvidia para o mercado chinês",
+      "paises_iso3": [
+        "USA",
+        "CHN"
+      ],
+      "fontes_ids": [
+        "N008",
+        "N016",
+        "N031",
+        "N034",
+        "N035",
+        "N036",
+        "N041",
+        "N058"
+      ],
+      "fatos_verificaveis": [
+        "O CEO da Nvidia, Jensen Huang, admitiu perante o Comitê Bancário do Senado dos EUA que computadores com chips de inteligência artificial da empresa estão sendo contrabandeados para a China.",
+        "Huang negou ter repassado informações confidenciais a Alice Huang, acusada por autoridades norte-americanas de elos com a inteligência chinesa, ou que a Nvidia tenha vendido chips conscientemente para desvio.",
+        "Parlamentares democratas e republicanos questionaram conflitos de interesse, segurança nacional e o papel de Donald Trump na reintegração de Huang à liderança da empresa, segundo as fontes."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "Veículos públicos ocidentais (BBC, France 24, DW, NPR) centram-se na suposta espionagem chinesa, quebra de compliance e ameaças à segurança nacional dos EUA. A Al Jazeera ressalta a tensão política interna entre os interesses do setor de tecnologia e a retórica nacionalista bipartidária em Washington.",
+      "citacao": "computers are being smuggled with our chips in it",
+      "citacao_fonte_id": "N016",
+      "contexto_historico": "Com o avanço da computação de alto desempenho, os semicondutores tornaram-se o núcleo da disputa tecnológica e produtiva global. Washington instaurou controles de exportação progressivos contra Pequim para refrear o desenvolvimento tecnológico rival. Contudo, as corporações norte-americanas de semicondutores enfrentam dificuldades para conciliar restrições geopolíticas unilaterais com sua dependência estrutural do mercado asiático.",
+      "relacoes_de_trabalho": "A produção e circulação de processadores envolve o trabalho altamente especializado de engenharia e software nos polos centrais e o trabalho fabril e de montagem no Sudeste Asiático. A fiscalização de centros de dados em países intermediários revela a opacidade nas pontas da cadeia global, onde trabalhadores técnicos e intermediários comerciais operam sob pressões de metas corporativas e redes informais de exportação.",
+      "referencial": [
+        {
+          "ficha_id": "T013",
+          "conceito": "Mercado mundial e produção cosmopolita",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "Manifesto do Partido Comunista",
+          "ano": 1848,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
+          "trecho": "given a cosmopolitan character to production and consumption in every country",
+          "idioma": "en",
+          "como_se_aplica": "Ilumina a tensão entre a circulação internacional de mercadorias tecnológicas e as barreiras regulatórias erguidas por Estados nacionais."
+        },
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia na leitura da disputa por semicondutores como expressão da concorrência intercapitalista pelo domínio de setores estratégicos."
+        }
+      ],
+      "contradicao_principal": "Choque entre a exigência estatal norte-americana de preservar o controle geopolítico-militar e o impulso do capital monopolista da Big Tech de lucrar no mercado chinês.",
+      "analise_materialista": "O depoimento de Jensen Huang ilustra as fissuras entre o Estado imperial norte-americano e as grandes corporações de tecnologia. A tentativa de Washington de sufocar a transição produtiva chinesa por meio de restrições de exportação esbarra na natureza das cadeias globais de valor. Como o circuito de montagem e distribuição de servidores se estende por entrepostos no Sudeste Asiático, capitais buscam canais para suprir a demanda da China. O retorno de Huang à direção da Nvidia, respaldado pela cúpula governamental, revela a interpenetração entre o capital monopolista e o Estado burguês: Washington busca disciplinar o setor sem interromper os lucros das multinacionais líderes.",
+      "explicacoes_alternativas": "A perspectiva liberal-institucional sustenta que as falhas decorrem estritamente da complexidade gerencial da cadeia de suprimentos e de desvios éticos de conduta pessoal, passíveis de saneamento por meio de maior fiscalização parlamentar e aprimoramento regulatório.",
+      "hipoteses": [
+        "A tolerância prática a intermediários no Sudeste Asiático atende a incentivos velados para manter receitas no mercado chinês sem violação formal direta das leis norte-americanas.",
+        "O escrutínio no Congresso pode precipitar novas legislações bipartidárias endurecendo a responsabilização de fornecedores de hardware."
+      ],
+      "limites_da_evidencia": "Não há comprovação material pública nas fontes de que a diretoria da Nvidia tenha orientado conscientemente a violação de sanções ou transferência clandestina para Beijing.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removido tom teleológico sobre superlucros e substituído por formulações estritamente ancoradas nas notícias.",
+        "Ajustadas atribuições de fonte e eliminadas inferências não comprovadas sobre a diretoria da Nvidia.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N008",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+          "publicado": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
+        },
+        {
+          "id": "N016",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "publicado": "2026-12-03",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N031",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Nvidia CEO Huang's public hearing reveals new details on timeline discrepancies",
+          "publicado": "2026-12-03",
+          "url": "https://www.france24.com/en/nvidia-ceo-huang-s-public-hearing-reveals-new-details-on-timeline-discrepancies"
+        },
+        {
+          "id": "N034",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Nvidia scandal: CEO Jensen Huang questioned at Senate hearing",
+          "publicado": "2026-12-03",
+          "url": "https://www.france24.com/en/video/20261203-nvidia-scandal-ceo-jensen-huang-questioned-at-senate-hearing"
+        },
+        {
+          "id": "N035",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "REPLAY: Nvidia CEO Jensen Huang testifies before US Congress",
+          "publicado": "2026-12-03",
+          "url": "https://www.france24.com/en/video/20261203-replay-nvidia-ceo-jensen-huang-testifies-before-us-congress"
+        },
+        {
+          "id": "N036",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "'Explosive session': Nvidia CEO Jensen Huang grilled on national security issues",
+          "publicado": "2026-12-03",
+          "url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues"
+        },
+        {
+          "id": "N041",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+          "publicado": "2026-12-03",
+          "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N058",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+          "publicado": "2026-12-02",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+        }
+      ],
+      "cobertura": {
+        "fontes": 5,
+        "artigos": 8,
+        "campos": 5
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "USA",
+          "pais": "United States",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 10.5250313827085,
+          "ano": "2021",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o peso da manufatura na economia norte-americana, contextualizando a estrutura produtiva interna."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Cúpula Xi-Kim consolida alinhamento estratégico e intercâmbio fronteiriço",
+      "paises_iso3": [
+        "PRK",
+        "CHN"
+      ],
+      "fontes_ids": [
+        "N042",
+        "N059"
+      ],
+      "fatos_verificaveis": [
+        "Kim Jong Un realizou uma visita de Estado de três dias a Beijing, a primeira de seu tipo para um líder norte-coreano desde 1982, sendo recebido por Xi Jinping, segundo as agências oficiais e relatos de imprensa.",
+        "Os dois líderes reafirmaram o compromisso de aprofundar a cooperação estratégica bilateral e os intercâmbios através de canais partidários.",
+        "O encontro sucede a recente inauguração da Nova Ponte do Rio Yalu e ocorre após o estreitamento militar e logístico prévio entre a Coreia do Norte e a Rússia."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "DW enfatiza o cálculo tático de Pyongyang de manter apoio militar russo enquanto busca suporte econômico de Beijing, além do uso diplomático da aliança pela China. NPR destaca a centralidade do canal partidário e as perspectivas de reativação de investimentos e comércio bilateral.",
+      "citacao": "special, sincere and durable strategic relations",
+      "citacao_fonte_id": "N042",
+      "contexto_historico": "A aliança entre a República Popular da China e a República Popular Democrática da Coreia remonta ao período da Guerra da Coreia, tendo o tratado de amizade de 1961 como pilar formal. Sob sanções lideradas pelos Estados Unidos e após o fechamento de fronteiras durante a pandemia de COVID-19, a Coreia do Norte diversificou suas relações econômicas e diplomáticas. A retomada de contatos diretos consolida a coordenação entre os governos diante das pressões do bloco ocidental na região.",
+      "relacoes_de_trabalho": "A economia norte-coreana opera sob severo cerco comercial e restrições de insumos impostos pelo regime de sanções ocidental. O restabelecimento de fluxos materiais por infraestruturas como a Nova Ponte do Rio Yalu impacta a circulação de bens e energia, segundo as análises de especialistas citados nas matérias.",
+      "referencial": [
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia na leitura da posição de nações sujeitas a pressões e sanções coordenadas pelo bloco hegemônico ocidental."
+        }
+      ],
+      "contradicao_principal": "A busca de Pyongyang por suporte econômico frente ao cerco internacional versus a necessidade de Beijing de manter contenção estável sem romper equilíbrios com Washington.",
+      "analise_materialista": "O encontro entre Kim Jong Un e Xi Jinping expressa uma convergência impulsionada pela intensificação da rivalidade sistêmica global. A Coreia do Norte, após estabelecer laços de cooperação com a Rússia, utiliza sua posição diplomática para reativar canais comerciais essenciais com a economia chinesa. Para a China, a renovação dos laços via partidos de governo busca assegurar estabilidade em sua fronteira imediata e contenção frente à articulação trilateral entre EUA, Coreia do Sul e Japão. A abertura de vias físicas de escoamento demonstra que acordos diplomáticos assentam-se sobre a reconstrução de fluxos materiais de intercâmbio de energia e bens.",
+      "explicacoes_alternativas": "A teoria realista tradicional das relações internacionais postula que a reunião constitui mero cálculo oportunista de curto prazo, onde Beijing manipula sua influência sobre Pyongyang como carta de barganha antes de entendimentos diplomáticos com os Estados Unidos.",
+      "hipoteses": [
+        "A intensificação dos fluxos bilaterais via pontes fronteiriças pode resultar na ampliação do comércio regional apesar das sanções formais da ONU.",
+        "Beijing busca calibrar o envolvimento norte-coreano na Europa Oriental para não comprometer suas relações econômicas com mercados ocidentais."
+      ],
+      "limites_da_evidencia": "Os detalhes técnicos sobre transferências financeiras, cotas comerciais exatas e acordos militares sigilosos não constam das informações divulgadas pelas agências estatais e veículos de imprensa.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removidas afirmações categóricas sem suporte direto nas fontes sobre os mecanismos internos de reprodução social norte-coreana.",
+        "Ajustada a seleção do referencial teórico para manter apenas fichas estritamente pertinentes.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N042",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "What did North Korea's Kim get out of China state visit with Xi?",
+          "publicado": "2026-12-03",
+          "url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N059",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "publicado": "2026-12-02",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "CHN",
+          "pais": "China",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 37.9563878652312,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Evidencia o grau de inserção comercial externa da China, contextualizando sua capacidade de projetar fluxos econômicos regionais."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Reforma eleitoral na Índia e disputas pela hegemonia representativa",
+      "paises_iso3": [
+        "IND"
+      ],
+      "fontes_ids": [
+        "N026",
+        "N048",
+        "N052",
+        "N057"
+      ],
+      "fatos_verificaveis": [
+        "A Câmara Alta do Parlamento da Índia aprovou o pacote de leis para expandir o tamanho das legislaturas e redesenhar o mapa eleitoral, após aprovação na câmara baixa.",
+        "A legislação vincula a expansão a planos para reservar um terço dos assentos para mulheres.",
+        "O plano prevê o redesenho de fronteiras eleitorais (delimitação), enquanto a oposição expressou preocupações sobre o impacto nas proporções de representação entre estados do norte e do sul e alegou riscos de manipulação partidária.",
+        "Partidos de oposição alegaram que o partido do governo impôs a reforma com pressões, o que o governo negou."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública ocidental (BBC, DW, NPR) destaca as críticas da oposição e de ativistas sobre riscos de gerrymandering e concentração de poder do partido governista (BJP), ao passo que o governo indiano e seus apoiadores defendem a medida como correção da representação demográfica e avanço na inclusão de mulheres.",
+      "citacao": "manufactured a two-thirds majority",
+      "citacao_fonte_id": "N026",
+      "contexto_historico": "A distribuição de assentos parlamentares entre os estados indianos permanecia inalterada com base no censo de 1971. Estados do sul, que reduziram o crescimento populacional, manifestaram preocupações sobre eventual perda de peso político frente aos estados do norte, mais populosos.",
+      "relacoes_de_trabalho": "Com elevada proporção de trabalhadores em empregos vulneráveis, as classes populares permanecem distantes das decisões diretas sobre a reestruturação do aparato político institucional.",
+      "referencial": [
+        {
+          "ficha_id": "T010",
+          "conceito": "As ideias da classe dominante",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "A Ideologia Alemã",
+          "ano": 1846,
+          "secao": "Parte I (Feuerbach), seção B, 'Classe dominante e ideias dominantes'",
+          "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
+          "trecho": "The ideas of the ruling class are in every epoch the ruling ideas",
+          "idioma": "en",
+          "como_se_aplica": "O enquadramento oficial utiliza o argumento da representatividade feminina para legitimar reformas institucionais que reorganizam o peso eleitoral das regiões."
+        }
+      ],
+      "contradicao_principal": "Conflito entre a centralização do poder institucional pelo bloco governista e as reivindicações de autonomia de representação das elites regionais e da oposição.",
+      "analise_materialista": "A análise materialista sugere que a reestruturação das regras eleitorais pelo Estado expressa disputas entre frações das classes dominantes e blocos regionais. O uso da pauta de gênero cumpre papel ideológico de legitimação de um rearranjo institucional que altera a correlação de forças parlamentares em benefício do bloco político no poder, sem alterar as bases da exploração econômica ou a informalidade estrutural do trabalho.",
+      "explicacoes_alternativas": "A perspectiva institucionalista argumenta que a expansão do parlamento é um ajuste técnico necessário para corrigir a desproporção entre eleitores e representantes em um país de grande população.",
+      "hipoteses": [
+        "A reorganização dos distritos eleitorais poderá afetar a distribuição de assentos e a capacidade de mobilização eleitoral de oposições regionais nas eleições gerais de 2029."
+      ],
+      "limites_da_evidencia": "Os detalhes operacionais dos novos mapas de circunscrições e seus efeitos finais sobre o pleito de 2029 não estão definidos nas fontes disponíveis.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustados os fatos verificáveis para refletir fielmente o texto das notícias sem extrapolações sobre o impacto final de 2029.",
+        "Adequação da análise materialista para evitar tom determinista absoluto sobre o ganho do capital.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N026",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+          "publicado": "2026-12-03",
+          "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N048",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Will India's election map reform tilt the political playing field?",
+          "publicado": "2026-12-02",
+          "url": "https://www.dw.com/en/will-india-s-election-map-reform-tilt-the-political-playing-field/a-80118942?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N052",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+          "publicado": "2026-12-03",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
+        },
+        {
+          "id": "N057",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "publicado": "2026-12-02",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 4,
+        "campos": 3
+      },
+      "citacao_verificada": false,
+      "dados": [
+        {
+          "pais_iso3": "IND",
+          "pais": "India",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 71.583962506186,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Indica a alta proporção de emprego vulnerável na força de trabalho da Índia."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Escalação militar na Ucrânia e risco de transbordamento regional da guerra",
+      "paises_iso3": [
+        "RUS",
+        "UKR",
+        "USA"
+      ],
+      "fontes_ids": [
+        "N021",
+        "N054"
+      ],
+      "fatos_verificaveis": [
+        "Ataques aéreos russos atingiram um centro comercial e áreas urbanas em Kyiv, causando mortes e danos a infraestruturas e edifícios diplomáticos.",
+        "O Secretário de Estado dos EUA, Marco Rubio, declarou em reunião da OTAN que o conflito corre risco de se espalhar para outros países.",
+        "A Polônia defendeu que a aliança considere a interceptação de mísseis e drones russos no espaço aéreo ucraniano.",
+        "A Alemanha anunciou o envio de novos lotes de mísseis de defesa aérea IRIS-T para a Ucrânia."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública ocidental enquadra os bombardeios russos como ataques deliberados contra civis e infraestruturas, enquanto autoridades da OTAN debatem a necessidade de respostas mais musculares, incluindo a interceptação de projéteis em território ucraniano.",
+      "citacao": "threat of metastasizing and spreading to other places",
+      "citacao_fonte_id": "N054",
+      "contexto_historico": "O conflito armado em larga escala entre Rússia e Ucrânia intensificou-se desde fevereiro de 2022, inserindo-se em disputas de segurança e expansão geopolítica na Europa Oriental.",
+      "relacoes_de_trabalho": "A destruição de centros urbanos e infraestruturas impacta diretamente as condições de vida e trabalho da população local, submetida aos rigores da economia de guerra.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "O conflito expressa rivalidades interimperialistas e disputas por zonas de influência entre potências e blocos militares no sistema mundial."
+        }
+      ],
+      "contradicao_principal": "Antagonismo geoestratégico entre a expansão da OTAN e a projeção de força da Federação Russa no leste europeu.",
+      "analise_materialista": "O recrudescimento dos ataques aéreos russos e o debate na OTAN sobre interceptações refletem a dinâmica de desgaste militar e inter-relação de interesses estratégicos entre potências centrais, que utilizam o território ucraniano como campo de confronto sem assumir o custo total de uma confrontação direta generalizada.",
+      "explicacoes_alternativas": "A análise diplomática ocidental interpreta as medidas da OTAN e o apoio militar como ações estritamente defensivas para salvaguardar a soberania de Estados independentes contra a agressão armada.",
+      "hipoteses": [
+        "A persistência dos bombardeios pode pressionar os aliados ocidentais a aprofundarem o envolvimento militar direto na defesa do espaço aéreo ucraniano."
+      ],
+      "limites_da_evidencia": "As fontes não fornecem dados completos sobre estoques de armamentos nem detalhes confidenciais sobre o planejamento militar de Moscou ou da OTAN.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Corrigida a atribuição das declarações de Marco Rubio e ajustados os fatos verificáveis para maior precisão em relação às fontes.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N021",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "publicado": "2026-12-03",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N054",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+          "publicado": "2026-12-03",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "UKR",
+          "pais": "Ukraine",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 214233312784.397,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mostra o tamanho da economia ucraniana afetada pelo conflito prolongado."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Escalada de ataques Houthis contra infraestrutura militar e petrolífera saudita",
+      "paises_iso3": [
+        "YEM",
+        "SAU"
+      ],
+      "fontes_ids": [
+        "N018"
+      ],
+      "fatos_verificaveis": [
+        "Autoridades sírias e sauditas relataram a morte de quatro oficiais militares sírios, incluindo o chefe naval Maj Gen Mohammed al-Saud, durante exercício na Arábia Saudita, segundo BBC World.",
+        "O porta-voz militar Houthi Yahya Sarea declarou ter realizado operações contra bases em Jizan e Asir, aeroportos e instalações de infraestrutura, segundo BBC World.",
+        "Autoridades sauditas informaram a criação de uma comissão de investigação e atribuíram inicialmente as mortes a um erro acidental em exercício naval, enquanto funcionários sírios afirmaram à Reuters tratar-se de ataque Houthi, segundo BBC World."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC (BBC World) contrapõe as declarações institucionais da Arábia Saudita e da Síria — que caracterizam o evento como acidente em manobra naval conjunta — às alegações do grupo Houthi e aos relatos de funcionários sírios que atribuem as mortes a um ataque com mísseis balísticos.",
+      "citacao": "an accidental error occurred during a military project",
+      "citacao_fonte_id": "N018",
+      "contexto_historico": "A guerra no Iêmen intensificou-se em 2015 com a intervenção da coalizão liderada pela Arábia Saudita contra os Houthis, que haviam tomado a capital Sanaa em 2014. O cessar-fogo informal deteriorou-se após o anúncio Houthi de embargo marítimo e disputas por rotas de navegação no Mar Vermelho.",
+      "relacoes_de_trabalho": "O conflito armado e o cerco econômico fragilizam as condições de vida da classe trabalhadora iemenita, enquanto instalações cruciais de transporte e energia são convertidas em alvos de guerra.",
+      "referencial": [],
+      "contradicao_principal": "A contradição entre a coalizão liderada pela Arábia Saudita na preservação da hegemonia regional e o movimento Houthi no combate ao bloqueio e no controle de rotas estratégicas.",
+      "analise_materialista": "A leitura materialista sugere que a disputa envolve o controle de gargalos logísticos mundiais, como o estreito de Bab al-Mandab, e de rotas de escoamento de hidrocarbonetos. O envolvimento militar sírio e a resposta armada dos Houthis expressam choques regionais pela manutenção de fluxos comerciais e defesa de infraestruturas estratégicas, embora a confirmação exata da causa da morte dos oficiais dependa de investigações em curso.",
+      "explicacoes_alternativas": "Análises liberais de relações internacionais interpretam o evento primordialmente como uma falha de cooperação defensiva ou um acidente tático isolado em manobras militares de treinamento entre Estados.",
+      "hipoteses": [
+        "A intensificação dos ataques Houthis busca forçar a Arábia Saudita a flexibilizar restrições portuárias e marítimas no Mar Vermelho."
+      ],
+      "limites_da_evidencia": "Os dados disponíveis fundamentam-se em declarações conflitantes dos atores envolvidos, sem verificação independente em campo das causas imediatas das mortes dos oficiais.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Removidos dados oficiais por não sustentarem diretamente o argumento do item conforme as regras.",
+        "Removida ficha V. I. Lenin, Imperialismo, fase superior do capitalismo por não se aplicar diretamente ao fato específico do conflito local conforme as regras estritas.",
+        "Ajustada a confiança para baixa devido à divergência direta e à ausência de verificação independente da causa das mortes.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N018",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+          "publicado": "2026-12-03",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Diplomacia turca e rearranjo de poder na Líbia fracionada",
+      "paises_iso3": [
+        "LBY",
+        "TUR"
+      ],
+      "fontes_ids": [
+        "N050"
+      ],
+      "fatos_verificaveis": [
+        "Mohammad Menfi confirmou que a Cúpula da Parceria África-Turquia ocorrerá em Trípoli, segundo Deutsche Welle.",
+        "A Turquia convidou representantes da administração do leste da Líbia para a cúpula em Trípoli, segundo Deutsche Welle.",
+        "A Turquia entregue três patrulheiros marítimos às autoridades militares do leste da Líbia e detém contratos de construção no país, segundo Deutsche Welle."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Deutsche Welle (Deutsche Welle) destaca os esforços diplomáticos internacionais e turcos para unificar a administração líbia, ressaltando o pragmatismo de Ancara ao manter acordos de segurança com Trípoli e fornecer equipamentos militares à facção do leste.",
+      "citacao": "Turkish construction companies have secured contracts worth billions in recent years",
+      "citacao_fonte_id": "N050",
+      "contexto_historico": "Após a intervenção da OTAN em 2011 que derrubou Muammar Gaddafi, a Líbia fragmentou-se em administrações rivais no oeste e no leste, resultando em paralisia institucional e disputa permanente pelo controle dos recursos petrolíferos.",
+      "relacoes_de_trabalho": "A divisão estatal e a proliferação de milícias precarizam as condições de trabalho e emprego da população líbia, enquanto frações de elite disputam verbas públicas e contratos.",
+      "referencial": [
+        {
+          "ficha_id": "T015",
+          "conceito": "Exportação de capital",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 4",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch04.htm",
+          "trecho": "Typical of the latest stage of capitalism, when monopolies rule, is the export of capital",
+          "idioma": "en",
+          "como_se_aplica": "Ilustra a exportação de capital e contratos de infraestrutura e defesa por empresas turcas no território líbio."
+        }
+      ],
+      "contradicao_principal": "A contradição entre o imperativo de estabilização institucional para atração de investimentos e os interesses das elites político-militares locais em preservar áreas de controle.",
+      "analise_materialista": "A leitura materialista indica que a atuação da Turquia na Líbia envolve a busca por garantir mercados de construção civil, exportações de defesa e delimitações marítimas. Ao dialogar com o governo de Trípoli e com as forças do leste, busca-se assegurar interesses econômicos e contratos, independentemente do arranjo político final.",
+      "explicacoes_alternativas": "A perspectiva diplomática institucional argumenta que a mediação e os convites turcos visam precipuamente restabelecer a estabilidade estatal, evitar novos confrontos armados e criar condições de governabilidade unificada na Líbia.",
+      "hipoteses": [
+        "A aproximação turca com o leste líbio visa garantir a aprovação de acordos de delimitação marítima que ampliem o acesso a jazidas de gás no Mediterrâneo."
+      ],
+      "limites_da_evidencia": "A análise fundamenta-se em uma única matéria jornalística, sem acesso aos termos confidenciais das negociações nem aos detalhes dos contratos de defesa celebrados.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removidos dados selecionados por não sustentarem diretamente o argumento quantitativo no texto corrido.",
+        "Preservada a ficha V. I. Lenin, Imperialismo, fase superior do capitalismo por adequação ao conceito de exportação de capital e contratos externos."
+      ],
+      "fontes": [
+        {
+          "id": "N050",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "International efforts intensify to revive stalled Libya talks",
+          "publicado": "2026-12-02",
+          "url": "https://www.dw.com/en/international-efforts-intensify-to-revive-stalled-libya-talks/a-80108729?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Extradição e processo na França contra ex-assessor sírio por crimes de guerra",
+      "paises_iso3": [
+        "FRA",
+        "SYR"
+      ],
+      "fontes_ids": [
+        "N030",
+        "N045"
+      ],
+      "fatos_verificaveis": [
+        "Bassam al-Hassan foi colocado sob investigação formal na França em conexão com crimes de guerra relativos a ataques com armas químicas na Síria em 2013, segundo fontes judiciais citadas por France 24 e Deutsche Welle.",
+        "Hassan foi extraditado do Líbano para a França e colocado sob custódia pela gendarmerie francesa ao chegar ao Aeroporto Charles de Gaulle, conforme autoridades francesas citadas pelas fontes.",
+        "Segundo a Deutsche Welle, a França emitiu mandado de prisão em novembro de 2023, e o investigado atuou como chefe do gabinete militar e de segurança do palácio presidencial sob Bashar al-Assad, além de gerenciar laços militares com o Irã."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública ocidental (France 24, Deutsche Welle) enquadra o caso como exercício de jurisdição e responsabilização por atrocidades atribuídas ao deposto regime sírio de Bashar al-Assad, enfatizando os ataques de sarin em Ghouta em 2013.",
+      "citacao": "Bassam al-Hassan, a former Syrian general and adviser to deposed president Bashar al-Assad",
+      "citacao_fonte_id": "N030",
+      "contexto_historico": "A guerra civil na Síria, iniciada em 2011, envolveu múltiplos atores estatais e paraestatais, culminando na queda do governo de Bashar al-Assad no final de 2024 e na ascensão de novas autoridades lideradas por Ahmed al-Sharaa.",
+      "relacoes_de_trabalho": "O processo envolve a atuação de aparatos judiciais de um Estado central sobre ex-funcionários de um Estado periférico, sem relação direta com a exploração imediata do trabalho assalariado.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "O uso do aparato judiciário e policial estatal ilustra o exercício de funções repressivas e de coerção institucional por órgãos de Estado."
+        }
+      ],
+      "contradicao_principal": "A jurisdição e a coerção exercidas por Estados centrais versus a ruína e a fragmentação institucional de Estados periféricos submetidos a conflitos prolongados.",
+      "analise_materialista": "A extradição e o julgamento de um ex-oficial sírio por tribunais europeus ilustram como o aparato legal de Estados centrais opera sobre figuras de Estados periféricos afetados por mudanças de regime e conflitos prolongados. A leitura materialista aponta que tais processos ocorrem em um contexto de assimetrias de poder no sistema internacional, onde potências intervêm juridicamente sobre ex-gestores de países derrotados ou em transição.",
+      "explicacoes_alternativas": "A visão liberal-institucional atribui a extradição ao funcionamento de mecanismos de justiça internacional contra a impunidade, desconsiderando as assimetrias geopolíticas e a seletividade na aplicação de tais jurisdições.",
+      "hipoteses": [
+        "O processo judicial pode servir para legitimar a nova ordem política em Damasco e consolidar a influência diplomática ocidental sobre a transição síria."
+      ],
+      "limites_da_evidencia": "Faltam detalhes sobre as garantias processuais específicas da extradição e sobre o acesso a documentos confidenciais de inteligência militar utilizados pelas autoridades francesas.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removido dado selecionado de desemprego da Síria por não sustentar diretamente o argumento central do item.",
+        "Ajustada a análise materialista para evitar termos absolutizantes e adequar ao rigor conceitual.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N030",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks",
+          "publicado": "2026-12-03",
+          "url": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks"
+        },
+        {
+          "id": "N045",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Syria general, Assad adviser extradited to France on war crime charges",
+          "publicado": "2026-12-02",
+          "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Reforma constitucional na Etiópia para transição para o regime presidencialista",
+      "paises_iso3": [
+        "ETH"
+      ],
+      "fontes_ids": [
+        "N015",
+        "N019"
+      ],
+      "fatos_verificaveis": [
+        "Legisladores da Etiópia aprovaram mudanças constitucionais para substituir a república parlamentar por um sistema presidencialista em 2027, segundo Al Jazeera e BBC.",
+        "O primeiro-ministro Abiy Ahmed deverá assumir o cargo de presidente em 9 de abril de 2027, com mandato de seis anos e elegível para uma reeleição, conforme as mesmas fontes.",
+        "As alterações constitucionais removem o Artigo 39, que garantia o direito à secessão, além de parcialmente liberalizar a propriedade da terra e expandir os idiomas oficiais de trabalho de um para cinco, segundo a BBC e a Al Jazeera."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera destaca a recomendação do diálogo nacional e a expansão de idiomas e terras, enquanto a BBC enfatiza a crítica de opositores que apontam a medida como consolidação de poder pessoal por Abiy Ahmed e a supressão do direito de secessão de regiões como o Tigray.",
+      "citacao": "Ethiopia will adopt a presidential system in 2027, to replace the current parliamentary republic",
+      "citacao_fonte_id": "N015",
+      "contexto_historico": "A Etiópia opera sob a constituição de 1995, estruturada em bases étnico-federais após a queda do Derg em 1991. O país enfrentou conflitos armados recentes, incluindo a guerra no Tigray entre 2020 e 2022 e a criação do partido Prosperity Party em 2019.",
+      "relacoes_de_trabalho": "Com alta proporção de emprego vulnerável na economia etíope, a reforma que altera a propriedade da terra impacta as formas de produção e subsistência no setor agrário.",
+      "referencial": [
+        {
+          "ficha_id": "T008",
+          "conceito": "Modo de produção condiciona a vida social e política",
+          "autor": "Karl Marx",
+          "obra": "Prefácio à Contribuição à Crítica da Economia Política",
+          "ano": 1859,
+          "secao": "Prefácio",
+          "url": "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm",
+          "trecho": "conditions the general process of social, political and intellectual life",
+          "idioma": "en",
+          "como_se_aplica": "A reestruturação constitucional e institucional do Estado reflete disputas políticas em torno do controle do poder central e da organização da propriedade."
+        }
+      ],
+      "contradicao_principal": "A centralização do poder estatal sob o Executivo federal versus as aspirações de autonomia e secessão de minorias nacionais e regiões periféricas.",
+      "analise_materialista": "A reforma constitucional na Etiópia consolida o poder da facção liderada por Abiy Ahmed e o Partido da Prosperidade, buscando reformular o federalismo étnico instituído em 1995. A liberalização parcial da propriedade da terra aponta para alterações nas formas de posse e exploração de recursos no campo, afetando a base de subsistência de uma população massivamente camponesa. A centralização política atua como mecanismo institucional para unificar o território sob um comando executivo forte em meio a conflitos regionais.",
+      "explicacoes_alternativas": "A leitura liberal e institucional defende que a transição para o presidencialismo e a reforma da terra visam modernizar a economia, atrair investimentos e mitigar divisões étnicas.",
+      "hipoteses": [
+        "A eliminação do direito constitucional de secessão poderá intensificar conflitos armados regionais com frentes separatistas e afetar a estabilidade do Estado a longo prazo."
+      ],
+      "limites_da_evidencia": "Não há dados pormenorizados sobre o debate interno nas instâncias regionais que aprovaram a emenda, além da oposição formal registrada no Tigray.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustada a análise materialista para evitar termos teleológicos e garantir o rigor conceitual na leitura de base e superestrutura.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N015",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
+          "publicado": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss"
+        },
+        {
+          "id": "N019",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Ethiopia backs plans for Prime Minister Abiy to become president",
+          "publicado": "2026-12-03",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "ETH",
+          "pais": "Ethiopia",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 84.1466153506296,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o peso do emprego vulnerável e da estrutura agrária na economia etíope."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "A intervenção salvadorenha no Haiti e a projeção do Estado penal",
+      "paises_iso3": [
+        "SLV",
+        "HTI"
+      ],
+      "fontes_ids": [
+        "N029"
+      ],
+      "fatos_verificaveis": [
+        "tropas salvadorenhas foram desdobradas no Haiti no final de outubro, segundo a France 24",
+        "o desdobramento ajudou forças haitianas a recuperarem terreno em Port-au-Prince anteriormente dominado por gangues, segundo a France 24",
+        "residentes locais receberam a operação positivamente, mas persistem dúvidas sobre transparência e o futuro político haitiano, segundo a France 24"
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública ocidental enquadra a operação entre a espetacularização marqueteira do governo salvadorenho e o alívio humanitário local, silenciando os nexos entre a ingerência militar e a tutela geopolítica tradicional sobre o Haiti.",
+      "citacao": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground?",
+      "citacao_fonte_id": "N029",
+      "contexto_historico": "O Haiti carrega o peso histórico de ter sido o primeiro Estado livre da América Latina após uma revolução escrava, seguido por um estrangulamento financeiro secular, ocupações militares estrangeiras recorrentes e o desmantelamento sistemático de suas instituições soberanas por potências ocidentais.",
+      "relacoes_de_trabalho": "Com alta vulnerabilidade laboral e desocupação significativa, a força de trabalho haitiana encontra-se fragmentada e submetida à informalidade extrema, servindo de base para a proliferação de milícias armadas no vácuo de serviços públicos.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "O emprego de forças militares atua como instrumento de coerção para gerenciar antagonismos agudos no vácuo de soberania."
+        }
+      ],
+      "contradicao_principal": "A oposição entre a imposição de ordem repressiva por Estados e a soberania popular negada às massas haitianas.",
+      "analise_materialista": "A intervenção de tropas salvadorenhas no Haiti, cobrindo o vácuo deixado por sucessivas missões, reflete a exportação de modelos de controle penal hipertrofiados. Para o governo de El Salvador, a operação funciona como mecanismo de legitimação externa e consolidação de capital político. Para a estrutura haitiana, trata-se da manutenção da tutela externa sob fachada de cooperação, sem alterar as bases materiais da dependência e da miséria.",
+      "explicacoes_alternativas": "A perspectiva liberal institucional enxerga a operação como cooperação pragmática necessária para restaurar o monopólio estatal da força e garantir a segurança civil indispensável ao investimento privado.",
+      "hipoteses": [
+        "A presença de tropas salvadorenhas serve aos interesses de alinhamento diplomático de El Salvador com potências ocidentais em troca de flexibilização financeira."
+      ],
+      "limites_da_evidencia": "A ausência de dados operacionais detalhados e de auditorias independentes impede verificar a extensão real do controle territorial e o impacto de longo prazo sobre a população.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Removidos valores numéricos do texto corrido sobre desemprego em HTI.",
+        "Ajustada a descrição do referencial V. I. Lenin, O Estado e a Revolução para evitar extrapolações não suportadas."
+      ],
+      "fontes": [
+        {
+          "id": "N029",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground?",
+          "publicado": "2026-12-03",
+          "url": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "HTI",
+          "pais": "Haiti",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 76.0358540841877,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o nível de vulnerabilidade laboral que alimenta a desestruturação social no Haiti."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Tragédia na rota migratória da África Ocidental rumo às Canárias",
+      "paises_iso3": [
+        "SEN",
+        "ESP"
+      ],
+      "fontes_ids": [
+        "N022",
+        "N069"
+      ],
+      "fatos_verificaveis": [
+        "mais de 100 pessoas morreram em naufrágio de barco migratório partido do Senegal rumo às Canárias, segundo a BBC e a ONU",
+        "a embarcação partiu de Bargny em 21 de novembro e encalhou após 10 dias no mar, segundo a BBC",
+        "o primeiro-ministro do Senegal visitou Bargny em 2 de dezembro e anunciou medidas de repressão ao tráfico de pessoas e programas de emprego jovem, segundo a BBC"
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC e a ONU enquadram o evento como uma crise humanitária decorrente de redes de tráfico de pessoas e dificuldades econômicas locais, focando na gestão policial de fronteiras e nos planos estatais de contenção.",
+      "citacao": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands",
+      "citacao_fonte_id": "N069",
+      "contexto_historico": "A precarização do litoral senegalês decorre de pressões sobre os estoques pesqueiros e de décadas de ajustes estruturais e políticas econômicas que dificultam a subsistência local.",
+      "relacoes_de_trabalho": "O colapso das atividades tradicionais de pesca e a escassez de trabalho assalariado formal empurram a juventude senegalesa para a arriscada migração em busca de inserção precária no mercado de trabalho europeu.",
+      "referencial": [
+        {
+          "ficha_id": "T004",
+          "conceito": "Acumulação de riqueza e de miséria (lei geral)",
+          "autor": "Karl Marx",
+          "obra": "O Capital, Livro I",
+          "ano": 1867,
+          "secao": "cap. 25 (ed. inglesa; cap. 23 nas edições brasileiras)",
+          "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch25.htm",
+          "trecho": "accumulation of misery, agony of toil, slavery, ignorance, brutality, mental degradation",
+          "idioma": "en",
+          "como_se_aplica": "O fluxo migratório em massa reflete processos de expulsão de trabalhadores de seus meios tradicionais de subsistência, gerando miséria extrema."
+        }
+      ],
+      "contradicao_principal": "A oposição entre a espoliação econômica dos recursos da periferia e a repressão policial à mobilidade da força de trabalho gerada por essa mesma dinâmica.",
+      "analise_materialista": "O êxodo de trabalhadores senegaleses pela rota atlântica é a expressão dramática da destruição de bases produtivas locais. O Estado senegalês, sob pressão de parceiros estrangeiros, atua reprimindo o trânsito migratório e implementando paliativos, enquanto economias centrais absorvem essa força de trabalho desvalorizada para funções precarizadas.",
+      "explicacoes_alternativas": "A leitura liberal atribui o fenômeno à ação criminosa de redes de contrabandistas e à falha de governança econômica local, defendendo maior cooperação policial bilateral e investimentos em capacitação profissional.",
+      "hipoteses": [
+        "O endurecimento das patrulhas marítimas no Senegal desvia as rotas para pontos ainda mais distantes e letais, aumentando a lucratividade dos contrabandistas."
+      ],
+      "limites_da_evidencia": "Os números exatos de vítimas fatais divergem entre estimativas locais e relatos de agências internacionais, dificultando a contabilização exata dos desaparecidos.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Retirados dados numéricos literais (como a contagem exata de chegadas a Espanha) do texto e mantidos apenas na lógica qualitativa, conforme as regras de integridade.",
+        "Ajustada a análise materialista para evitar termos especulativos não contidos estritamente nas notícias.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N022",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+          "publicado": "2026-12-03",
+          "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N069",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "New West Africa sea tragedy believed to leave more than 100 dead",
+          "publicado": "2026-12-02",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168916"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Proposta de submarinos nucleares e o debate de defesa no Japão",
+      "paises_iso3": [
+        "JPN"
+      ],
+      "fontes_ids": [
+        "N049"
+      ],
+      "fatos_verificaveis": [
+        "O governo do Japão indicou a intenção de abrir discussões sobre o desenvolvimento de submarinos de propulsão nuclear na atualização de documentos de segurança nacional (segundo Deutsche Welle).",
+        "Segundo Keizo Kitagawa, a mudança na estratégia japonesa responde a um ambiente de segurança em rápida transformação no Pacífico e aos custos e vantagens operacionais da tecnologia (segundo Deutsche Welle).",
+        "Organizações pacifistas e oposição criticam o plano por potencial violação da constituição pacifista e das leis sobre o uso pacífico de energia atômica (segundo Deutsche Welle)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública ocidental (Deutsche Welle) enquadra a discussão a partir da dicotomia entre a necessidade de dissuasão militar frente à expansão naval de potências vizinhas e os temores de remilitarização e quebra de princípios antinucleares.",
+      "citacao": "Japan's nuclear-powered submarine plans open divisive defense debate",
+      "citacao_fonte_id": "N049",
+      "contexto_historico": "Desde o fim da Segunda Guerra Mundial e os bombardeios atômicos de Hiroshima e Nagasaki, o Japão mantém uma constituição pacifista que limita suas forças a uma postura estritamente defensiva, proibindo o desenvolvimento de armamentos nucleares ofensivos.",
+      "relacoes_de_trabalho": "O debate sobre investimentos militares vultosos levanta preocupações de ativistas sobre desvio de recursos públicos, embora o texto não traga dados concretos sobre contratos de trabalho ou impactos diretos nas relações laborais.",
+      "referencial": [],
+      "contradicao_principal": "A contradição entre a exigência de projeção de poder militar interestatal na Ásia-Pacífico e as restrições jurídicas e políticas internas decorrentes do pacto pacifista pós-guerra.",
+      "analise_materialista": "A leitura materialista sugere que a reorientação da estratégia de defesa japonesa reflete pressões estruturais da concorrência interimperialista no Pacífico e as demandas por maior integração militar de aliados. Contudo, na ausência de dados aprofundados sobre a cadeia produtiva de defesa, tal leitura permanece em nível preliminar.",
+      "explicacoes_alternativas": "A interpretação liberal-institucionalista sustenta que a aquisição de submarinos nucleares é uma resposta puramente racional de dissuasão defensiva frente ao aumento da frota submarina de países vizinhos na Ásia.",
+      "hipoteses": [
+        "A pressão dos Estados Unidos para que aliados assumam maiores fardos financeiros e militares no Indo-Pacífico condiciona a guinada estratégica de Tóquio."
+      ],
+      "limites_da_evidencia": "A evidência restringe-se a informes de imprensa e declarações de um analista e de um ativista, sem acesso aos documentos oficiais detalhados do governo japonês.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removida ficha V. I. Lenin, Imperialismo, fase superior do capitalismo do referencial por falta de comprovação de monopólios ou rivalidade imperialista estruturada no texto.",
+        "Ajustada a análise materialista para caráter preliminar devido à escassez de dados sobre a base produtiva."
+      ],
+      "fontes": [
+        {
+          "id": "N049",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Japan's nuclear-powered submarine plans open divisive defense debate",
+          "publicado": "2026-12-02",
+          "url": "https://www.dw.com/en/japan-s-nuclear-powered-submarine-plans-open-divisive-defense-debate/a-80116889?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "Expansão de facções criminosas e economias ilícitas na Amazônia brasileira",
+      "paises_iso3": [
+        "BRA"
+      ],
+      "fontes_ids": [
+        "N005"
+      ],
+      "fatos_verificaveis": [
+        "O Fórum Brasileiro de Segurança Pública apontou que grupos criminosos operam em 423 dos 772 municípios da Amazônia brasileira, duplicando o alcance nos últimos três anos (segundo Al Jazeera).",
+        "O Comando Vermelho atua em 346 cidades da região e o Primeiro Comando da Capital em 120 (segundo Al Jazeera).",
+        "As facções diversificaram fontes de renda para garimpo ilegal e extração de madeira, utilizando a infraestrutura local para lavagem de dinheiro e controle territorial (segundo Al Jazeera)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A cobertura da mídia financiada pelo Estado (Al Jazeera) enfatiza os impactos socioambientais sobre comunidades indígenas e critica abordagens estritamente militarizadas promovidas por potências externas, contrapondo-as à necessidade de reformas estruturais.",
+      "citacao": "Report finds illicit groups expanding their reach across Brazilian Amazon",
+      "citacao_fonte_id": "N005",
+      "contexto_historico": "A expansão de redes criminosas na Amazônia insere-se no processo histórico de integração da região a atividades extrativistas, marcado pela grilagem de terras públicas e violência contra povos originários.",
+      "relacoes_de_trabalho": "O garimpo ilegal e a exploração madeireira associam-se a condições de trabalho precarizadas e à desestruturação das formas tradicionais de subsistência das comunidades locais (segundo Al Jazeera).",
+      "referencial": [],
+      "contradicao_principal": "A contradição entre a expansão de cadeias de valor ilícitas voltadas à acumulação privada de capital e a preservação dos territórios tradicionais das comunidades locais.",
+      "analise_materialista": "A leitura materialista indica que o crescimento de facções na Amazônia expressa a penetração de capitais ligados a economias ilícitas articuladas com o garimpo e a extração madeireira. A fragilidade institucional e o vazio de governança criam condições para que redes criminosas exerçam controle territorial e econômico, embora a ausência de dados financeiros detalhados limite conclusões sobre fluxos globais.",
+      "explicacoes_alternativas": "A perspectiva liberal de segurança pública atribui a expansão criminosa exclusivamente a falhas operacionais das polícias estaduais e à corrupção institucional pontual, defendendo maior repressão militarizada.",
+      "hipoteses": [
+        "A articulação entre o narcotráfico e o capital minerador clandestino gera uma simbiose econômica que dificulta o combate às redes criminosas por vias puramente policiais."
+      ],
+      "limites_da_evidencia": "O relatório mapeia a presença de grupos com base em metodologias de ONGs, carecendo de um detalhamento exato dos fluxos financeiros transnacionais associados às redes.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removida ficha Karl Marx, O Capital, Livro I do referencial por ausência de dados históricos sobre acumulação primitiva no escopo estrito da notícia.",
+        "Suavizada a atribuição de causalidade na análise materialista.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N005",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Report finds illicit groups expanding their reach across Brazilian Amazon",
+          "publicado": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon?traffic_source=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    }
+  ],
+  "data": "2026-12-03",
+  "gerado_em": "2026-12-03T22:03:43+00:00",
+  "modo": "completo",
+  "modelos": [
+    "gemini-3.7-flash",
+    "gemini-3.8-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash"
+  ],
+  "modelo": "gemini-3.7-flash, gemini-3.8-flash, gemini-3.5-flash-lite, gemini-3.6-flash, gemini-3.5-flash",
+  "fontes_consultadas": {
+    "Brasil de Fato": "erro_http_404",
+    "Peoples Dispatch": "desatualizado",
+    "TeleSUR English": "erro_http_404",
+    "Africa Is a Country": "ok",
+    "Al Jazeera English": "ok",
+    "BBC World": "ok",
+    "The Guardian World": "erro_http_403",
+    "France 24": "ok",
+    "Deutsche Welle": "ok",
+    "NPR World": "ok",
+    "UN News": "ok"
+  },
+  "total_noticias_coletadas": 72,
+  "textos_integrais_lidos": 20,
+  "fatos_verificados_na_web": 0,
+  "duracao_minutos": 28.1,
+  "aviso_metodologico": "Referencial teórico declarado: marxismo-leninismo-maoísmo (Marx, Engels, Lenin, Mao Tsé-Tung e Ho Chi Minh). Os trechos citados são curtos e conferidos nas páginas do Marxists Internet Archive; os conceitos são ferramentas de leitura, não provas. Análise gerada por IA a partir de notícias de fontes com perfis editoriais distintos. Números vêm do Banco Mundial (preenchidos pelo código, não pelo modelo). Links e citações são conferidos automaticamente. A verificação na web é uma checagem auxiliar. O contexto histórico vem do conhecimento geral do modelo e deve ser conferido. A análise materialista é uma interpretação, não um fato."
+}
