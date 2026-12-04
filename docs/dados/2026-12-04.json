@@ -1,0 +1,1081 @@
+{
+  "biblioteca": {
+    "fichas_total": 38,
+    "fichas_conferidas": 38,
+    "ignoradas": []
+  },
+  "avisos_execucao": [
+    "Busca na web sem cota (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite.",
+    "Sem cota na hora da chamada (erro 429) nos modelos: gemini-3.7-flash, gemini-3.8-flash.",
+    "Causa provável: limites do plano gratuito da API do Gemini (modelos Pro e busca na web costumam exigir o plano pago).",
+    "A verificação independente na web não funcionou em nenhum fato: todos os itens ficam 'não verificados'."
+  ],
+  "manchete_do_dia": "Tensões geopolíticas, disputas estatais e rearranjos econômicos marcam o cenário global",
+  "resumo_executivo": "A conjuntura global reflete contradições geopolíticas e econômicas. Os EUA tensionam a cadeia de semicondutores e tutelam a transição política venezuelana. O Paraguai atua contra contágio bancário e o Canadá flexibiliza metas ambientais. Na Ásia, observam-se alianças estratégicas e fraturas de elite na Índia e Filipinas. No Oriente Médio, destacam-se o controle de rotas de mercadorias, o aliciamento de trabalhadores iraquianos para a Rússia e desdobramentos da crise síria.",
+  "itens": [
+    {
+      "regiao": "Global",
+      "titulo": "Audiência de Jensen Huang expõe tensões entre controle tecnológico e circuitos globais de semicondutores",
+      "paises_iso3": [
+        "USA",
+        "CHN"
+      ],
+      "fontes_ids": [
+        "N016",
+        "N043"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a BBC World e a Deutsche Welle, o CEO da Nvidia, Jensen Huang, declarou em audiência no Senado dos EUA acreditar que computadores contendo chips avançados da empresa estão sendo contrabandeados para a China por meio de intermediários.",
+        "De acordo com a BBC World, Huang admitiu ter mantido relacionamento extraconjugal com Alice Huang, empresária ligada à cliente Megaspeed, mas negou repasse de informações sigilosas ou ciência de supostas ligações dela com a inteligência chinesa.",
+        "Conforme noticiado pela Deutsche Welle, senadores republicanos e democratas questionaram falhas de segurança e investigaram laços financeiros de Huang com Donald Trump, que apoiou sua recondução ao cargo de CEO."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC World enfatiza o desgaste pessoal e político do executivo perante o comitê do Senado e a apuração sobre o relacionamento íntimo. A Deutsche Welle privilegia as implicações para a rivalidade tecnológica sino-americana e os questionamentos partidários sobre doações políticas.",
+      "citacao": "regretfully, I do believe that computers are being smuggled with our chips in it",
+      "citacao_fonte_id": "N016",
+      "contexto_historico": "A indústria de semicondutores tornou-se o centro estratégico da rivalidade sino-americana pela liderança em inteligência artificial e computação avançada. Desde a imposição de controles de exportação pelo Departamento de Comércio dos EUA, canais indiretos no Sudeste Asiático têm sido objeto de crescente fiscalização governamental sobre transferências de tecnologia de ponta.",
+      "relacoes_de_trabalho": "A divisão internacional do trabalho no setor tecnológico concentra o design de ponta e patentes em corporações dos EUA, com montagem e logística distribuídas por centros globais, criando cadeias complexas onde o monitoramento direto da circulação final das mercadorias torna-se altamente fragmentado.",
+      "referencial": [
+        {
+          "ficha_id": "T013",
+          "conceito": "Mercado mundial e produção cosmopolita",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "Manifesto do Partido Comunista",
+          "ano": 1848,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
+          "trecho": "given a cosmopolitan character to production and consumption in every country",
+          "idioma": "en",
+          "como_se_aplica": "Permite analisar como a dispersão transnacional de redes comerciais e cadeias de suprimentos desafia barreiras e sanções estatais unilaterais."
+        },
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia na compreensão da disputa entre potências estatais pelo domínio e contenção de mercados e setores monopolistas de ponta."
+        }
+      ],
+      "contradicao_principal": "A busca corporativa por lucros no mercado mundial em oposição aos imperativos estatais de segurança nacional e contenção tecnológica.",
+      "analise_materialista": "A leitura materialista sugere que o depoimento reflete a fricção entre o imperativo de valorização do capital tecnológico privado e as exigências geopolíticas de contenção do Estado norte-americano. Enquanto corporações de semicondutores buscam ampliar mercados globais operando por nós intermediários como Cingapura e Malásia, o aparato estatal tenta impor barreiras para restringir o desenvolvimento tecnológico chinês. A constatação de vazamentos na cadeia distributiva sinaliza como a circulação mercantil internacional tende a transbordar restrições institucionais. As acusações de favorecimento político e doações financeiras expressam tensões e disputas distributivas no interior da própria classe dominante norte-americana.",
+      "explicacoes_alternativas": "Abordagens liberais e institucionalistas argumentam que o caso reflete estritamente falhas individuais de conduta executiva, lapsos de conformidade aduaneira corporativa e necessidades de aprimoramento de auditoria interna, sem contradições sistêmicas entre o mercado e o Estado.",
+      "hipoteses": [
+        "Controles mais rígidos de exportação podem acelerar investimentos estatais diretos da China para atingir autossuficiência tecnológica na cadeia de semicondutores."
+      ],
+      "limites_da_evidencia": "Os autos do depoimento e as reportagens não fornecem auditoria independente sobre o volume real de semicondutores desviados nem confirmação forense sobre vínculos de espionagem estatal.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Ajustado 'status_checagem' para 'não verificado' e reduzida a 'confianca' para 'media' devido à ausência de verificação web e dependência exclusiva de mídia pública ocidental sem resposta da parte chinesa.",
+        "Ajustada a redação da análise materialista para tom analítico hipotético ('A leitura materialista sugere...').",
+        "Refinada a formulação de 'como_se_aplica' nos referenciais teóricos para evitar afirmações absolutas."
+      ],
+      "fontes": [
+        {
+          "id": "N016",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "publicado": "2026-12-04",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N043",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+          "publicado": "2026-12-03",
+          "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "USA",
+          "pais": "United States",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 25.0160172978284,
+          "ano": "2024",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mostra a exposição do produto interno dos EUA ao comércio transfronteiriço."
+        },
+        {
+          "pais_iso3": "CHN",
+          "pais": "China",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 24.7344421687689,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Evidencia a forte base de manufatura chinesa demandante de insumos tecnológicos."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "Retorno de Edmundo González à Venezuela em cenário de transição política tutelada",
+      "paises_iso3": [
+        "VEN"
+      ],
+      "fontes_ids": [
+        "N019",
+        "N037",
+        "N053"
+      ],
+      "fatos_verificaveis": [
+        "Segundo BBC World, France 24 e NPR World, o diplomata Edmundo González Urrutia retornou a Caracas após cerca de dois anos de exílio na Espanha.",
+        "De acordo com os três veículos, o retorno ocorreu após a captura e destituição de Nicolás Maduro por forças dos EUA em janeiro, estando o país sob gestão interina chefiada por Delcy Rodríguez.",
+        "Conforme a NPR World e a BBC World, a Assembleia Nacional anunciou a revogação de inabilitações eleitorais contra opositores, e Delcy Rodríguez manifestou intenção de conceder indultos a envolvidos em protestos.",
+        "A NPR World aponta que o governo dos EUA optou por articular diretamente com Delcy Rodríguez, mantendo a liderança opositora de María Corina Machado fora do comando direto da transição."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "BBC World e France 24 destacam a mobilização popular de acolhida e o discurso de restabelecimento institucional. A NPR World enfatiza a contradição política de Washington negociar com Delcy Rodríguez enquanto escanteia frações oposicionistas lideradas por María Corina Machado.",
+      "citacao": "we are going with hope to restore the country's democratic institutions",
+      "citacao_fonte_id": "N019",
+      "contexto_historico": "Após a controversa eleição presidencial de 2024, González partiu para a Espanha sob risco de prisão. A crise política venezuelana foi profundamente alterada com a operação militar dos EUA que capturou Maduro em janeiro, instaurando uma gestão interina e reconfigurando as relações diplomáticas com Washington.",
+      "relacoes_de_trabalho": "A crise socioeconômica e sanções prolongadas fragilizaram o mercado formal de trabalho venezuelano, expandindo formas precárias de subsistência e vulnerabilidade ocupacional entre as classes trabalhadoras urbanas.",
+      "referencial": [
+        {
+          "ficha_id": "T037",
+          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses, ponto 11",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "idioma": "en",
+          "como_se_aplica": "Serve de ferramenta para analisar a acomodação de estruturas de governo em cenários onde a soberania é tutelada por intervenção militar de potência externa."
+        },
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia a interpretar a reorganização do aparelho de Estado e os indultos como instrumentos de contenção institucional de antagonismos agudos."
+        }
+      ],
+      "contradicao_principal": "Disputa pelo controle do aparelho estatal venezuelano e de suas reservas estratégicas entre a oposição liberal e a estrutura governante remanescente sob mediação direta de Washington.",
+      "analise_materialista": "A leitura materialista sugere que o regresso de González sintetiza uma repactuação política subordinada à intervenção militar dos Estados Unidos. A escolha de Washington em manter a interlocução com Delcy Rodríguez, preterindo a oposição liderada por Machado, indica uma priorização pragmática da governabilidade material e da estabilidade institucional mínima, visando garantir a continuidade operacional das indústrias essenciais e evitar o esfacelamento do aparelho de Estado. Anistias e revogações de inabilitações operam como reformas institucionais de legitimação perante a comunidade internacional, ao passo que as massas trabalhadoras venezuelanas permanecem sob expressiva precarização e vulnerabilidade ocupacional decorrentes do bloqueio e de anos de crise.",
+      "explicacoes_alternativas": "Perspectivas liberais sustentam que o retorno decorre primariamente do êxito da resistência cívica pacífica e da disposição espontânea dos atores para uma transição democrática consensual orientada pelo direito internacional.",
+      "hipoteses": [
+        "A acomodação diplomática pode visar primariamente garantir estabilidade e previsibilidade jurídica para a retomada do escoamento do petróleo venezuelano nos mercados internacionais."
+      ],
+      "limites_da_evidencia": "A cobertura não detalha os acordos específicos de bastidores firmados entre Washington e o governo interino de Rodríguez quanto a concessões econômicas ou cronograma eleitoral definitivo.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Ajustado 'status_checagem' para 'não verificado' e reduzida a 'confianca' de 'alta' para 'media', visto que todas as fontes pertencem ao mesmo campo (mídia pública ocidental) e não houve dados de checagem web externa.",
+        "Refinada a formulação de 'como_se_aplica' nos referenciais para garantir que os autores não sejam tratados como se opinassem sobre os eventos atuais.",
+        "Adequada a linguagem da análise materialista para manter tom interpretativo rigoroso ('A leitura materialista sugere...')."
+      ],
+      "fontes": [
+        {
+          "id": "N019",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "publicado": "2026-12-04",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N037",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Venezuela opposition figure Gonzalez Urrutia returns home from exile",
+          "publicado": "2026-12-04",
+          "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
+        },
+        {
+          "id": "N053",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+          "publicado": "2026-12-04",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 3,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "VEN",
+          "pais": "Venezuela, RB",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 37.2977434036572,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o nível de vulnerabilidade ocupacional da população trabalhadora no país."
+        },
+        {
+          "pais_iso3": "VEN",
+          "pais": "Venezuela, RB",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 99661244155.6306,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mede o tamanho do produto econômico nacional no contexto de reconstrução."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "Ressarcimento de depósitos e desdobramentos do colapso do Ueno Bank no Paraguai",
+      "paises_iso3": [
+        "PRY"
+      ],
+      "fontes_ids": [
+        "N038"
+      ],
+      "fatos_verificables": [
+        "O Banco Central do Paraguai anunciou que iniciará uma segunda rodada de ressarcimento a correntistas prejudicados pelo colapso do Ueno Bank, com teto de até US$ 40 mil por depositante, segundo a France 24.",
+        "O colapso da instituição financeira deflagrou uma crise política que resultou no impeachment e na prisão do ex-presidente Santiago Peña, segundo a France 24."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A France 24 foca na resposta institucional do Banco Central para estancar perdas de clientes e no desfecho judicial-político que culminou na destituição e prisão de Santiago Peña.",
+      "citacao": "up to $40,000 per depositor to be reimbursed",
+      "citacao_fonte_id": "N038",
+      "contexto_historico": "O sistema financeiro paraguaio opera historicamente em um quadro de alta informalidade e estreita articulação entre setores do poder político e grupos econômicos concentrados. Crises de solvência no setor frequentemente expõem os limites da regulação estatal frente a redes de influência locais.",
+      "relacoes_de_trabalho": "A matéria não detalha a composição social dos depositantes nem o efeito direto sobre trabalhadores assalariados, restringindo-se a indicar o ressarcimento financeiro a correntistas com saldo até o limite fixado.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "O Banco Central atua como instrumento estatal para conter o colapso bancário e preservar a estabilidade da ordem de negócios diante das tensões geradas pela crise financeira."
+        }
+      ],
+      "contradicao_principal": "A contradição entre as perdas geradas pela insolvência no setor bancário privado e a mobilização do aparato regulatório estatal para restabelecer a segurança sistêmica dos negócios.",
+      "analise_materialista": "Trata-se de análise estritamente preliminar dada a escassez de dados do despacho único. A leitura materialista indica que a atuação do Banco Central visa mitigar riscos de contágio sistêmico e restaurar a estabilidade necessária à circulação do capital. A destituição e prisão do ex-presidente sugerem fissuras no bloco dominante expostas pela quebra da instituição financeira, ainda que a natureza exata das fraudes ou desvios patrimoniais permaneça indeterminada pelas evidências disponíveis.",
+      "explicacoes_alternativas": "A ótica institucionalista sustenta que o caso evidencia o funcionamento autônomo dos mecanismos de fiscalização e de salvaguarda de depósitos, com punição judicial dos agentes políticos envolvidos.",
+      "hipoteses": [
+        "A liquidação do Ueno Bank pode envolver operações de crédito com favorecimento político ou desvios regulatórios associados à elite governamental anterior."
+      ],
+      "limites_da_evidencia": "O despacho único não relata os motivos técnicos da insolvência bancária, o passivo total do banco, nem os fundamentos jurídicos específicos do processo de destituição de Peña.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Removido número de emprego vulnerável não constante nas notícias do corpo do texto (Regra 2).",
+        "Ajustada a seção de relações de trabalho e a análise para evitar ilações sem base factual sobre a classe social dos correntistas.",
+        "Mantida a confiança em nível baixo pela escassez de dados da fonte única."
+      ],
+      "fontes": [
+        {
+          "id": "N038",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Paraguay begins second round of refund payments after banking scandal",
+          "publicado": "2026-12-04",
+          "url": "https://www.france24.com/en/americas/20261204-paraguay-begins-second-round-of-refund-payments-after-banking-scandal"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América do Norte",
+      "titulo": "Desregulamentação ambiental e contenção trabalhista na infraestrutura canadense",
+      "paises_iso3": [
+        "CAN"
+      ],
+      "fontes_ids": [
+        "N020"
+      ],
+      "fatos_verificables": [
+        "O primeiro-ministro Mark Carney declarou que o Canadá não cumprirá a meta de redução de emissões para 2030 (anteriormente fixada em até 45% abaixo dos níveis de 2005), estimando uma queda de cerca de 25%, segundo a BBC.",
+        "A Câmara dos Comuns aprovou por margem estreita o Projeto de Lei C-39, que estabelece prazo acelerado de análise federal de um ano para grandes projetos e prevê intervenção governamental em disputas trabalhistas, segundo a BBC.",
+        "A legislação enfrentou oposição de grupos ambientalistas, sindicatos, organizações indígenas e partidos de oposição, enquanto associações empresariais defenderam a medida contra atrasos regulatórios, segundo a BBC."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "O governo Carney apresenta a revisão das metas e a aceleração regulatória como pragmatismo necessário para impulsionar o investimento e a transição sustentável; críticos sindicais, ambientais e indígenas enquadram a iniciativa como atropelo a garantias ecológicas, territoriais e laborais.",
+      "citacao": "building clean energy at huge scale",
+      "citacao_fonte_id": "N020",
+      "contexto_historico": "A economia do Canadá tem expressiva base na produção e exportação de recursos naturais e energia. O Estado canadense historicamente oscila entre compromissos diplomáticos climáticos e pressões de setores extrativos e industriais para flexibilizar ritos de licenciamento e assegurar escoamento produtivo.",
+      "relacoes_de_trabalho": "O Projeto de Lei C-39 contém cláusula expressa que permite a intervenção federal direta em disputas de trabalho, visando coibir greves ou paralisações que atrasem a entrega de projetos classificados de interesse nacional, conforme detalha a BBC.",
+      "referencial": [
+        {
+          "ficha_id": "T010",
+          "conceito": "As ideias da classe dominante",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "A Ideologia Alemã",
+          "ano": 1846,
+          "secao": "Parte I (Feuerbach), seção B, 'Classe dominante e ideias dominantes'",
+          "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
+          "trecho": "The ideas of the ruling class are in every epoch the ruling ideas",
+          "idioma": "en",
+          "como_se_aplica": "A retórica governamental de 'pragmatismo' em um mundo instável opera como representação ideológica voltada a legitimar concessões às prioridades de acumulação do capital."
+        }
+      ],
+      "contradicao_principal": "O conflito entre a exigência do capital de aceleração de investimentos logísticos com disciplina da força de trabalho e a salvaguarda de direitos trabalhistas, indígenas e ambientais.",
+      "analise_materialista": "Conforme relato único da BBC, a inflexão do governo canadense evidencia a subordinação de metas ambientais aos imperativos da rentabilidade e do investimento privado em infraestrutura. Ao encurtar prazos de licenciamento e instituir mecanismos de intervenção estatal em disputas laborais, o Estado atua para disciplinar o trabalho e remover salvaguardas que retardem obras estratégicas. A narrativa de viabilizar a 'energia limpa' serve de justificativa para desregulamentações que beneficiam frações do capital produtivo e extrativo, incluindo gasodutos.",
+      "explicacoes_alternativas": "A defesa oficial argumenta que a burocracia anterior gerava atrasos inviáveis para obras indispensáveis à modernização energética e que a mudança procedimental protege consumidores de custos elevados.",
+      "hipoteses": [
+        "A cláusula de intervenção em disputas laborais visa primariamente neutralizar greves em setores de transporte e construção pesada de dutos e redes elétricas."
+      ],
+      "limites_da_evidencia": "A matéria da BBC não detalha o teor integral do Projeto C-39 nem lista os critérios exatos para definir quais disputas trabalhistas sofrerão intervenção federal.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Rebaixada a confiança de média para baixa por apoiar-se em fonte única sem verificação externa independente.",
+        "Explicitada na análise materialista a condição de relato originado em fonte única (Regra 5).",
+        "Mantida lista de dados vazia na ausência de indicador que sustente diretamente o ponto específico da disputa legislativa."
+      ],
+      "fontes": [
+        {
+          "id": "N020",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Carney abandons 2030 climate target as his major projects bill advances",
+          "publicado": "2026-12-04",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Ataques houthis e aliança militar entre Arábia Saudita e Síria",
+      "paises_iso3": [
+        "SAU",
+        "YEM",
+        "SYR"
+      ],
+      "fontes_ids": [
+        "N026"
+      ],
+      "fatos_verificaveis": [
+        "Quatro oficiais militares sírios, incluindo o comandante da marinha Maj. Gen. Mohammed al-Saud, morreram em uma base naval na Arábia Saudita.",
+        "Ministério da Defesa sírio e porta-voz saudita atribuíram as mortes a um erro acidental durante exercício militar conjunto.",
+        "Oficiais sírios informaram anonimamente à agência Reuters que as mortes foram causadas por um ataque houthi.",
+        "O movimento Houthi reivindicou ataques balísticos contra campos militares sauditas, além de alvos em infraestrutura energética e de transporte.",
+        "Síria e Arábia Saudita haviam assinado um acordo de cooperação de defesa no início de novembro."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC enquadra a situação como escalada da guerra civil iemenita e choque regional ampliado, confrontando a versão de acidente dos governos envolvidos com a reivindicação houthi de retaliação a bloqueios e agressões.",
+      "citacao": "Four Syrian military officers, including the naval chief, have been killed",
+      "citacao_fonte_id": "N026",
+      "contexto_historico": "Segundo a BBC, a guerra civil no Iêmen começou em 2014 com a tomada de Sanaa pelos houthis, seguida pela intervenção da coalizão liderada pela Arábia Saudita. O estrangulamento de vias de suprimento deteriorou as condições materiais no país. Paralelamente, Síria e Arábia Saudita reaproximaram-se militarmente, assinando acordo de cooperação de defesa no início de novembro.",
+      "relacoes_de_trabalho": "O conflito armado desarticulou a força de trabalho iemenita, empurrando parcela significativa da população para ocupações informais e de extrema vulnerabilidade.",
+      "referencial": [
+        {
+          "ficha_id": "T023",
+          "conceito": "Contradição principal",
+          "autor": "Mao Tsé-Tung",
+          "obra": "Sobre a Contradição",
+          "ano": 1937,
+          "secao": "seção 4",
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm",
+          "trecho": "one of them is necessarily the principal contradiction",
+          "idioma": "en",
+          "como_se_aplica": "Identifica como a disputa pelo controle de rotas marítimas e território subordina e condiciona as alianças e atritos militares na península."
+        }
+      ],
+      "contradicao_principal": "Disputa pelo controle militar de rotas estratégicas (como o estreito de Bab al-Mandab) e das infraestruturas de escoamento energético versus a resistência das forças houthis contra o cerco econômico da coalizão.",
+      "analise_materialista": "O conflito na bacia do Mar Vermelho e no sul da Península Arábica reflete a centralidade do controle das artérias de circulação de mercadorias e hidrocarbonetos no mercado mundial. O recente reposicionamento de forças sírias em apoio à monarquia saudita expressa um arranjo entre Estados para tentar estabilizar zonas de investimento e conter ameaças a refinarias e dutos estratégicos, como o oleoduto Leste-Oeste saudita citado pela reportagem. A leitura materialista sugere que a divergência retórica — em que governos oficiais atribuem as baixas a 'erro acidental' enquanto fontes anônimas e houthis relatam ataque — responde à necessidade de conter impactos sobre custos políticos e prêmios de risco no comércio internacional. Para o movimento Houthi, visar infraestruturas de circulação e alvos militares constitui a alavanca material para tentar romper o bloqueio econômico.",
+      "explicacoes_alternativas": "Abordagens institucionalistas e do realismo defensivo sustentam que as mortes podem ter sido de fato causadas por falha operacional em treinamento complexo conjunto, e que o grupo houthi aproveitou o incidente para propaganda política infundada.",
+      "hipoteses": [
+        "A cooperação militar entre Arábia Saudita e Síria envolve contrapartidas financeiras sauditas em troca de apoio técnico e de tropas no teatro regional."
+      ],
+      "limites_da_evidencia": "A análise depende de um único despacho jornalístico (BBC World) que reporta alegações conflitantes; não há verificação independente ou laudo pericial sobre a causa mortis dos oficiais.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Corrigido ano de início da guerra civil no Iêmen de 2015 para 2014 conforme a fonte BBC World.",
+        "Removidas datas não mencionadas nas notícias (2011 e 2023) do contexto histórico.",
+        "Ajustada a análise materialista para enfatizar o caráter de fonte única e versões divergentes.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N026",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+          "publicado": "2026-12-03",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "YEM",
+          "pais": "Yemen, Rep.",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 17.322,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mostra a desarticulação do mercado formal e a crise estrutural de emprego gerada pela guerra prolongada."
+        },
+        {
+          "pais_iso3": "YEM",
+          "pais": "Yemen, Rep.",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 45.5903738313045,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Evidencia o contingente de trabalhadores sem proteção social ou estabilidade econômica no país."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Cúpula China-Coreia do Norte e consolidação estratégica",
+      "paises_iso3": [
+        "PRK",
+        "CHN"
+      ],
+      "fontes_ids": [
+        "N044"
+      ],
+      "fatos_verificaveis": [
+        "Kim Jong Un realizou uma visita de Estado de três dias à China entre 1º e 3 de dezembro de 2026.",
+        "Foi a primeira visita de Estado desse formato por um líder norte-coreano desde 1982.",
+        "Xi Jinping afirmou que a importância da amizade tradicional entre China e Coreia do Norte não mudará.",
+        "Kim Jong Un declarou que desenvolver laços duradouros e estratégicos com a China é sua prioridade de política externa.",
+        "O encontro foi organizado diretamente pelos partidos governantes dos dois países."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Deutsche Welle enquadra o encontro como manobra tática de equilíbrio de Pyongyang entre Pequim e Moscou e como instrumento de barganha chinesa antes de encontros com os Estados Unidos.",
+      "citacao": "importance of the traditional friendship between China and North Korea will not change",
+      "citacao_fonte_id": "N044",
+      "contexto_historico": "A aliança sino-norte-coreana possui raízes históricas no período pós-Guerra da Coreia. A China tem sido o principal parceiro econômico da Coreia do Norte, fornecendo combustível e bens essenciais sob regime de sanções. Segundo a DW, esta foi a primeira visita de Estado desse formato desde 1982, sucedendo a abertura recente da Nova Ponte do Rio Yalu e visitas bilaterais anteriores.",
+      "relacoes_de_trabalho": "A integração comercial transfronteiriça com a China serve como suporte material vital para a economia norte-coreana, onde parcela expressiva da força de trabalho atua sob condições de vulnerabilidade ocupacional.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia a interpretar a disputa geopolítica global entre grandes potências como condicionante das alianças interestatais e zonas de influência."
+        }
+      ],
+      "contradicao_principal": "O alinhamento estratégico de segurança mútua e preservação de regimes versus as restrições econômicas decorrentes de sanções e a gestão de atritos com os Estados Unidos.",
+      "analise_materialista": "A visita de Kim Jong Un a Pequim reflete a base material da relação sino-norte-coreana: a China atua como principal parceiro econômico da Coreia do Norte, que por sua vez garante a estabilidade de uma zona tampão na fronteira terrestre chinesa. A leitura materialista sugere que a reaproximação diplomática, conduzida diretamente pelas estruturas partidárias, responde à rivalidade sino-norte-americana e à necessidade de Pequim de evitar um desalinhamento de Pyongyang em favor de Moscou. A consolidação de infraestruturas como a Nova Ponte sobre o Rio Yalu busca assegurar fluxos de troca essenciais e mitigar o cerco econômico ocidental na região.",
+      "explicacoes_alternativas": "Analistas liberais enfatizam a diplomacia de cúpula como manobra de prestígio político e sobrevivência de regime, atribuindo o encontro primordialmente a cálculos simbólicos e de barganha nuclear.",
+      "hipoteses": [
+        "A liderança chinesa busca acertar previsibilidade diplomática e estabilidade na península em troca de facilitação de fluxos comerciais na fronteira."
+      ],
+      "limites_da_evidencia": "A matéria da DW não fornece detalhes dos termos econômicos ou acordos concretos firmados a portas fechadas durante a cúpula.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Rebaixada a confiança de 'alta' para 'média' devido à dependência de uma única fonte noticiosa.",
+        "Ajustado 'status_checagem' para 'não verificado' por ausência de checagem cruzada independente.",
+        "Removidas datas históricas não constantes no texto de Deutsche Welle (1961, 1950-1953)."
+      ],
+      "fontes": [
+        {
+          "id": "N044",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "What did North Korea's Kim get out of China state visit with Xi?",
+          "publicado": "2026-12-03",
+          "url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "CHN",
+          "pais": "China",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 19498039388042.6,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o tamanho da base produtiva e material chinesa, que funciona como polo econômico para a região."
+        },
+        {
+          "pais_iso3": "PRK",
+          "pais": "Korea, Dem. People's Rep.",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 56.765621444692,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Ilustra o elevado nível de fragilidade no mercado de trabalho e a dependência de suporte material externo."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Rússia convoca diplomatas de França e Reino Unido após controvérsia sobre suposta transcrição",
+      "paises_iso3": [
+        "RUS",
+        "GBR",
+        "FRA"
+      ],
+      "fontes_ids": [
+        "N004"
+      ],
+      "fatos_verificaveis": [
+        "O Ministério dos Negócios Estrangeiros da Rússia convocou os embaixadores do Reino Unido e da França após a difusão na internet de uma suposta transcrição de chamada telefônica atribuída aos líderes britânico e francês.",
+        "Governos do Reino Unido e da França declararam que a transcrição é falsa e negaram a ocorrência de qualquer conversa telefônica entre as partes na data alegada, segundo a Al Jazeera English.",
+        "Representantes russos, como Sergey Lavrov e Dmitry Peskov, afirmaram publicamente considerar o documento autêntico ou representativo da posição das elites europeias, conforme reportado pela Al Jazeera English."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A diplomacia russa utiliza o episódio para argumentar que os países da OTAN buscam estender o conflito e bloquear militarmente a Rússia. Em contrapartida, as autoridades do Reino Unido e da França caracterizam o caso como propaganda russa para desestabilizar as negociações de paz.",
+      "citacao": "London and Paris have denied that the phone call took place",
+      "citacao_fonte_id": "N004",
+      "contexto_historico": "Desde a eclosão do conflito na Ucrânia em 2022 e as anexações territoriais anteriores, o canal diplomático entre a Rússia e as potências europeias da OTAN (França e Reino Unido) sofreu degradação contínua, substituído por guerra de informação e sanções econômicas.",
+      "relacoes_de_trabalho": "Não se aplica diretamente a este fato diplomático.",
+      "referencial": [
+        {
+          "ficha_id": "T010",
+          "conceito": "As ideias da classe dominante",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "A Ideologia Alemã",
+          "ano": 1846,
+          "secao": "Parte I (Feuerbach), seção B, 'Classe dominante e ideias dominantes'",
+          "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
+          "trecho": "The ideas of the ruling class are in every epoch the ruling ideas",
+          "idioma": "en",
+          "como_se_aplica": "As narrativas estatais e disputas de informação refletem os interesses das classes dominantes dos Estados envolvidos na consolidação de suas posições geopolíticas."
+        },
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "A rivalidade intercapitalista entre potências pela hegemonia regional e controle geoestratégico manifesta-se no atrito diplomático contínuo."
+        }
+      ],
+      "contradicao_principal": "Opulência das narrativas de segurança estatal versus a impossibilidade de coexistência pacífica sob a rivalidade geopolítica entre o bloco ocidental e a Rússia.",
+      "analise_materialista": "Com base em relato de fonte única (Al Jazeera English), a controvérsia diplomática reflete a disputa ideológica entre potências. A alegação russa de que França e Reino Unido planejam prolongar o confronto busca mobilizar a opinião interna, enquanto a negação europeia tenta conter danos reputacionais. A análise preliminar indica como aparelhos de Estado instrumentalizam incidentes informacionais em contextos de fratura diplomática.",
+      "explicacoes_alternativas": "A perspectiva liberal-institucional argumenta que o episódio é puramente um caso de desinformação digital de terceiros explorado oportunisticamente por Moscou para criar cisões táticas na aliança ocidental.",
+      "hipoteses": [
+        "A difusão do documento visava testar a coesão do bloco europeu antes de eventuais rodadas formais de negociação."
+      ],
+      "limites_da_evidencia": "A origem do perfil 'well-wisher81' e a autoria da postagem original não puderam ser verificadas de forma independente pelas fontes disponíveis.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ressalvada a dependência de fonte única (Al Jazeera English) na análise materialista.",
+        "Sintetizada a análise materialista para caráter preliminar e conciso.",
+        "Corrigido erro de digitação no campo como_se_aplica.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N004",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+          "publicado": "2026-12-04",
+          "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Recrutamento de trabalhadores iraquianos desempregados para as linhas de frente russas",
+      "paises_iso3": [
+        "IRQ",
+        "RUS",
+        "UKR"
+      ],
+      "fontes_ids": [
+        "N051"
+      ],
+      "fatos_verificaveis": [
+        "Cidadãos iraquianos desempregados estão sendo aliciados por redes de tráfico humano com promessas de empregos ou bônus financeiros para combater pelo exército russo na Ucrânia, segundo a NPR World.",
+        "Grupos internacionais de direitos humanos estimam em cerca de 30.000 o número de estrangeiros recrutados pela Rússia, enquanto o governo ucraniano calcula essa cifra em cerca de 46.000, conforme a NPR World.",
+        "Relatos de combatentes apontam bônus de assinatura entre US$ 10.000 e US$ 20.000 e salários mensais de US$ 2.500 a US$ 3.500, dos quais parcela substancial é retida por intermediários e traficantes, segundo a NPR World."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A reportagem ocidental enquadra o caso como tráfico humano e manipulação de vulneráveis por parte do Estado russo. O governo iraquiano trata o tema sob o prisma da segurança e da repressão a agências de turismo ilegais.",
+      "citacao": "foreign recruits are offered signing bonuses of $10,000 to $20,000",
+      "citacao_fonte_id": "N051",
+      "contexto_historico": "Décadas de intervenções militares estrangeiras, sanções e instabilidade política no Iraque destruíram a infraestrutura produtiva do país, gerando um contingente permanente de trabalhadores sem perspectivas de inserção formal no mercado de trabalho.",
+      "relacoes_de_trabalho": "Trabalhadores da periferia global, inseridos no exército industrial de reserva criado pelo desemprego estrutural, são convertidos em força militar mercantilizada por meio de contratos coercitivos em idioma estrangeiro e retenção de remuneração por redes criminosas.",
+      "referencial": [
+        {
+          "ficha_id": "T004",
+          "conceito": "Acumulação de riqueza e de miséria (lei geral)",
+          "autor": "Karl Marx",
+          "obra": "O Capital, Livro I",
+          "ano": 1867,
+          "secao": "cap. 25 (ed. inglesa; cap. 23 nas edições brasileiras)",
+          "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch25.htm",
+          "trecho": "accumulation of misery, agony of toil, slavery, ignorance, brutality, mental degradation",
+          "idioma": "en",
+          "como_se_aplica": "A miséria e o desemprego na periferia produzem uma superpopulação relativa que é canalizada como mercadoria descartável em conflitos armados."
+        },
+        {
+          "ficha_id": "T016",
+          "conceito": "Sistema mundial de opressão colonial e estrangulamento financeiro",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo (Prefácio às edições francesa e alemã)",
+          "ano": 1920,
+          "secao": "Prefácio",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/pref02.htm",
+          "trecho": "a world system of colonial oppression and of the financial strangulation",
+          "idioma": "en",
+          "como_se_aplica": "Exibe o impacto da assimetria do sistema imperialista, onde nações oprimidas fornecem força de trabalho vulnerável para as guerras de potências."
+        }
+      ],
+      "contradicao_principal": "A necessidade de sobrevivência física e econômica de trabalhadores periféricos versus a exploração de sua vulnerabilidade como insumo militar por Estados centrais.",
+      "analise_materialista": "Em análise preliminar baseada em reportagem única (NPR World), o aliciamento de iraquianos reflete como o desemprego estrutural na periferia cria um exército de reserva vulnerável. Redes de tráfico e intermediários exploram essa carência econômica mediante contratos opacos, transformando trabalhadores despossuídos em força militar na frente de batalha. A precariedade material no país de origem atua como fator de coerção econômica indireta.",
+      "explicacoes_alternativas": "A abordagem baseada no direito internacional enfatiza a ausência de fiscalização estatal e a atuação de organizações criminosas de tráfico humano como a causa primária do problema, desconsiderando a determinação econômica de fundo.",
+      "hipoteses": [
+        "A intensidade do recrutamento externo tende a crescer na medida em que os custos políticos da mobilização militar doméstica aumentam para o Estado russo."
+      ],
+      "limites_da_evidencia": "Os dados quantitativos totais sobre recrutas iraquianos baseiam-se em estimativas de inteligência e depoimentos individuais, sem estatísticas oficiais consolidadas de Moscou ou Bagdá.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Rebaixada a confiança de 'alta' para 'média' devido ao uso de fonte única (NPR World).",
+        "Ajustada a análise materialista para caráter preliminar e síntese de até 80 palavras.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N051",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "They left Iraq for a better life. They died on the front lines of Russia's war",
+          "publicado": "2026-12-04",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "IRQ",
+          "pais": "Iraq",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 15.485,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o alto nível de desemprego estrutural no Iraque, que impele jovens a aceitar riscos extremos no exterior."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Reforma eleitoral e expansão parlamentar geram acusações de gerrymandering na Índia",
+      "paises_iso3": [
+        "IND"
+      ],
+      "fontes_ids": [
+        "N050",
+        "N055",
+        "N060"
+      ],
+      "fatos_verificaveis": [
+        "A Câmara Baixa do Parlamento indiano (Lok Sabha) aprovou por 363 votos a 166 uma emenda constitucional para expandir o número de cadeiras de 543 para até 850 e redistribuir distritos eleitorais (delimitação) com base no censo de 2011, segundo a Deutsche Welle e a NPR.",
+        "A legislação estabelece a reserva de 33% das vagas no Parlamento e legislaturas estaduais para mulheres, segundo a Deutsche Welle e a NPR.",
+        "A nova Comissão de Delimitação será presidida por um juiz ou ex-juiz da Suprema Corte indicado pelo governo central, e suas decisões finais não estarão sujeitas a contestação judicial, conforme relatado pela Deutsche Welle."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública ocidental (Deutsche Welle, NPR) destaca as denúncias da oposição e de ativistas sobre potenciais desequilíbrios eleitorais e gerrymandering a favor do partido governista (BJP), contrapondo às declarações oficiais do governo Modi que justificam a medida pela promoção da representatividade feminina e atualização demográfica.",
+      "citacao": "recipe for arbitrariness and gerrymandering",
+      "citacao_fonte_id": "N050",
+      "contexto_historico": "A distribuição de cadeiras parlamentares entre os estados indianos encontra-se congelada desde 1971, enquanto a delimitação de distritos utilizou os dados do censo de 2001. A assimetria no crescimento populacional entre os estados do norte e do sul tornou a revisão um tema politicamente sensível.",
+      "relacoes_de_trabalho": "A expansão institucional do Parlamento não altera diretamente a estrutura das relações de trabalho ou a elevada proporção de emprego vulnerável na economia indiana.",
+      "referencial": [
+        {
+          "ficha_id": "T010",
+          "conceito": "As ideias da classe dominante",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "A Ideologia Alemã",
+          "ano": 1846,
+          "secao": "Parte I (Feuerbach), seção B, 'Classe dominante e ideias dominantes'",
+          "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
+          "trecho": "The ideas of the ruling class are in every epoch the ruling ideas",
+          "idioma": "en",
+          "como_se_aplica": "O conceito de ideologia dominante serve para examinar como a pauta de inclusão feminina é mobilizada pela coalizão governante para legitimar o redesenho das regras de representação política."
+        }
+      ],
+      "contradicao_principal": "A contradição entre o movimento do bloco governista para consolidar vantagens institucionais no Estado e a exigência de preservação do equilíbrio federativo e representativo entre as regiões do país.",
+      "analise_materialista": "A emenda constitucional reflete a disputa pelo controle da máquina estatal indiana. Ao vincular a cota de representação feminina à reestruturação geral dos distritos eleitorais, a coalizão governante utiliza uma pauta de inclusão social para viabilizar a alteração das regras de disputa política. Sob a perspectiva materialista, a redivisão baseada em dados populacionais tende a expandir o peso eleitoral das províncias do norte, base de sustentação do BJP, em detrimento do sul, alterando a correlação de forças na superestrutura política sem modificar as contradições econômicas fundamentais da sociedade indiana.",
+      "explicacoes_alternativas": "A perspectiva liberal-institucional argumenta que a expansão do Parlamento é uma medida técnica indispensável para adequar a proporção de cidadãos por representante e efetivar a participação política das mulheres.",
+      "hipoteses": [
+        "A delimitação distrital pode consolidar maiorias eleitorais de longo prazo para o BJP ao reduzir a influência de partidos regionais e minorias."
+      ],
+      "limites_da_evidencia": "A comissão de delimitação ainda não concluiu o redesenho dos distritos e o texto aprovado pela Lok Sabha depende das etapas finais de ratificação pelos estados.",
+      "confianca": "média",
+      "revisao_notas": [
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N050",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Will India's election map reform tilt the political playing field?",
+          "publicado": "2026-12-02",
+          "url": "https://www.dw.com/en/will-india-s-election-map-reform-tilt-the-political-playing-field/a-80118942?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N055",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+          "publicado": "2026-12-03",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
+        },
+        {
+          "id": "N060",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "publicado": "2026-12-02",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 3,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Conflito armado e distúrbios violentos deixam mortos e deslocados em Papua",
+      "paises_iso3": [
+        "IDN"
+      ],
+      "fontes_ids": [
+        "N029"
+      ],
+      "fatos_verificaveis": [
+        "Distúrbios violentos na região de Papua, na Indonésia, deixaram 62 pessoas mortas e milhares de deslocadas de suas casas, segundo declaração da polícia citada pela France 24.",
+        "A região de Papua foi incorporada ao controle indonésio há 65 anos, após declarar independência dos Países Baixos, mantendo um conflito insurgente contínuo desde então, segundo a France 24."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A France 24 veicula o evento ressaltando o histórico de 65 anos de conflito e insurgência separatista na região de Papua contra o governo central indonésio.",
+      "citacao": "killed 62 people and driven thousands more",
+      "citacao_fonte_id": "N029",
+      "contexto_historico": "A anexação de Papua Ocidental pela Indonésia após o encerramento do domínio colonial holandês deu origem a um conflito prolongado envolvendo forças estatais e movimentos separatistas locais.",
+      "relacoes_de_trabalho": "A violência e o deslocamento forçado desestruturam as atividades produtivas e a subsistência das populações locais e camponesas na região de conflito.",
+      "referencial": [
+        {
+          "ficha_id": "T021",
+          "conceito": "Direito das nações à autodeterminação",
+          "autor": "V. I. Lenin",
+          "obra": "O direito das nações à autodeterminação",
+          "ano": 1914,
+          "secao": "seção 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch01.htm",
+          "trecho": "the political separation of these nations from alien national bodies",
+          "idioma": "en",
+          "como_se_aplica": "O conceito de autodeterminação serve como ferramenta de análise para interpretar as tensões entre a soberania territorial do Estado indonésio e o movimento separatista em Papua."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a imposição da autoridade territorial do Estado central indonésio e as demandas históricas de autonomia e autodeterminação das populações em Papua.",
+      "analise_materialista": "Análise preliminar: A eclosão de violência em Papua evidencia a persistência das tensões estruturais ligadas à integração territorial e ao controle centralizado sobre a região. O confronto armado impacta a população local, resultando em mortes e deslocamento populacional, o que agrava a vulnerabilidade social e impede a reprodução normal das condições de vida das comunidades atingidas.",
+      "explicacoes_alternativas": "As autoridades estatais indonésias caracterizam os episódios como ações de manutenção da ordem pública e combate a grupos insurgentes armados.",
+      "hipoteses": [
+        "Os confrontos podem ter se intensificado em função de mobilizações associadas ao aniversário de 65 anos da declaração de independência da região."
+      ],
+      "limites_da_evidencia": "Evidência escassa proveniente de um único relato que reproduz exclusivamente balanços policiais, carecendo de detalhes sobre as dinâmicas do confronto.",
+      "confianca": "baixa",
+      "revisao_notas": [],
+      "fontes": [
+        {
+          "id": "N029",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Dozens killed and thousands displaced as riots sweep Indonesia's Papua region",
+          "publicado": "2026-12-04",
+          "url": "https://www.france24.com/en/asia-pacific/20261204-dozens-killed-and-thousands-displaced-as-riots-sweep-indonesia-s-papua-region"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Extradição de ex-general sírio para a França e o exercício de jurisdição extraterritorial",
+      "paises_iso3": [
+        "FRA",
+        "SYR",
+        "LBN"
+      ],
+      "fontes_ids": [
+        "N047"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a Deutsche Welle, o ex-general sírio Bassam Hassan foi entregue pelas autoridades libanesas à França em 2 de dezembro de 2026.",
+        "Hassan é acusado pela justiça francesa de cumplicidade em crimes de guerra e crimes contra a humanidade decorrentes do ataque com gás sarin em Ghouta em 2013.",
+        "De acordo com a matéria, Hassan chefiava o escritório militar do palácio presidencial de Assad e atuava como elo com o centro de pesquisas envolvido no programa de armas químicas."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Deutsche Welle enquadra o caso sob a perspectiva da responsabilização por crimes de guerra, destacando a função do acusado e as divergências históricas sobre a autoria dos ataques em Ghouta.",
+      "citacao": "arrived in Paris from Lebanon on Wednesday on an extradition order",
+      "citacao_fonte_id": "N047",
+      "contexto_historico": "O conflito na Síria, iniciado em 2011, desestruturou o Estado sírio e envolveu intervenções diretas de potências regionais e globais. O ataque com armas químicas em Ghouta, em agosto de 2013, foi objeto de disputas narrativas. A queda de Bashar Assad em dezembro de 2024 alterou o equilíbrio político regional, viabilizando a detenção e extradição de ex-integrantes do aparato estatal por mandados europeus.",
+      "relacoes_de_trabalho": "A destruição da infraestrutura física e a desorganização econômica decorrentes do conflito armado precarizaram a força de trabalho na região e provocaram o deslocamento forçado de milhões de trabalhadores.",
+      "referencial": [
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "Oferece uma ferramenta teórica para examinar assimetrias no exercício de poderes jurisdicionais por Estados centrais em relação a agentes de formações sociais periféricas em reorganização."
+        }
+      ],
+      "contradicao_principal": "A tensão entre o exercício unilateral de jurisdição por tribunais de potências europeias e as dinâmicas de reorganização política do Estado periférico pós-conflito.",
+      "analise_materialista": "Em caráter preliminar por basear-se em fonte única, a extradição de Bassam Hassan reflete a reconfiguração geopolítica regional após a queda do regime Assad em 2024. A atuação da justiça francesa evidencia como aparatos jurídicos de Estados centrais exercem prerrogativas extraterritoriais sobre burocratas de regimes periféricos desmantelados. Essa movimentação reativa disputas de responsabilidade sobre os eventos de 2013, alinhando a persecução penal internacional à reorganização das esferas de influência no Oriente Médio.",
+      "explicacoes_alternativas": "A interpretação liberal-institucional sustenta que a extradição é desdobramento técnico da aplicação do princípio da jurisdição universal para punir graves violações de direitos humanos.",
+      "hipoteses": [
+        "A França utiliza o processo judicial para projetar influência diplomática e normativa na transição política do Oriente Médio pós-Assad."
+      ],
+      "limites_da_evidencia": "A análise apoia-se em um único despacho de imprensa estatal alemã, sem acesso aos autos judiciais franceses nem às alegações da defesa do acusado.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Rebaixada a confiança de 'média' para 'baixa' devido à existência de uma única fonte noticiosa.",
+        "Ajustada a análise materialista para deixar explícito seu caráter preliminar e conter menos de 80 palavras."
+      ],
+      "fontes": [
+        {
+          "id": "N047",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Syria general, Assad adviser extradited to France on war crime charges",
+          "publicado": "2026-12-02",
+          "url": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Processo de impeachment nas Filipinas e fraturas na classe dominante",
+      "paises_iso3": [
+        "PHL"
+      ],
+      "fontes_ids": [
+        "N006",
+        "N008"
+      ],
+      "fatos_verificaveis": [
+        "A vice-presidente das Filipinas, Sara Duterte, prestou depoimento no Senado no âmbito de seu julgamento de impeachment, alegando ser vítima de perseguição política, segundo a Al Jazeera.",
+        "Duterte é questionada sobre a acusação de manter patrimônio não declarado da ordem de 13 milhões de dólares, segundo a reportagem.",
+        "A Câmara dos Representantes aprovou o impeachment em maio por suposto uso indevido de fundos confidenciais e ameaças, tendo os acusadores focado posteriormente a causa no enriquecimento não explicado."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera contrasta as declarações de Duterte — focado na tese de perseguição partidária — com análises que interpretam o julgamento como um passo na cobrança de responsabilidade sobre dinastias políticas.",
+      "citacao": "Senate since July over accusations of amassing unexplained wealth",
+      "citacao_fonte_id": "N006",
+      "contexto_historico": "A política filipina é marcada pela atuação de dinastias familiares que alternam alianças formais e disputas intensas pelo controle do aparato estatal. A ruptura da aliança eleitoral entre os clãs Marcos e Duterte desdobrou-se em confrontos institucionais diretos entre a presidência e a vice-presidência.",
+      "relacoes_de_trabalho": "As disputas no topo do aparato governamental ocorrem em um contexto de elevadas taxas de informalidade laboral e expressiva dependência econômica do envio de remessas por trabalhadores emigrados.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "Permite compreender como instâncias e procedimentos estatais são mobilizados nas disputas de poder entre frações da classe dominante."
+        },
+        {
+          "ficha_id": "T010",
+          "conceito": "As ideias da classe dominante",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "A Ideologia Alemã",
+          "ano": 1846,
+          "secao": "Parte I (Feuerbach), seção B, 'Classe dominante e ideias dominantes'",
+          "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
+          "trecho": "The ideas of the ruling class are in every epoch the ruling ideas",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia a analisar como a retórica de perseguição política e a disputa moralista são empregadas pelas elites para articular apoio e ocultar interesses materiais."
+        }
+      ],
+      "contradicao_principal": "A disputa entre frações oligárquicas pelo controle do fundo público e do aparato de Estado em contraste com as necessidades da maioria trabalhadora.",
+      "analise_materialista": "Em caráter preliminar, a tramitação do impeachment de Sara Duterte ilustra o acirramento das contradições no interior da elite governante filipina. O rompimento da coalizão entre as dinastias Marcos e Duterte converteu o Poder Legislativo em arena de contenção política mútua. A acusação centrada no patrimônio de 13 milhões de dólares (segundo a Al Jazeera) evidencia a disputa sobre a apropriação do fundo público. A alegação de perseguição formulada pela vice-presidente visa preservar sua base social para a disputa presencial de 2028.",
+      "explicacoes_alternativas": "A tese constitucionalista argumenta que o julgamento decorre do funcionamento regular dos mecanismos institucionais de controle e combate à corrupção.",
+      "hipoteses": [
+        "O resultado do julgamento condicionará o grau de centralização do controle institucional pela fração aliada ao presidente Ferdinand Marcos Jr."
+      ],
+      "limites_da_evidencia": "As informações derivam exclusivamente de matérias da Al Jazeera, sem acesso direto às peças instrutórias da comissão do Senado filipino.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Rebaixada a confiança de 'média' para 'baixa' pela dependência de uma única rede internacional de notícias.",
+        "Reforçada a indicação de preliminaridade na análise materialista."
+      ],
+      "fontes": [
+        {
+          "id": "N006",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
+          "publicado": "2026-12-04",
+          "url": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss"
+        },
+        {
+          "id": "N008",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Philippine VP Sara Duterte testifies at impeachment trial",
+          "publicado": "2026-12-04",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial?traffic_source=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 2,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    }
+  ],
+  "data": "2026-12-04",
+  "gerado_em": "2026-12-04T11:40:04+00:00",
+  "modo": "completo",
+  "modelos": [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash"
+  ],
+  "modelo": "gemini-3.8-flash, gemini-3.6-flash",
+  "fontes_consultadas": {
+    "Brasil de Fato": "erro_http_404",
+    "Peoples Dispatch": "desatualizado",
+    "TeleSUR English": "erro_http_413",
+    "Africa Is a Country": "ok",
+    "Al Jazeera English": "ok",
+    "BBC World": "ok",
+    "The Guardian World": "erro_http_403",
+    "France 24": "ok",
+    "Deutsche Welle": "ok",
+    "NPR World": "ok",
+    "UN News": "ok"
+  },
+  "total_noticias_coletadas": 72,
+  "textos_integrais_lidos": 15,
+  "fatos_verificados_na_web": 0,
+  "duracao_minutos": 34.4,
+  "aviso_metodologico": "Referencial teórico declarado: marxismo-leninismo-maoísmo (Marx, Engels, Lenin, Mao Tsé-Tung e Ho Chi Minh). Os trechos citados são curtos e conferidos nas páginas do Marxists Internet Archive; os conceitos são ferramentas de leitura, não provas. Análise gerada por IA a partir de notícias de fontes com perfis editoriais distintos. Números vêm do Banco Mundial (preenchidos pelo código, não pelo modelo). Links e citações são conferidos automaticamente. A verificação na web é uma checagem auxiliar. O contexto histórico vem do conhecimento geral do modelo e deve ser conferido. A análise materialista é uma interpretação, não um fato."
+}
