@@ -1,0 +1,1083 @@
+{
+  "biblioteca": {
+    "fichas_total": 38,
+    "fichas_conferidas": 38,
+    "ignoradas": []
+  },
+  "avisos_execucao": [
+    "Busca na web sem cota (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite.",
+    "Sem cota na hora da chamada (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash.",
+    "Causa provável: limites do plano gratuito da API do Gemini (modelos Pro e busca na web costumam exigir o plano pago).",
+    "A verificação independente na web não funcionou em nenhum fato: todos os itens ficam 'não verificados'."
+  ],
+  "manchete_do_dia": "Tensões militares, disputas tecnológicas e transições políticas reorganizam a conjuntura global",
+  "resumo_executivo": "A conjuntura internacional é marcada por atritos militares e reorganizações políticas. Os EUA enfrentam fissuras internas sobre embargos tecnológicos e a queda de um caça no Golfo. Na América Latina, a política venezuelana se reacomoda com os EUA negociando com Delcy Rodríguez, enquanto Cuba denuncia propaganda aérea. Na Europa, a indústria militar russa sofre pressões operacionais e arregimenta mão de obra periférica. Paralelamente, a Etiópia aprova a transição para o sistema presidencialista.",
+  "itens": [
+    {
+      "regiao": "América do Norte",
+      "titulo": "Disputa intraestatal e contrabando de semicondutores na rivalidade EUA-China",
+      "paises_iso3": [
+        "USA",
+        "CHN"
+      ],
+      "fontes_ids": [
+        "N017",
+        "N021",
+        "N051",
+        "N054",
+        "N055"
+      ],
+      "fatos_verificaveis": [
+        "O CEO da Nvidia, Jensen Huang, testemunhou perante comitês do Congresso dos EUA sobre o contrabando de chips avançados para a China e seu relacionamento pessoal com Alice Huang, ligada à empresa Megaspeed (segundo BBC, DW e NPR).",
+        "Huang admitiu no Senado acreditar que computadores contendo chips da Nvidia estejam sendo contrabandeados devido à complexidade da cadeia de suprimentos (segundo DW e BBC).",
+        "O presidente Donald Trump defendeu publicamente Huang, enquanto senadores democratas e republicanos criticaram falhas de segurança e convocaram depoimentos do conselho da Nvidia e do Secretário de Comércio Howard Lutnick (segundo BBC e NPR).",
+        "As ações da Nvidia caíram cerca de 8% na sexta-feira após a empresa adiar o envio do relatório trimestral 10-Q à SEC para investigar violações internas de controles de exportação (segundo BBC)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A imprensa pública ocidental (BBC, DW, NPR) trata o caso como crise de governança corporativa, escândalo pessoal e vulnerabilidade institucional de segurança nacional. Não há fontes estatais ou comerciais chinesas na amostra para registrar o enquadramento de Pequim.",
+      "citacao": "computers are being smuggled with our chips in it",
+      "citacao_fonte_id": "N017",
+      "contexto_historico": "Desde os governos Trump e Biden, os EUA estabeleceram restrições rígidas à exportação de semicondutores de ponta e equipamentos litográficos à China para conter o avanço do país em inteligência artificial. A indústria global de semicondutores opera sob redes transnacionais com etapas de fabricação altamente concentradas e redes de distribuição amplas e permeáveis a intermediários comerciais.",
+      "relacoes_de_trabalho": "Embora o debate político enfatize executivos e o valor de mercado de ações, a produção e operação de IA mobilizam trabalho técnico especializado em design de semicondutores nos EUA e operários da manufatura e montagem na Ásia. Disputas e sanções provocam rearranjos que afetam contratações, realocação de mão de obra e intensidade de trabalho em centros de computação e pesquisa tecnológica.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Ajuda a examinar a disputa tecnológica e geopolítica entre potências, na qual monopólios e aparatos estatais competem pelo controle de forças produtivas decisivas."
+        },
+        {
+          "ficha_id": "T013",
+          "conceito": "Mercado mundial e produção cosmopolita",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "Manifesto do Partido Comunista",
+          "ano": 1848,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
+          "trecho": "given a cosmopolitan character to production and consumption in every country",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia na compreensão de como o caráter transnacional e cosmopolita das cadeias de suprimentos colide com as barreiras aduaneiras e proibições de exportação dos Estados."
+        }
+      ],
+      "contradicao_principal": "Choque entre a necessidade de valorização e expansão de mercado do capital monopolista e as diretrizes estatais de segurança nacional que impõem barreiras à exportação para rivais estratégicos.",
+      "analise_materialista": "O caso expõe fissuras no seio do aparato estatal e da classe dominante norte-americana. De um lado, órgãos de inteligência e congressistas priorizam a contenção tecnológica da China por meio de embargos. De outro, frações do capital de semicondutores necessitam acessar a demanda do mercado chinês para manter suas margens de acumulação, gerando rotas intermediárias como a apontada no caso da Megaspeed. O apoio ostensivo de Trump a Jensen Huang evidencia a tensão entre a dependência do Estado em relação à liderança do setor tecnológico privado e os esforços legislativos de disciplinar o capital em favor de metas geopolíticas.",
+      "explicacoes_alternativas": "Abordagens liberais e de governança explicam a crise estritamente como falha de compliance interno, conflito de interesses privado decorrente de conduta individual de executivos e lentidão burocrática do Departamento de Comércio em atualizar listas restritivas.",
+      "hipoteses": [
+        "A pressão bipartidária pode acelerar controles legislativos mais estritos sobre intermediários e subsidiárias sediadas em países terceiros.",
+        "A lentidão na inclusão de intermediários na Entity List pode ter decorrido de hesitações regulatórias frente ao impacto sobre as receitas corporativas das Big Techs."
+      ],
+      "limites_da_evidencia": "Não há comprovação quantitativa independente sobre o volume total de semicondutores desviados nem acesso público às investigações de inteligência sobre espionagem.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Verificação factual e enquadramentos mantidos e corroborados pelas fontes jornalísticas ocidentais.",
+        "Ajustada a redação do referencial teórico para garantir que os conceitos sejam tratados estritamente como ferramentas analíticas sem atribuir avaliações aos autores clássicos.",
+        "Mantidos os dados oficiais pertinentes à escala econômica dos EUA e à escala laboral da China.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N017",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "publicado": "2026-12-05",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N021",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "publicado": "2026-12-04",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N051",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+          "publicado": "2026-12-03",
+          "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N054",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+          "publicado": "2026-12-04",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
+        },
+        {
+          "id": "N055",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+          "publicado": "2026-12-04",
+          "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 5,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "USA",
+          "pais": "United States",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 30769700000000,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Indica a escala da economia norte-americana que sustenta a liderança em capital e inovação em semicondutores."
+        },
+        {
+          "pais_iso3": "CHN",
+          "pais": "China",
+          "indicador": "SL.TLF.TOTL.IN",
+          "nome_indicador": "Força de trabalho total (pessoas)",
+          "valor": 768071923,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Dimensiona a magnitude da força de trabalho chinesa na corrida pela absorção e desenvolvimento de tecnologias avançadas."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Queda de caça F-16 dos EUA no Estreito de Ormuz e atritos militares no Golfo",
+      "paises_iso3": [
+        "USA",
+        "IRN"
+      ],
+      "fontes_ids": [
+        "N007",
+        "N009",
+        "N040"
+      ],
+      "fatos_verificaveis": [
+        "Um caça F-16 dos EUA caiu nas proximidades do Estreito de Ormuz na sexta-feira (segundo Al Jazeera e DW).",
+        "O presidente Donald Trump confirmou a queda e informou que o piloto foi resgatado com segurança e está em boas condições (segundo Al Jazeera e DW).",
+        "A causa da queda permanece sob investigação oficial dos EUA, sem determinação se decorreu de falha técnica ou fogo hostil (segundo Al Jazeera e DW).",
+        "O piloto foi recolhido inicialmente na água por uma embarcação não tripulada (drone boat modelo Saronic Corsair), segundo fontes citadas pela Associated Press e CNN (na Al Jazeera e DW)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera contextualiza o episódio no âmbito do bloqueio naval ao tráfego iraniano e do histórico de aeronaves abatidas ou acidentadas no conflito. A DW foca nos riscos de escalada e no contraste entre o incidente e a narrativa da Casa Branca de que operações estariam encerradas.",
+      "citacao": "if you shoot enough every once in a while you hit something",
+      "citacao_fonte_id": "N007",
+      "contexto_historico": "O Estreito de Ormuz constitui o principal gargalo de escoamento marítimo de hidrocarbonetos do Golfo Pérsico. O aumento das sanções econômicas norte-americanas e o conflito aberto com o Irã intensificaram ações de patrulha e interdição naval, transformando a hidrovia em zona de permanente fricção militar entre as forças dos EUA e meios de dissuasão do Irã.",
+      "relacoes_de_trabalho": "O conflito marítimo expõe marítimos de embarcações comerciais e operários portuários a riscos bélicos imediatos em zonas de patrulha armada. No plano interno iraniano, o bloqueio e as sanções afetam as condições materiais da classe trabalhadora, impactando o emprego e a renda em setores dependentes do comércio exterior.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Permite analisar a mobilização e o destacamento de forças militares como sustentáculo coercitivo do controle de rotas energéticas e mercados vitais."
+        },
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "Contribui para a leitura do aparato armado estatal agindo para garantir pontos de estrangulamento geoeconômicos e projeção de poder internacional."
+        }
+      ],
+      "contradicao_principal": "Atrito entre a projeção coercitiva norte-americana para assegurar o controle de rotas energéticas vitais e a contestação assimétrica regional da soberania iraniana em resposta a bloqueios e sanções.",
+      "analise_materialista": "O incidente evidencia os custos materiais e os atritos operacionais envolvidos na manutenção de bloqueios e policiamento militar em passagens marítimas nevrálgicas. A presença aeronaval dos EUA no Estreito de Ormuz opera diretamente como fiadora da circulação internacional de mercadorias estratégicas e do isolamento do Irã. A incerteza declarada pelo governo norte-americano quanto à causa do acidente reflete a tensão entre evitar uma escalada descontrolada com repercussões sobre os custos logísticos globais e a necessidade de preservar a dissuasão militar na região.",
+      "explicacoes_alternativas": "Avaliações operacionais preliminares sugerem a possibilidade de pane mecânica ou desgaste material decorrente da intensidade de missões prolongadas, sem relação direta com disparos inimigos ou ações deliberadas de combate.",
+      "hipoteses": [
+        "Caso a investigação militar aponte abate por forças iranianas, crescerá a pressão política sobre a administração Trump para retaliações pontuais.",
+        "A confirmação de falha mecânica reforçará alertas sobre o sobrecarregamento e desgaste logístico das frotas aéreas em missões de contenção naval."
+      ],
+      "limites_da_evidencia": "A causa primária da queda (abate por fogo hostil versus pane mecânica) segue indefinida publicamente pelas autoridades militares e pelos relatórios das fontes.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Confiança rebaixada de 'alta' para 'média' devido à lacuna central sobre a causa da queda (fogo hostil versus pane técnica), mantida em aberto pelas autoridades.",
+        "Removido o indicador de emprego vulnerável dos dados selecionados, mantendo apenas o comércio exterior (% do PIB) do Irã, que sustenta diretamente a importância estratégica do tráfego marítimo em Ormuz.",
+        "Revisada a citação e mantida estrita aderência textual ao despacho de Al Jazeera English.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N007",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+          "publicado": "2026-12-05",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss"
+        },
+        {
+          "id": "N009",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+          "publicado": "2026-12-05",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss"
+        },
+        {
+          "id": "N040",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "US F-16 fighter jet goes down near Strait of Hormuz",
+          "publicado": "2026-12-05",
+          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 3,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "IRN",
+          "pais": "Iran, Islamic Rep.",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 60.2426223967467,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o peso significativo do comércio exterior na economia iraniana, altamente vulnerável ao controle e bloqueio das rotas marítimas."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Conflito armado e expropriação mineral em Reko Diq no Paquistão",
+      "paises_iso3": [
+        "PAK"
+      ],
+      "fontes_ids": [
+        "N004"
+      ],
+      "fatos_verificaveis": [
+        "Combatentes armados atacaram acampamento da mina de cobre e ouro de Reko Diq, operada pela Barrick Mining no Baluchistão, fazendo reféns, inclusive estrangeiros, segundo o ministro-chefe Sarfraz Bugti.",
+        "A Barrick Mining opera o projeto e possui 50% de participação, empresas estatais paquistanesas detêm 25% e o governo provincial detém 25%.",
+        "A empresa adiou revisões e desacelerou o avanço do projeto até meados de 2027 devido à piora na segurança local.",
+        "Ataques armados recentes na província mataram 11 mineiros de carvão na semana anterior e 9 pessoas em ataque a site de exploração em abril."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera reporta o episódio com base nas declarações oficiais e corporativas, destacando a contradição estrutural: o governo central visa receitas de exportação mineral, enquanto grupos separatistas armados denunciam a espoliação das riquezas provinciais por Islamabad e mineradoras transnacionais.",
+      "citacao": "Reko Diq is one of the world’s largest undeveloped copper-gold deposits.",
+      "citacao_fonte_id": "N004",
+      "contexto_historico": "O Baluchistão abriga reservas expressivas de minerais e hidrocarbonetos, mas enfrenta insurgências separatistas há décadas contra o Estado paquistanês. Movimentos locais denunciam a exploração colonial interna de seus recursos pelo governo central e por investimentos estrangeiros, respondendo com ataques frequentes contra forças armadas, infraestrutura e trabalhadores externos.",
+      "relacoes_de_trabalho": "O polo extrativo articula técnicos estrangeiros e trabalhadores locais cercados por forte aparato de segurança. A vulnerabilidade é elevada para a classe trabalhadora da mineração na região, alvo de violência armada que já vitimou mineiros de carvão e operários de sondagem.",
+      "referencial": [
+        {
+          "ficha_id": "T015",
+          "conceito": "Exportação de capital",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 4",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch04.htm",
+          "trecho": "Typical of the latest stage of capitalism, when monopolies rule, is the export of capital",
+          "idioma": "en",
+          "como_se_aplica": "O investimento da Barrick ilustra a exportação de capitais de conglomerados transnacionais em busca de matérias-primas na periferia."
+        },
+        {
+          "ficha_id": "T021",
+          "conceito": "Direito das nações à autodeterminação",
+          "autor": "V. I. Lenin",
+          "obra": "O direito das nações à autodeterminação",
+          "ano": 1914,
+          "secao": "seção 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch01.htm",
+          "trecho": "the political separation of these nations from alien national bodies",
+          "idioma": "en",
+          "como_se_aplica": "A insurgência local mobiliza o discurso de autodeterminação em oposição ao controle central sobre os recursos provinciais."
+        }
+      ],
+      "contradicao_principal": "Disputa antagônica entre a extração monopolista transnacional associada ao Estado paquistanês e a população do Baluchistão alijada do controle e dos benefícios de seus recursos naturais.",
+      "analise_materialista": "Em caráter preliminar, por basear-se em fonte única, a leitura materialista indica que o projeto Reko Diq articula capital transnacional (Barrick Mining) e o Estado paquistanês para captação de divisas minerais. Os riscos operacionais e de segurança recaem sobre a província periférica do Baluchistão, enquanto a apropriação do excedente se divide entre a corporação estrangeira e o governo central. A insurgência armada ataca a infraestrutura extrativa e trabalhadores, tensionando a reprodução do capital na região.",
+      "explicacoes_alternativas": "Analistas liberais e de defesa interpretam a violência puramente como terrorismo ou banditismo político de facções extremistas que sabotam investimentos privados e bloqueiam a integração econômica e o desenvolvimento regional do Baluchistão.",
+      "hipoteses": [
+        "A intensificação dos ataques contra técnicos estrangeiros visa elevar custos de seguro e segurança a níveis que inviabilizem a operação comercial antes de sua entrada em produção."
+      ],
+      "limites_da_evidencia": "A matéria da Al Jazeera é a única fonte sobre o fato no dossiê e não detalha o número e as nacionalidades dos reféns nem a identidade formal do grupo armado responsável pela incursão.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Sintetizada a análise materialista para menos de 80 palavras e assinalada como preliminar devido à existência de apenas uma fonte no dossiê, conforme a regra de evidência escassa."
+      ],
+      "fontes": [
+        {
+          "id": "N004",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
+          "publicado": "2026-12-05",
+          "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "PAK",
+          "pais": "Pakistan",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 55.5130260022914,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Evidencia a proporção de emprego vulnerável na força de trabalho do Paquistão."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Explosão mortal em Sarov e pressão sobre o complexo militar russo",
+      "paises_iso3": [
+        "RUS"
+      ],
+      "fontes_ids": [
+        "N016",
+        "N041"
+      ],
+      "fatos_verificaveis": [
+        "Cinco trabalhadores morreram em explosão no Instituto Pan-Russo de Física Experimental (VNIIEF) em Sarov durante trabalhos planejados em área de montagem experimental.",
+        "As autoridades russas e a direção do centro informaram que a explosão ocorreu em instalações de produção de munição convencional, sem liberação de radioatividade.",
+        "A AIEA declarou ter sido informada pela Rússia de que o acidente envolveu explosivos não nucleares e tratou-se de evento de segurança industrial.",
+        "Sarov é uma cidade fechada de acesso restrito e centro histórico de desenvolvimento de armas nucleares da Rússia."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC foca os esclarecimentos oficiais do governo russo e da AIEA, frisando que a Ucrânia atingiu outros alvos distantes. A Deutsche Welle privilegia especialistas ocidentais que questionam se o acidente em cidade fechada evidencia negligência, corrupção ou degradação dos padrões de segurança fabril.",
+      "citacao": "powder charge had self-detonated in a part of the facility",
+      "citacao_fonte_id": "N016",
+      "contexto_historico": "Sarov (antiga Arzamas-16) é o principal centro de física experimental e fabricação de armas nucleares da Rússia desde o início do programa atômico soviético em 1949, conforme reportado pela BBC. Sob a guerra na Ucrânia e sanções ocidentais aplicadas desde 2022, os complexos fabris militares operam sob exigência de alta produtividade.",
+      "relacoes_de_trabalho": "Operários e técnicos em montagens experimentais em cidades fechadas trabalham sob regime de sigilo estatal e sob metas de suprimento fabril de munições, estando expostos a riscos de acidentes industriais com materiais explosivos.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "O centro em Sarov integra a infraestrutura técnica e militar associada às funções de defesa do aparato estatal."
+        }
+      ],
+      "contradicao_principal": "Tensão entre as exigências estatais de produção de munições e a manutenção das normas de segurança industrial em instalações militares de alta sensibilidade.",
+      "analise_materialista": "A análise materialista indica que a explosão em Sarov expõe as tensões na indústria militar estatal russa. A ocorrência em uma linha de munições convencionais dentro de um complexo de pesquisa nuclear reflete a intensificação da produção fabril voltada ao conflito. Sob regime de sanções e alta demanda por insumos militares, os riscos operacionais recaem sobre os trabalhadores da montagem experimental. O estatuto de cidade fechada permite ao Estado gerenciar a difusão de informações sobre falhas industriais no setor bélico.",
+      "explicacoes_alternativas": "A interpretação oficial das autoridades russas afirma que se tratou estritamente de um acidente de trabalho fortuito durante manutenção programada, decorrente da detonação acidental de carga de pólvora, sem relação com falhas sistêmicas.",
+      "hipoteses": [
+        "A urgência de fornecimento de munições pode ter levado à flexibilização prática de etapas de segurança e inspeção técnica de materiais explosivos."
+      ],
+      "limites_da_evidencia": "Devido ao estatuto de cidade fechada e ao sigilo militar, não há laudos periciais independentes sobre as causas técnicas exatas da detonação da carga.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removida a ficha Karl Marx, O Capital, Livro I do referencial teórico por falta de evidência direta nas matérias sobre alteração de jornada de trabalho.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N016",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Five killed in explosion at Russian nuclear centre, officials say",
+          "publicado": "2026-12-04",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N041",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Russia: What really happened at the nuclear research center blast?",
+          "publicado": "2026-12-04",
+          "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "RUS",
+          "pais": "Russian Federation",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 13.6558110636678,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mede a participação da indústria de transformação no PIB da Rússia."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Relato de uso de terminais Starlink pela Guarda Revolucionária Iraniana",
+      "paises_iso3": [
+        "IRN",
+        "USA"
+      ],
+      "fontes_ids": [
+        "N034"
+      ],
+      "fatos_verificaveis": [
+        "Uma fotografia divulgada em contas de redes sociais iranianas ligadas à Guarda Revolucionária (IRGC) indica o uso de terminais Starlink por integrantes da organização militar, segundo a France 24.",
+        "A imagem contesta desmentidos recentes da empresa Starlink sobre a utilização de seus serviços pelo militarismo iraniano, de acordo com a France 24."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A France 24 destaca a contradição entre a imagem publicada por canais alinhados ao IRGC e as negativas anteriores da Starlink em relação ao acesso do exército iraniano ao sinal de satélite.",
+      "citacao": "Iran’s Islamic Revolutionary Guard Corps (IRGC) is using Starlink terminals",
+      "citacao_fonte_id": "N034",
+      "contexto_historico": "O Irã está submetido a severas sanções econômicas e tecnológicas impostas pelos Estados Unidos, ao mesmo tempo em que restringe internamente o acesso à internet. A constelação de satélites Starlink converteu-se em infraestrutura crítica de telecomunicações de uso dual (civil e militar), frequentemente disputada em teatros de conflito e regiões sob restrição de conectividade.",
+      "relacoes_de_trabalho": "A fabricação de equipamentos de alta tecnologia satelital assenta-se em cadeias globais de suprimentos que combinam extrativismo mineral na periferia com trabalho qualificado no centro capitalista.",
+      "referencial": [
+        {
+          "ficha_id": "T028",
+          "conceito": "Sem investigação não há direito à palavra",
+          "autor": "Mao Tsé-Tung",
+          "obra": "Contra o culto dos livros",
+          "ano": 1930,
+          "secao": "seção 1",
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-6/mswv6_11.htm",
+          "trecho": "No investigation, no right to speak",
+          "idioma": "en",
+          "como_se_aplica": "O princípio da investigação rigorosa fundamenta a cautela metodológica em não tomar por fato provado uma alegação baseada em fonte única e imagem de rede social."
+        }
+      ],
+      "contradicao_principal": "A contradição entre o regime de sanções dos EUA contra o aparelho estatal iraniano e a circulação comercial clandestina ou ilícita de equipamentos tecnológicos de uso dual.",
+      "analise_materialista": "Esta análise é preliminar devido à escassez de evidências. A suposta presença de terminais Starlink junto a membros do IRGC evidencia como sanções e controles de exportação impostos pelas potências ocidentais enfrentam limites materiais diante de mercados paralelos de hardware. Empresas monopolistas de telecomunicações buscam expansão global de mercado, enquanto Estados periféricos ou sancionados buscam contornar o cerco tecnológico. No entanto, sem perícia independente sobre o sinal e a localização dos aparelhos, a imagem pode servir tanto à propaganda de capacidades do Estado iraniano quanto a narrativas de desinformação.",
+      "explicacoes_alternativas": "A perspectiva corporativa ou de conformidade regulatória sugere que os terminais foram adquiridos via contrabando no mercado informal por terceiros, sem o conhecimento, autorização ou ativação de serviço por parte da SpaceX.",
+      "hipoteses": [
+        "Os terminais foram contrabandeados a partir de países vizinhos para suprir lacunas de comunicação das forças de segurança iranianas."
+      ],
+      "limites_da_evidencia": "Existe apenas uma reportagem baseada em imagem de rede social, sem confirmação do status de ativação dos aparelhos ou localização precisa.",
+      "confianca": "baixa",
+      "revisao_notas": [],
+      "fontes": [
+        {
+          "id": "N034",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Photo reveals Starlink equipment in the ranks of Iran’s Revolutionary Guards",
+          "publicado": "2026-12-04",
+          "url": "https://www.france24.com/en/middle-east/20261204-iran-revolutionary-guards-irgc-starlink-military-use"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "Cuba denuncia violação de espaço aéreo por aeronaves lançadoras de panfletos",
+      "paises_iso3": [
+        "CUB",
+        "USA"
+      ],
+      "fontes_ids": [
+        "N005",
+        "N023",
+        "N030",
+        "N052"
+      ],
+      "fatos_verificaveis": [
+        "Aeronaves de pequeno porte sobrevoaram Havana e lançaram panfletos com slogans políticos de oposição e pacotes com alimentos e suprimentos, segundo a BBC, France 24 e NPR.",
+        "O presidente cubano Miguel Díaz-Canel e o Ministério das Relações Exteriores de Cuba denunciaram o ato como violação da soberania e provocação contrarrevolucionária, conforme a Al Jazeera e a BBC.",
+        "Um oficial do Departamento de Estado dos Estados Unidos negou qualquer envolvimento do governo norte-americano na operação, segundo a BBC e a France 24."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia ocidental liberal (BBC, NPR, France 24) enfatiza o conteúdo dos panfletos em prol de liberdades civis e eleições, mencionando o cenário de crise econômica. A Al Jazeera e as declarações oficiais cubanas enquadram o evento como ato de agressão e violação de soberania territorial em meio a tensões crescentes com os EUA.",
+      "citacao": "flagrant violation of his country's airspace",
+      "citacao_fonte_id": "N023",
+      "contexto_historico": "O episódio ocorre em um momento de grave crise de desabastecimento em Cuba, agravada pelo cerco econômico e sanções dos EUA. O evento evoca o incidente ocorrido em 1996, citado pela BBC e NPR, quando jatos militares cubanos derrubaram duas aeronaves do grupo anticastrista de Miami 'Hermanos al Rescate' em circunstâncias análogas de sobrevoo e panfletagem.",
+      "relacoes_de_trabalho": "As severas restrições materiais e de combustível impostas pelo bloqueio atingem diretamente as condições de reprodução da força de trabalho cubana, precarizando serviços básicos e estimulando fluxos migratórios.",
+      "referencial": [
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "O conceito ajuda a enquadrar o assédio sofrido por Cuba na assimetria estrutural entre a potência opressora central e a nação periférica submetida ao bloqueio."
+        },
+        {
+          "ficha_id": "T010",
+          "conceito": "As ideias da classe dominante",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "A Ideologia Alemã",
+          "ano": 1846,
+          "secao": "Parte I (Feuerbach), seção B, 'Classe dominante e ideias dominantes'",
+          "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
+          "trecho": "The ideas of the ruling class are in every epoch the ruling ideas",
+          "idioma": "en",
+          "como_se_aplica": "Explica como o lançamento de panfletos atua como difusão ideológica externa para influenciar a percepção social num momento de escassez material."
+        }
+      ],
+      "contradicao_principal": "O antagonismo geopolítico entre a soberania do Estado socialista cubano e a política de pressão e mudança de regime promovida pelos EUA e setores da diáspora em Miami.",
+      "analise_materialista": "O lançamento de panfletos e pacotes sobre a capital cubana configura uma operação de propaganda ideológica projetada para explorar o desgaste social gerado pela escassez de recursos vitais. Sob a ótica materialista, a eficácia potencial de discursos sobre liberdades formais depende do grau de estrangulamento das condições materiais de vida da população, aprofundado pelo bloqueio econômico exercido por Washington. Embora o governo dos EUA negue participação direta, a ação alinha-se historicamente com a estratégia de grupos de exilados radicados na Flórida que operam como forças auxiliares na tentativa de desestabilização interna do Estado cubano. A reação imediata de mobilização de defesa territorial por Havana reflete a leitura governamental de que incursões aéreas não autorizadas constituem risco à integridade nacional e potencial gatilho para escaladas militares profundas.",
+      "explicacoes_alternativas": "A interpretação liberal da sociedade civil sustenta que o voo foi uma ação independente promovida por ativistas dos direitos humanos com vistas a prestar solidariedade direta e conscientizar a população cubana, sem coordenação com órgãos estatais de defesa.",
+      "hipoteses": [
+        "A operação aérea visava testar a capacidade de resposta e os radares da defesa antiaérea de Cuba diante do agravamento das tensões diplomáticas."
+      ],
+      "limites_da_evidencia": "Não foram divulgados até o momento a identidade dos pilotos, a matrícula das aeronaves ou o local exato de decolagem dos aviões.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Correção ortográfica no campo de hipóteses ('Aoperação' corrigido para 'A operação').",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N005",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+          "publicado": "2026-12-05",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss"
+        },
+        {
+          "id": "N023",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+          "publicado": "2026-12-04",
+          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N030",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
+          "publicado": "2026-12-04",
+          "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana"
+        },
+        {
+          "id": "N052",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Planes drop leaflets over Havana calling for free Cuban elections",
+          "publicado": "2026-12-04",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+        }
+      ],
+      "cobertura": {
+        "fontes": 4,
+        "artigos": 4,
+        "campos": 4
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "CUB",
+          "pais": "Cuba",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 124.863238865053,
+          "ano": "2024",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o grau de abertura e vulnerabilidade do comércio exterior cubano em relação ao cenário de restrições de insumos."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "Retorno de Edmundo González do exílio e a reorganização política venezuelana",
+      "paises_iso3": [
+        "VEN",
+        "ESP"
+      ],
+      "fontes_ids": [
+        "N058"
+      ],
+      "fatos_verificaveis": [
+        "Edmundo González retornou à Venezuela vindo da Espanha, onde estava exilado desde setembro de 2024 (segundo a NPR).",
+        "González foi recepcionado no aeroporto por sua filha, sua esposa e pela opositora María Corina Machado (segundo a NPR).",
+        "As instalações do aeroporto apresentavam danos decorrentes de terremotos ocorridos em junho (segundo a NPR).",
+        "González declarou em vídeo antes de embarcar que é 'custódio de um mandato que pertence ao povo venezuelano' para contribuir com a consolidação da democracia (segundo a NPR).",
+        "Nicolás Maduro tomou posse para um terceiro mandato em janeiro de 2025, mas foi posteriormente capturado em Caracas por forças dos EUA e levado a Nova York para responder a acusações de narcotráfico (segundo a NPR).",
+        "A administração Donald Trump optou por negociar com Delcy Rodríguez, aliada de Maduro e presidente em exercício da Venezuela, em vez de María Corina Machado (segundo a NPR).",
+        "Delcy Rodríguez anunciou a intenção de conceder indultos a participantes de 'violência política', justificando a medida como esforço de reconciliação (segundo a NPR)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A NPR enquadra González como o vencedor reconhecido das eleições de 2024 e destaca a repressão governamental contra sua família. Ao mesmo tempo, assinala a guinada pragmática do governo dos EUA ao negociar com Delcy Rodríguez em vez de respaldar a oposição liderada por Machado.",
+      "citacao": "Under the present circumstances, that responsibility means contributing to Venezuela's progress toward a democracy",
+      "citacao_fonte_id": "N058",
+      "contexto_historico": "Após o pleito presencial de julho de 2024, a oposição e governos estrangeiros contestaram a vitória de Nicolás Maduro. Maduro tomou posse em janeiro de 2025, mas forças norte-americanas o capturaram em Caracas, transferindo-o para Nova York. O governo dos EUA passou a interagir com a presidente em exercício Delcy Rodríguez.",
+      "relacoes_de_trabalho": "Os fatos reportados tratam prioritariamente de arranjos políticos de elite, soberania e concessão de anistias no aparato de Estado, não trazendo detalhes diretos sobre dinâmicas sindicais ou relações de trabalho no período.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "O aparato estatal venezuelano e suas negociações conjunturais exemplificam a estrutura pública como espaço de gestão e amortecimento de antagonismos de classe e disputas pelo poder."
+        }
+      ],
+      "contradicao_principal": "Disputa entre a soberania institucional estatal venezuelana e a ingerência direta de potências externas, cruzada pelas contradições internas entre diferentes frações políticas pelo controle do aparato de Estado.",
+      "analise_materialista": "Segundo os relatos da NPR, a guinada da administração dos EUA — que capturou Nicolás Maduro mas passou a negociar com a presidente em exercício Delcy Rodríguez em vez de respaldar a oposição representada por María Corina Machado e Edmundo González — indica uma abordagem pragmática focada na estabilidade operacional e institucional. Para a preservação do aparato de Estado e dos fluxos econômicos estratégicos, a manutenção da estrutura governamental existente com novos compromissos revelou-se mais funcional aos interesses externos do que uma ruptura desordenada. O retorno de González do exílio e a proposta de indultos por Rodríguez sugerem uma tentativa de reacomodação das frações políticas sob mediação externa.",
+      "explicacoes_alternativas": "A perspectiva diplomática liberal sustenta que a aproximação entre os EUA e o governo em exercício visa restabelecer a governabilidade, fomentar o diálogo nacional e conter o risco de conflito civil violento na Venezuela.",
+      "hipoteses": [
+        "A opção dos EUA por negociar com Delcy Rodríguez busca assegurar a continuidade administrativa e a operacionalidade econômica sem provocar colapso institucional na Venezuela."
+      ],
+      "limites_da_evidencia": "A análise fundamenta-se em uma única fonte de mídia pública ocidental (NPR), que não traz detalhes minuciosos sobre os termos das negociações de bastidores entre Washington e Caracas.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removida a seleção de dado de desemprego por não sustentar diretamente o núcleo do fato político.",
+        "Ajustados trechos para reforçar a atribuição explícita à fonte única (NPR)."
+      ],
+      "fontes": [
+        {
+          "id": "N058",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+          "publicado": "2026-12-04",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Global",
+      "titulo": "Captação alemã de trabalhadores do Sri Lanka para suprimento do déficit demográfico",
+      "paises_iso3": [
+        "DEU",
+        "LKA"
+      ],
+      "fontes_ids": [
+        "N045"
+      ],
+      "fatos_verificaveis": [
+        "Jovens do Sri Lanka estão ingressando no programa de Educação e Treinamento Profissional (VET) da Alemanha para atuar em setores como transporte de carga (segundo a DW).",
+        "A Alemanha figurou como o quarto maior mercado de exportação do Sri Lanka em 2025, com embarques superiores a 700 milhões de dólares, abrigando mais de 160 empresas alemãs (segundo a DW).",
+        "As remessas enviadas por trabalhadores no exterior são uma das principais fontes de divisas do Sri Lanka, atingindo 8,08 bilhões de dólares em 2025, segundo o Banco Central do Sri Lanka (citado pela DW).",
+        "A agência de recrutamento Glück Global enviou mais de 67 estudantes do Sri Lanka para a Alemanha desde o ano passado e tem mais de 1.000 alunos aprendendo alemão (segundo a DW).",
+        "Economistas do Instituto de Pesquisa de Emprego (IAB) em Nuremberg estimam que a Alemanha precisa atrair 300.000 trabalhadores qualificados anualmente para manter a força de trabalho (segundo a DW)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Deutsche Welle enquadra o programa de formação profissional (VET) como uma oportunidade de desenvolvimento mútua e cooperação entre países, destacando o alívio à escassez de mão de obra na Alemanha e a geração de remessas para o Sri Lanka.",
+      "citacao": "Germany must attract 300,000 skilled workers annually just to maintain the status quo.",
+      "citacao_fonte_id": "N045",
+      "contexto_historico": "Alemanha e Sri Lanka mantêm cooperação técnica desde a década de 1950. Em 2022, o Sri Lanka enfrentou uma severa crise econômica com escassez de suprimentos essenciais e divisas, o que reforçou a importância do fluxo de remessas do exterior para a economia nacional.",
+      "relacoes_de_trabalho": "O modelo VET combina formação teórica com trabalho prático em empresas alemãs durante três anos. A incorporação de jovens da periferia fornece força de trabalho para setores afetados pela escassez estrutural de trabalhadores na Alemanha, como logística e transporte.",
+      "referencial": [
+        {
+          "ficha_id": "T013",
+          "conceito": "Mercado mundial e produção cosmopolita",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "Manifesto do Partido Comunista",
+          "ano": 1848,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
+          "trecho": "given a cosmopolitan character to production and consumption in every country",
+          "idioma": "en",
+          "como_se_aplica": "A atração de força de trabalho da periferia para suprir demandas industriais centrais exemplifica a integração cosmopolita da produção e do mercado de trabalho global."
+        }
+      ],
+      "contradicao_principal": "Contradição entre a necessidade das empresas do centro de suprir a escassez de força de trabalho viva e a dependência das economias periféricas em exportar mão de obra para obter divisas internacionais via remessas.",
+      "analise_materialista": "A leitura materialista sugere que o recrutamento de trabalhadores do Sri Lanka pelo sistema de formação profissional alemão responde às exigências de reprodução do capital no centro europeu. Frente ao envelhecimento populacional e à aposentadoria de setores da força de trabalho local, o capital na Alemanha busca absorver novos trabalhadores para sustentar serviços essenciais e cadeias logísticas. A migração oriunda de um país periférico afetado por vulnerabilidade econômica e dependente de divisas permite ao centro suprir lacunas de mão de obra, enquanto a periferia atua como fornecedora de reserva de trabalho no mercado global.",
+      "explicacoes_alternativas": "A interpretação institucional e neoclássica enfatiza os ganhos mútuos da mobilidade laboral, argumentando que a qualificação internacional transfere conhecimentos técnicos aos trabalhadores e fortalece a economia do Sri Lanka mediante o envio de remessas financeiras.",
+      "hipoteses": [
+        "A atuação de plataformas privadas de recrutamento na periferia reduz os custos de captação e adaptação da mão de obra importada por empresas no centro."
+      ],
+      "limites_da_evidencia": "A análise baseia-se exclusivamente em reportagem da emissora pública alemã DW, focado em estudos de caso e dados corporativos, sem fornecer tabelas salariais detalhadas entre trabalhadores nativos e imigrantes no sistema VET.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Rebaixada a confiança de 'alta' para 'média' devido à dependência de uma única fonte (DW).",
+        "Suavizado o tom da análise materialista para evitar conclusões categóricas não explicitadas nos fatos."
+      ],
+      "fontes": [
+        {
+          "id": "N045",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Why more Sri Lankans choose Germany for vocational training",
+          "publicado": "2026-12-04",
+          "url": "https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "DEU",
+          "pais": "Germany",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 3.711,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o baixo nível de desemprego na Alemanha, ilustrando a pressão por força de trabalho no mercado interno."
+        },
+        {
+          "pais_iso3": "LKA",
+          "pais": "Sri Lanka",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 39.24384542504,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Evidencia o elevado percentual de emprego vulnerável no Sri Lanka, que impulsiona a busca por trabalho no exterior."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Global",
+      "titulo": "Tráfico de mão de obra periférica desempregada para o front russo na Ucrânia",
+      "paises_iso3": [
+        "IRQ",
+        "RUS",
+        "UKR"
+      ],
+      "fontes_ids": [
+        "N056"
+      ],
+      "fatos_verificaveis": [
+        "Segundo matéria da NPR, redes de tráfico humano aliciam jovens iraquianos desempregados com promessas de migração para a Europa, direcionando-os a contratos com o Exército russo.",
+        "Segundo estimativas citadas pela NPR de ONGs e do governo ucraniano, entre 30 mil e 46 mil estrangeiros foram recrutados pela Rússia, além de cerca de 14 mil soldados norte-coreanos.",
+        "Segundo a NPR, uma comissão de inquérito da ONU apontou que recrutas estrangeiros foram enganados e coagidos a assinar contratos em russo com promessas de bônus entre US$ 10 mil e US$ 20 mil.",
+        "O governo do Iraque declarou em fevereiro que processará empresas de turismo e intermediários que facilitam o envio de cidadãos para a Rússia, segundo a NPR."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A NPR (mídia pública dos EUA) enquadra o caso como tráfico de seres humanos decorrente do desespero econômico no Sul Global e da indiferença estatal russa, opondo-o ao voluntariado transparente na Ucrânia.",
+      "citacao": "The Russian army recruits have come from almost every lower-income country in the world.",
+      "citacao_fonte_id": "N056",
+      "contexto_historico": "Conflitos sucessivos e instabilidade econômica desestruturaram o mercado de trabalho no Iraque, elevando o desemprego jovem. Na Rússia, o conflito na Ucrânia gerou forte demanda por efetivo militar, estimulando a captação de combatentes estrangeiros.",
+      "relacoes_de_trabalho": "Trabalhadores desempregados de países periféricos formam um exército de reserva transnacional. Aliciados por promessas salariais, assinam contratos ilegíveis em língua estrangeira, sofrendo retenção de prêmios por intermediários e exposição a riscos extremos no front.",
+      "referencial": [
+        {
+          "ficha_id": "T004",
+          "conceito": "Acumulação de riqueza e de miséria (lei geral)",
+          "autor": "Karl Marx",
+          "obra": "O Capital, Livro I",
+          "ano": 1867,
+          "secao": "cap. 25 (ed. inglesa; cap. 23 nas edições brasileiras)",
+          "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch25.htm",
+          "trecho": "accumulation of misery, agony of toil, slavery, ignorance, brutality, mental degradation",
+          "idioma": "en",
+          "como_se_aplica": "A miséria e o desemprego na periferia funcionam como exército de reserva transnacional, sujeitando trabalhadores ao risco de sobrevivência em zonas de conflito."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a necessidade material de sobrevivência de trabalhadores desempregados da periferia e a demanda por força combatente por um Estado em guerra.",
+      "analise_materialista": "Com base nos relatos trazidos unicamente pela NPR, a leitura materialista sugere que a assimetria econômica global e o desemprego estrutural na periferia submetem trabalhadores vulneráveis a redes ilícitas de aliciamento. Transformados em força de trabalho militar precarizada, esses recrutas têm parcelas de sua remuneração expropriadas por intermediários. A análise permanece preliminar dada a escassez de fontes independentes confirmando a escala do fenômeno.",
+      "explicacoes_alternativas": "Análises institucionais e criminais interpretam o fenômeno como um problema transnacional de fraude contratual e tráfico de pessoas operado por redes clandestinas, demandando cooperação policial e controle de fronteiras.",
+      "hipoteses": [
+        "Redes ilegais de recrutamento utilizam esquemas de suborno em pontos de saída para burlar a fiscalização migratória iraquiana."
+      ],
+      "limites_da_evidencia": "A análise depende inteiramente de uma única reportagem da NPR e de estimativas não verificadas de inteligência ucraniana e ONGs, sem manifestação oficial das autoridades russas.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Alterado o status de checagem para 'não verificado' devido à ausência de verificação web e à dependência de fonte única (NPR World).",
+        "Ajustada a análise materialista para refletir o caráter preliminar e dependente de fonte única.",
+        "Rebaixada a confiança de 'média' para 'baixa'."
+      ],
+      "fontes": [
+        {
+          "id": "N056",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "They left Iraq for a better life. They died on the front lines of Russia's war",
+          "publicado": "2026-12-04",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "IRQ",
+          "pais": "Iraq",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 15.485,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra a alta taxa de desemprego no Iraque, contexto que favorece a cooptação de jovens por redes de recrutamento."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Denúncia de expropriação e exportação de metais de escombros na Faixa de Gaza",
+      "paises_iso3": [
+        "ISR",
+        "PSE"
+      ],
+      "fontes_ids": [
+        "N008"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a Al Jazeera, a ONG Euro-Med Human Rights Monitor pediu uma investigação internacional sobre a suspeita de remoção e exportação de sucata metálica dos escombros de Gaza por Israel.",
+        "Dados da Euro-Med indicam a movimentação ou remoção de pelo menos 10 milhões de toneladas de entulho em áreas sob controle militar israelense em Gaza.",
+        "A Euro-Med apontou que as importações da União Europeia de sucata ferrosa vinda de Israel subiram de 113 mil toneladas em 2024 para 212 mil toneladas em 2025, com Itália, Grécia e Portugal representando cerca de 94%.",
+        "Pesquisadores da Anistia Internacional e a ONG alertam que a remoção de resíduos pode destruir restos mortais e evidências físicas relativas a apurações no Tribunal Internacional de Justiça."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera (financiada pelo Catar) enfatiza a denúncia de pilhagem econômica e destruição de provas de crimes de guerra, sem apresentar o posicionamento das autoridades israelenses ou dos importadores europeus.",
+      "citacao": "raise serious concerns that Palestinian property is being looted and channelled into European markets",
+      "citacao_fonte_id": "N008",
+      "contexto_historico": "A destruição da infraestrutura urbana em Gaza gerou dezenas de milhões de toneladas de escombros. A apropriação de recursos e materiais em territórios sob ocupação militar é objeto de frequentes controvérsias no direito internacional.",
+      "relacoes_de_trabalho": "A paralisação da economia interna de Gaza inviabiliza meios de subsistência locais, enquanto as operações de remoção e triagem de materiais do entulho são conduzidas por empresas e logística sob controle da potência ocupante.",
+      "referencial": [
+        {
+          "ficha_id": "T005",
+          "conceito": "Acumulação primitiva, violência e colonialismo",
+          "autor": "Karl Marx",
+          "obra": "O Capital, Livro I",
+          "ano": 1867,
+          "secao": "cap. 31 (ed. inglesa; cap. 24 nas edições brasileiras)",
+          "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch31.htm",
+          "trecho": "capital comes dripping from head to foot, from every pore, with blood and dirt",
+          "idioma": "en",
+          "como_se_aplica": "A hipótese de comercialização de metais extraídos de territórios devastados por ações militares ilustra dinâmicas de acumulação por expropriação violenta."
+        }
+      ],
+      "contradicao_principal": "A contradição entre o direito de propriedade e preservação da população ocupada e a apropriação mercantil de recursos materiais resultantes da destruição por atores externos.",
+      "analise_materialista": "Sob a perspectiva materialista, a hipótese levantada pela ONG sugere um mecanismo no qual a destruição militar de infraestrutura urbana converte estruturas físicas em matérias-primas comerciáveis. Se confirmada, essa dinâmica representaria uma forma de acumulação por expropriação violenta, reintroduzindo ativos saqueados de um território ocupado no mercado industrial europeu. Contudo, por se basear em fonte única e em indícios indiretos, a conclusão permanece no plano hipotético.",
+      "explicacoes_alternativas": "Explicações operacionais e estatais sustentam que a remoção de entulho atende a razões de limpeza sanitária e segurança militar, e que o aumento das exportações de sucata reflete oscilações ordinárias do mercado de reciclagem em Israel.",
+      "hipoteses": [
+        "Parte do volume de sucata ferrosa exportado por Israel para a Europa provém do entulho triado em áreas sob controle militar na Faixa de Gaza."
+      ],
+      "limites_da_evidencia": "A própria ONG reconhece que não há nexo causal direto provado entre a remoção dos escombros em Gaza e o aumento das vendas de sucata metálica israelense para a Europa.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Atribuídas expressamente à Al Jazeera e à Euro-Med as afirmações fáticas centrais.",
+        "Mantido status 'não verificado' por ausência de fonte independente e de verificação web.",
+        "Reforçado o caráter hipotético da análise materialista diante da falta de nexo causal provado."
+      ],
+      "fontes": [
+        {
+          "id": "N008",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+          "publicado": "2026-12-05",
+          "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Transição para o sistema presidencialista na Etiópia e consolidação do poder Executivo",
+      "paises_iso3": [
+        "ETH"
+      ],
+      "fontes_ids": [
+        "N029"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a France 24 (France 24), parlamentares etíopes aprovaram uma alteração na Constituição de 1995 para mudar o sistema de governo do país de parlamentarista para presidencialista.",
+        "Segundo a France 24 (France 24), a modificação constitucional permite ao primeiro-ministro Abiy Ahmed permanecer no poder como primeiro presidente sob o novo arranjo político."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A France 24 enfatiza o aspecto da permanência de Abiy Ahmed no poder por meio da reforma institucional. Não há outras fontes fornecidas no acervo para cotejar diferentes enquadramentos da mudança constitucional.",
+      "citacao": "moving from a parliamentary system to presidential one",
+      "citacao_fonte_id": "N029",
+      "contexto_historico": "A Constituição de 1995 estabeleceu o federalismo étnico e o parlamentarismo na Etiópia sob a hegemonia da coalizão EPRDF. A ascensão de Abiy Ahmed em 2018 e a fundação do Partido da Prosperidade alteraram o equilíbrio de forças, desencadeando graves conflitos internos, como a guerra em Tigray (2020-2022) e fricções armadas nas regiões de Amhara e Oromia.",
+      "relacoes_de_trabalho": "A estrutura socioeconômica da Etiópia caracteriza-se por expressiva participação do trabalho vulnerável no campo e por baixa inserção da manufatura no produto nacional. O rearranjo da superestrutura política ocorre em um ambiente produtivo marcado por alta informalidade e dependência de investimentos externos em infraestrutura.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "Apoia a compreensão das alterações nas regras institucionais e constitucionais como instrumentos do aparato de Estado para gerir e conter os antagonismos entre frações de classe e elites regionais."
+        },
+        {
+          "ficha_id": "T008",
+          "conceito": "Modo de produção condiciona a vida social e política",
+          "autor": "Karl Marx",
+          "obra": "Prefácio à Contribuição à Crítica da Economia Política",
+          "ano": 1859,
+          "secao": "Prefácio",
+          "url": "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm",
+          "trecho": "conditions the general process of social, political and intellectual life",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia na análise da reforma constitucional como modificação da superestrutura política decorrente das instabilidades na base material e na organização do poder estatal."
+        }
+      ],
+      "contradicao_principal": "A oposição entre a centralização do poder estatal no Executivo federal e as forças de fragmentação política e regional da Etiópia.",
+      "analise_materialista": "Análise preliminar: segundo a France 24 (France 24), parlamentares etíopes alteraram a Constituição de 1995 para instituir o presidencialismo, permitindo a permanência de Abiy Ahmed no poder como presidente. Em termos materialistas, essa modificação superestrutural busca reorganizar o aparato de Estado e centralizar o poder Executivo em meio a fragilidades produtivas e tensões regionais. Devido às limitações da fonte única, maiores conclusões teóricas permanecem como hipóteses.",
+      "explicacoes_alternativas": "A perspectiva institucionalista liberal argumenta que a mudança para o sistema presidencialista busca conferir maior governabilidade, estabilidade decisória e agilidade na formulação de políticas públicas de desenvolvimento econômico.",
+      "hipoteses": [
+        "A reformulação constitucional pode ter sido a alternativa encontrada pelo grupo governante para contornar a perda de apoio ou o risco de fraturas em alianças parlamentares regionais.",
+        "A instituição da presidência forte visa consolidar o controle central sobre a arrecadação e sobre a gestão de recursos estratégicos e infraestrutura."
+      ],
+      "limites_da_evidencia": "A notícia limita-se a um informe genérico da France 24 (France 24), sem detalhar os trâmites do debate parlamentar, a margem da votação ou os posicionamentos dos partidos de oposição etíopes.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Sintetizada a análise materialista para formato preliminar de até 80 palavras, conforme exigido para itens com evidência escassa de fonte única.",
+        "Rebaixado o nível de confiança de 'média' para 'baixa' devido à brevidade da fonte primária e ausência de detalhes contextuais sobre a votação."
+      ],
+      "fontes": [
+        {
+          "id": "N029",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Abiy Ahmed set to become president after lawmakers back major constitutional change",
+          "publicado": "2026-12-04",
+          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "ETH",
+          "pais": "Ethiopia",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 84.1466153506296,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra a alta vulnerabilidade ocupacional que caracteriza a base social trabalhadora no país."
+        },
+        {
+          "pais_iso3": "ETH",
+          "pais": "Ethiopia",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 4.20246448198783,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Evidencia o limitado peso do setor manufatureiro na estrutura produtiva etíope."
+        }
+      ],
+      "numeros_nao_verificados": []
+    }
+  ],
+  "data": "2026-12-05",
+  "gerado_em": "2026-12-05T03:49:53+00:00",
+  "modo": "completo",
+  "modelos": [
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+    "gemini-3.6-flash"
+  ],
+  "modelo": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash",
+  "fontes_consultadas": {
+    "Brasil de Fato": "erro_http_404",
+    "Peoples Dispatch": "desatualizado",
+    "TeleSUR English": "erro_http_404",
+    "Africa Is a Country": "ok",
+    "Al Jazeera English": "ok",
+    "BBC World": "ok",
+    "The Guardian World": "erro_http_403",
+    "France 24": "ok",
+    "Deutsche Welle": "ok",
+    "NPR World": "ok",
+    "UN News": "ok"
+  },
+  "total_noticias_coletadas": 73,
+  "textos_integrais_lidos": 18,
+  "fatos_verificados_na_web": 0,
+  "duracao_minutos": 9.6,
+  "aviso_metodologico": "Referencial teórico declarado: marxismo-leninismo-maoísmo (Marx, Engels, Lenin, Mao Tsé-Tung e Ho Chi Minh). Os trechos citados são curtos e conferidos nas páginas do Marxists Internet Archive; os conceitos são ferramentas de leitura, não provas. Análise gerada por IA a partir de notícias de fontes com perfis editoriais distintos. Números vêm do Banco Mundial (preenchidos pelo código, não pelo modelo). Links e citações são conferidos automaticamente. A verificação na web é uma checagem auxiliar. O contexto histórico vem do conhecimento geral do modelo e deve ser conferido. A análise materialista é uma interpretação, não um fato."
+}
