@@ -1,0 +1,1138 @@
+{
+  "biblioteca": {
+    "fichas_total": 38,
+    "fichas_conferidas": 38,
+    "ignoradas": []
+  },
+  "avisos_execucao": [
+    "Busca na web sem cota (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite.",
+    "Sem cota na hora da chamada (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash.",
+    "Causa provável: limites do plano gratuito da API do Gemini (modelos Pro e busca na web costumam exigir o plano pago).",
+    "A verificação independente na web não funcionou em nenhum fato: todos os itens ficam 'não verificados'."
+  ],
+  "manchete_do_dia": "Escalada militar, tensões geopolíticas e rivalidades industriais desestabilizam cenários regionais",
+  "resumo_executivo": "A conjuntura internacional é marcada por atritos operacionais e pressões geopolíticas. No Oriente Médio e na Ásia, ataques à infraestrutura mineral e urbana, somados a falhas operacionais e assassinatos táticos, elevam os riscos. Nas Américas e Europa, destacam-se a coerção marítima e supervisão tecnológica por parte dos EUA, divergências no setor aeroespacial franco-alemão e acidentes industriais russos. Simultaneamente, conflitos na RDC agravam crises sanitárias e o Chipre busca superar seu isolamento econômico.",
+  "itens": [
+    {
+      "regiao": "Ásia",
+      "titulo": "Ataque à mina de Reko Diq no Baluchistão e tensões interestatais entre Paquistão e Índia",
+      "paises_iso3": [
+        "PAK",
+        "IND"
+      ],
+      "fontes_ids": [
+        "N007",
+        "N042",
+        "N057",
+        "N060"
+      ],
+      "fatos_verificaveis": [
+        "Ataque armado contra acampamento associado ao projeto de mineração de Reko Diq, no Baluchistão, causou a morte de oito reféns/trabalhadores (incluindo um australiano, dois sul-africanos, quatro trabalhadores paquistaneses e um militar), além de sete agressores mortos, segundo autoridades locais e a mineradora Barrick.",
+        "A mineradora canadense Barrick suspendeu integralmente as operações no projeto sem previsão de retomada.",
+        "A Frente de Libertação do Baluchistão (BLF) reivindicou a autoria do atentado, acusando o governo central de explorar os recursos minerais da província.",
+        "O ministro do Interior do Paquistão, Mohsin Naqvi, acusou a agência de inteligência indiana (RAW) de orquestrar o ataque e articular facções insurgentes em território afegão.",
+        "O Ministério das Relações Exteriores da Índia classificou as acusações como infundadas e o governo do Afeganistão rejeitou que seu solo tenha sido utilizado na ação."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "Veículos ocidentais (DW, NPR) destacam a ameaça do ataque aos investimentos estrangeiros e a histórica reivindicação balúchi contra o controle central de recursos naturais. A Al Jazeera prioriza a troca de acusações geopolíticas entre Islamabad e Nova Délhi sobre o uso de insurgentes como procuradores regionais.",
+      "citacao": "holds one of the world's largest undeveloped copper and gold deposits",
+      "citacao_fonte_id": "N007",
+      "contexto_historico": "O Baluchistão possui ricas reservas minerais e de gás, mas permanece marcado por subdesenvolvimento socioeconômico e décadas de insurgência separatista contra Islamabad. Grupos locais acusam o poder central e multinacionais de espoliar recursos sem transferir benefícios à população local, enquanto o Estado paquistanês vê em concessões extrativas de grande porte uma saída para mitigar crises de divisas.",
+      "relacoes_de_trabalho": "O complexo abrigava mais de 1.300 paquistaneses e centenas de estrangeiros no momento da incursão. A força de trabalho local e subcontratada arca com os riscos diretos da violência em enclaves isolados e militarizados, enquanto o corpo técnico estrangeiro torna-se alvo de sequestros e ações com fins de chantagem política e financeira.",
+      "referencial": [
+        {
+          "ficha_id": "T015",
+          "conceito": "Exportação de capital",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 4",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch04.htm",
+          "trecho": "Typical of the latest stage of capitalism, when monopolies rule, is the export of capital",
+          "idioma": "en",
+          "como_se_aplica": "Elucida a penetração do capital de mineração canadense em economias periféricas para extração e apropriação de matérias-primas estratégicas."
+        },
+        {
+          "ficha_id": "T021",
+          "conceito": "Direito das nações à autodeterminação",
+          "autor": "V. I. Lenin",
+          "obra": "O direito das nações à autodeterminação",
+          "ano": 1914,
+          "secao": "seção 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1914/self-det/ch01.htm",
+          "trecho": "the political separation of these nations from alien national bodies",
+          "idioma": "en",
+          "como_se_aplica": "Contextualiza a mobilização de pautas de autodeterminação nacional balúchi contra o controle e apropriação de recursos pelo Estado central."
+        }
+      ],
+      "contradicao_principal": "Choque antagônico entre as exigências de valorização do capital multinacional e da arrecadação estatal central frente às aspirações de soberania sobre os recursos pelas populações locais do Baluchistão.",
+      "analise_materialista": "O atentado a Reko Diq expõe as fraturas materiais da extração mineral transnacional em regiões periféricas periféricas com histórico de dominação estatal. A leitura materialista sugere que o Estado paquistanês busca rentabilizar depósitos minerais concedendo proteção armada a corporações estrangeiras para aliviar restrições de balanço de pagamentos. As frações insurgentes locais, por sua vez, atacam o enclave produtivo como tática de sabotagem econômica para inviabilizar a atração de capital externo. A imediata imputação da ação à inteligência indiana opera como mediação discursiva para desviar o foco das causas materiais e distributivas do conflito doméstico, alocando a crise na histórica rivalidade interestatal regional.",
+      "explicacoes_alternativas": "Abordagens institucionalistas e analistas de segurança enfatizam que a violência decorre de déficits de governança estatal e ações terroristas transfronteiriças orquestradas para desestabilizar os fluxos de investimentos privados no país.",
+      "hipoteses": [
+        "A suspensão das operações pela Barrick tende a elevar os prêmios de risco e frear aportes de investidores em minerais críticos no Paquistão.",
+        "O recrudescimento da repressão militar na província pode aprofundar tensões comunitárias e estimular novas adesões a grupos armados locais."
+      ],
+      "limites_da_evidencia": "Não há verificação independente para as alegações paquistanesas de comunicações interceptadas entre os atacantes e agentes de inteligência no exterior.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustada a redação dos fatos verificáveis para especificar o total de mortos civis, militares e atacantes segundo os comunicados das autoridades e da Barrick.",
+        "Modulada a análise materialista para enfatizar o caráter interpretativo da externalização de culpa geopolítica por Islamabad.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N007",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Pakistan says huge car bomb used in mine attack, blames India",
+          "publicado": "2026-12-07",
+          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss"
+        },
+        {
+          "id": "N042",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+          "publicado": "2026-12-05",
+          "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N057",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+          "publicado": "2026-12-06",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack"
+        },
+        {
+          "id": "N060",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+          "publicado": "2026-12-05",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 4,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "PAK",
+          "pais": "Pakistan",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 27.1935373787664,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o nível de abertura comercial e a necessidade do Estado paquistanês de expandir pautas de exportação de matérias-primas primárias."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Articulação de governo de emergência por Gadi Eisenkot em Israel e pressão sobre Netanyahu",
+      "paises_iso3": [
+        "ISR"
+      ],
+      "fontes_ids": [
+        "N008",
+        "N009",
+        "N010",
+        "N015",
+        "N034",
+        "N051",
+        "N053"
+      ],
+      "fatos_verificaveis": [
+        "Gadi Eisenkot, líder do partido Yashar, comunicou à Presidência de Israel ter reunido condições para apresentar um governo de emergência antes do prazo limite.",
+        "O arranjo reúne entre 46 e 47 parlamentares de legendas de centro, direita laica e esquerda, constituindo inicialmente uma coalizão minoritária no Parlamento de 120 cadeiras.",
+        "Eisenkot manteve conversações com partidos ultraortodoxos e conta com o suporte parlamentar de partidos árabes para barrar moções de desconfiança e viabilizar a posse via maioria simples.",
+        "Benjamin Netanyahu criticou a iniciativa e declarou que Eisenkot optou por um governo minoritário sustentado pelo que chamou de 'inimigos do Estado'."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A imprensa ocidental foca no rito parlamentar, no desgaste político de Netanyahu e na tentativa de construir uma alternativa de centro-direita despolarizadora. A Al Jazeera ressalta a vulnerabilidade numérica do pacto, o receio de escaladas militares provocadas por Netanyahu para reter o poder e a exclusão dos partidos árabes dos postos ministeriais formais.",
+      "citacao": "consciously choosing a minority government",
+      "citacao_fonte_id": "N015",
+      "contexto_historico": "A política israelense atravessa anos de crise política e instabilidade de coalizões sob governos liderados por Benjamin Netanyahu, em paralelo a seus julgamentos por corrupção e à condução militar da guerra desencadeada em outubro de 2023. Eisenkot, ex-chefe do Estado-Maior que integrou e posteriormente deixou o gabinete de guerra em 2024 acusando o premiê de prolongar hostilidades por sobrevivência política, fundou o Yashar em plataforma de rigor gerencial e segurança, mantendo oposição a um Estado palestino no presente.",
+      "relacoes_de_trabalho": "O impasse governamental toca disputas sobre a reprodução social e encargos da cidadania em Israel, expressas principalmente na resistência dos partidos ultraortodoxos em manter isenções de conscrição militar para estudantes religiosos, condicionando seu apoio legislativo a salvaguardas corporativas e orçamentárias.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "Permite analisar a disputa pelo controle do aparelho estatal e das forças armadas como mediador da estabilidade política e da ordem institucional."
+        },
+        {
+          "ficha_id": "T010",
+          "conceito": "As ideias da classe dominante",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "A Ideologia Alemã",
+          "ano": 1846,
+          "secao": "Parte I (Feuerbach), seção B, 'Classe dominante e ideias dominantes'",
+          "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
+          "trecho": "The ideas of the ruling class are in every epoch the ruling ideas",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia na interpretação de narrativas de segurança nacional e emergência pública usadas para legitimar arranjos governamentais e desqualificar opositores."
+        }
+      ],
+      "contradicao_principal": "Disputa política entre frações da liderança estatal israelense que buscam restabelecer previsibilidade institucional e aquelas que instrumentalizam o estado de emergência e crises militares para manutenção de posições de poder.",
+      "analise_materialista": "A movimentação de Eisenkot representa uma tentativa de frações da elite política e militar de estabilizar a condução do Estado israelense, substituindo uma liderança desgastada judicialmente por um formato tecnocrático de gestão das forças de segurança. A leitura materialista sugere que, ao excluir legendas árabes dos ministérios e simultaneamente negociar isenções com correntes religiosas conservadoras, o projeto mantém os alicerces institucionais do aparato securitário. Por outro lado, a reação de Netanyahu evidencia o uso de discursos deslegitimadores contra a minoria árabe para coesionar seu bloco eleitoral e proteger seus interesses políticos imediatos diante de pressões judiciais.",
+      "explicacoes_alternativas": "Perspectivas da ciência política liberal enxergam a articulação como um processo democrático parlamentar padrão, em que coalizões de compromisso amplo e centrista são forjadas para resguardar a ordem constitucional contra lideranças personalistas e impasses institucionais.",
+      "hipoteses": [
+        "A necessidade de atrair legendas ultraortodoxas exigirá concessões orçamentárias e legislativas na política de alistamento.",
+        "As linhas mestras da política de defesa e ocupação territorial tendem a manter continuidade prática sob a nova liderança militar centrista."
+      ],
+      "limites_da_evidencia": "A aprovação do governo depende do voto de confiança pendente no Knesset e de desdobramentos de negociações partidárias em curso.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removidas generalizações sobre inserção ocupacional da minoria árabe que não constavam nas matérias fornecidas, restringindo o campo de relações de trabalho à questão factual da isenção militar dos ultraortodoxos.",
+        "Moduladas passagens da análise materialista para demarcar inferências analíticas frente aos fatos institucionais estritos reportados.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N008",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Eisenkot wants to be different from Netanyahu",
+          "publicado": "2026-12-07",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss"
+        },
+        {
+          "id": "N009",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Context as Eisenkot says he has formed a new government in Israel",
+          "publicado": "2026-12-07",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss"
+        },
+        {
+          "id": "N010",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Israeli opposition leader Eisenkot forms a government. What’s next?",
+          "publicado": "2026-12-07",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss"
+        },
+        {
+          "id": "N015",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Eisenkot says he's ready to form Israeli government",
+          "publicado": "2026-12-07",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N034",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "🔴 Israel's Eisenkot announces he has enough votes to form a government",
+          "publicado": "2026-12-06",
+          "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+        },
+        {
+          "id": "N051",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Israel's Gadi Eisenkot announces formation of government",
+          "publicado": "2026-12-06",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+        },
+        {
+          "id": "N053",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+          "publicado": "2026-12-06",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+        }
+      ],
+      "cobertura": {
+        "fontes": 4,
+        "artigos": 7,
+        "campos": 4
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Abate acidental de caça dos EUA expõe atrito operacional em Ormuz",
+      "paises_iso3": [
+        "USA",
+        "IRN"
+      ],
+      "fontes_ids": [
+        "N013",
+        "N016",
+        "N046"
+      ],
+      "fatos_verificaveis": [
+        "Um caça F-16 norte-americano caiu nas proximidades do Estreito de Ormuz após ejeção de emergência do piloto, resgatado no mar por um barco-drone não tripulado.",
+        "O Comando Central dos EUA (Centcom) e o Departamento de Defesa atribuíram a queda a 'mira incorreta' (alvejamento acidental por outra aeronave militar dos EUA).",
+        "O comando militar iraniano Khatam al-Anbiya também atribuiu o episódio a disparo de míssil por outro caça norte-americano decorrente de falha instrumental, embora a agência estatal semi-oficial Mehr tenha inicialmente aventado defesa antiaérea iraniana.",
+        "O evento insere-se na manutenção de um bloqueio naval dos EUA contra portos iranianos e ataques rotineiros a embarcações comerciais na hidrovia."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia e autoridades ocidentais tratam o fato como falha operacional em ambiente dinâmico ('fog of conflict'), adotando a terminologia 'incorrect targeting'. A mídia do Catar enfatiza a necessidade de diplomacia. O comando iraniano enquadra a queda como sintoma de exaustão das forças dos EUA.",
+      "citacao": "due to incorrect targeting by another US aircraft",
+      "citacao_fonte_id": "N016",
+      "contexto_historico": "O Estreito de Ormuz constitui rota estratégica para o comércio marítimo global de petróleo. O prolongamento dos confrontos e do bloqueio naval norte-americano a portos iranianos manteve elevado o risco operacional na região.",
+      "relacoes_de_trabalho": "Tripulações de embarcações comerciais mercantes e marinheiros operam sob condições de risco acrescido na rota marítima afetada por bloqueios e ataques.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Permite analisar a presença militar no Estreito de Ormuz no quadro da garantia de rotas de suprimento energético e mercados globais."
+        },
+        {
+          "ficha_id": "T023",
+          "conceito": "Contradição principal",
+          "autor": "Mao Tsé-Tung",
+          "obra": "Sobre a Contradição",
+          "ano": 1937,
+          "secao": "seção 4",
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm",
+          "trecho": "one of them is necessarily the principal contradiction",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia a identificar a disputa pelo controle de rotas estratégicas como a contradição estrutural que subjaz aos atritos operacionais no Golfo."
+        }
+      ],
+      "contradicao_principal": "Disputa entre a coerção militar norte-americana para controlar rotas vitais de hidrocarbonetos e a resistência iraniana à asfixia econômica e territorial imposta por sanções e bloqueios.",
+      "analise_materialista": "A leitura materialista sugere que o abate acidental de uma aeronave norte-americana por suas próprias forças reflete atritos operacionais no patrulhamento de pontos de estrangulamento do comércio global. A imposição militar de bloqueio naval e escolta sobrecarrega sistemas de vigilância e tripulações. A alteração terminológica pelo Pentágono de 'friendly fire' para 'incorrect targeting' atua como mediação ideológica. Do ponto de vista estrutural, a manutenção de rotas de navegação atua como custo de circulação do capital, transferindo ao Estado o ônus bélico de assegurar fluxos comerciais.",
+      "explicacoes_alternativas": "Análises operacionais sustentam que o incidente decorre precipuamente de saturação cognitiva e falha de identificação em ambiente saturado de drones e mísseis.",
+      "hipoteses": [
+        "A intensidade das operações no Estreito pode precipitar falhas adicionais de comando e controle em razão do desgaste contínuo de pessoal e equipamentos."
+      ],
+      "limites_da_evidencia": "Os relatórios de telemetria e a investigação oficial sobre as causas exatas do disparo pertencem a documentos militares não divulgados integralmente.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Suavização do tom da análise materialista para evitar afirmações categóricas não sustentadas pelas notícias.",
+        "Ajuste da redação dos campos 'como_se_aplica' do referencial teórico para não atribuir interpretações atuais aos autores clássicos.",
+        "Condensação do resumo de checagem para respeitar o limite de 60 palavras.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N013",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+          "publicado": "2026-12-07",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss"
+        },
+        {
+          "id": "N016",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "publicado": "2026-12-07",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N046",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "US F-16 fighter jet goes down near Strait of Hormuz",
+          "publicado": "2026-12-05",
+          "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 3,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "IRN",
+          "pais": "Iran, Islamic Rep.",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 60.2426223967467,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Indica o peso do comércio exterior na reprodução econômica do Irã, sob pressão do bloqueio naval em Ormuz."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Ataque houthi a edifício em Riade e o custo territorial da guerra",
+      "paises_iso3": [
+        "SAU",
+        "YEM"
+      ],
+      "fontes_ids": [
+        "N038",
+        "N054"
+      ],
+      "fatos_verificaveis": [
+        "A Faisaliah Tower, arranha-céu corporativo em Riade, foi atingida por um projétil ou drone, sem registro de mortes ou feridos.",
+        "O movimento houthi reivindicou a autoria do bombardeio, caracterizando-o como retaliação direta a um ataque da coalizão liderada pela Arábia Saudita contra Saná.",
+        "Porta-vozes houthis haviam emitido avisos de evacuação direcionados aos ocupantes do edifício e da sede da petrolífera estatal Aramco antes da ação."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia ocidental retrata a ação como ataque de rebeldes apoiados pelo Irã a alvos urbanos. Os houthis enquadram o ato como resposta militar legítima contra alvos econômicos e políticos sauditas em reação a bombardeios em Saná.",
+      "citacao": "struck the tower in retaliation for a Saudi attack",
+      "citacao_fonte_id": "N054",
+      "contexto_historico": "A intervenção militar da coalizão liderada pela Arábia Saudita no Iêmen provocou grave crise humanitária e econômica no país vizinho, enquanto o movimento houthi desenvolveu capacidade de ataque assimétrico contra infraestrutura saudita.",
+      "relacoes_de_trabalho": "A força de trabalho iemenita sofre com elevadas taxas de desemprego e destruição do tecido produtivo formal decorrentes do prolongado estado de guerra.",
+      "referencial": [
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "Oferece um enquadramento conceitual para examinar a assimetria entre a intervenção militar de uma potência regional e as retaliações de forças de um país periférico em crise."
+        }
+      ],
+      "contradicao_principal": "Antagonismo entre a projeção geopolítico-econômica saudita e a capacidade de retaliação armada das forças iemenitas contra ativos materiais e urbanos do Reino.",
+      "analise_materialista": "A leitura materialista sugere que o ataque à Faisaliah Tower evidencia os riscos materiais impostos à infraestrutura urbana de capitais petrolíferas em virtude da extensão territorial dos conflitos regionais. Enquanto a economia saudita se apoia na atração de capitais e na exportação de hidrocarbonetos, o Iêmen sofre com a desarticulação produtiva decorrente de anos de guerra. O uso de drones de custo relativamente baixo pelos houthis busca afetar a percepção de estabilidade necessária aos investimentos corporativos na Arábia Saudita.",
+      "explicacoes_alternativas": "Análises de segurança institucional enquadram a ação como tática de guerra por procuração incentivada externamente para pressionar a Arábia Saudita.",
+      "hipoteses": [
+        "O direcionamento de ataques a centros corporativos em Riade visa impactar a percepção de risco financeiro e pressionar por cessar-fogo."
+      ],
+      "limites_da_evidencia": "A extensão exata dos danos estruturais ao edifício não foi detalhada publicamente pelas autoridades sauditas.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajuste no tom da análise materialista para formato interpretativo ('a leitura materialista sugere').",
+        "Verificação de citações diretas e alinhamento rigoroso com as matérias fornecidas.",
+        "Revisão da aplicação conceitual do referencial teórico.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N038",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "🔴 Middle East live: Riyadh landmark Faisaliah Tower struck by drone",
+          "publicado": "2026-12-06",
+          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+        },
+        {
+          "id": "N054",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "publicado": "2026-12-06",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "YEM",
+          "pais": "Yemen, Rep.",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 17.322,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o nível de desemprego na força de trabalho do Iêmen sob impacto da devastação econômica prolongada."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Execução de liderança militar do Hamas e a dinâmica do conflito em Gaza",
+      "paises_iso3": [
+        "ISR",
+        "PSE"
+      ],
+      "fontes_ids": [
+        "N020",
+        "N036",
+        "N055"
+      ],
+      "fatos_verificaveis": [
+        "As Forças de Defesa de Israel (FDI) e o Shin Bet executaram um ataque aéreo noturno contra um edifício residencial na Cidade de Gaza, matando Nafez Sabih, comandante da ala militar do Hamas, segundo a BBC e a NPR.",
+        "O Hamas confirmou oficialmente a morte de Sabih e do comandante Malek Shubair, de acordo com a NPR e a BBC.",
+        "Segundo o Ministério da Saúde de Gaza, citado pela BBC e pela NPR, o ataque causou seis mortes no total, incluindo duas crianças, e deixou doze feridos."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "Fontes públicas ocidentais (BBC, France 24, NPR) destacam as alegações israelenses de uso de munições de precisão para neutralizar ameaças, enquanto registram os relatos do Ministério da Saúde de Gaza sobre mortes de civis e crianças, contextualizando a ação frente às propostas de trégua e desarmamento mediadas pelos EUA.",
+      "citacao": "As we promised, no Hamas leader will be immune.",
+      "citacao_fonte_id": "N020",
+      "contexto_historico": "Desde o início do conflito em outubro de 2023, Israel adotou a eliminação sequencial do comando da ala militar do Hamas. Líderes como Mohammed Deif, Yahya Sinwar, Mohammed Sinwar, Izz al-Din al-Haddad e Mohammed Odeh foram mortos em operações sucessivas. O ataque recente ocorre em paralelo a negociações coordenadas pelos EUA para um plano de trégua e desarmamento.",
+      "relacoes_de_trabalho": "O bloqueio continuado e a destruição da infraestrutura em Gaza desmantelaram a economia formal, ampliando o desemprego estrutural e a vulnerabilidade da força de trabalho local. A população urbana é empurrada para a informalidade e dependência de serviços locais sob cerco militar.",
+      "referencial": [
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "Aplica-se à leitura da assimetria estrutural entre o Estado de Israel e a população palestina sob controle militar e bloqueio."
+        }
+      ],
+      "contradicao_principal": "A oposição antagônica entre a exigência do Estado de Israel de rendição e desarmamento do Hamas e a resistência armada palestina frente à ocupação.",
+      "analise_materialista": "A estratégia de assassinatos focados contra o comando militar do Hamas reflete a tentativa do Estado de Israel de inviabilizar a capacidade de reorganização armada palestina e impor termos de controle territorial pleno. Sob a leitura materialista, a violência militar atua para sustentar a assimetria de poder e a dominação estatal sobre uma população submetida ao bloqueio econômico. A destruição sistemática da infraestrutura produtiva em Gaza impede a emergência de uma base material autônoma, mantendo o território sob extrema dependência externa.",
+      "explicacoes_alternativas": "A versão oficial das autoridades israelenses afirma que as incursões de precisão constituem medidas estritamente necessárias de segurança nacional para neutralizar ameaças terroristas iminentes, alegando a adoção de salvaguardas para reduzir baixas civis.",
+      "hipoteses": [
+        "A eliminação sistemática de comandantes pode atrasar o avanço de negociações para a constituição de um comitê tecnocrático de transição na administração local."
+      ],
+      "limites_da_evidencia": "Os dados disponíveis dependem de notas militares das FDI e do Ministério da Saúde local, sem auditoria independente das circunstâncias táticas no local do bombardeio.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Mantida a estrutura original e verificada a conformidade das citações literais com o texto de BBC World.",
+        "Refinada a análise materialista para enfatizar o enquadramento analítico sem generalizações indevidas.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N020",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Hamas military chief killed in overnight Gaza strike",
+          "publicado": "2026-12-06",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N036",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+          "publicado": "2026-12-06",
+          "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike"
+        },
+        {
+          "id": "N055",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Israeli strike kills Hamas military chief in Gaza",
+          "publicado": "2026-12-06",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 3,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "PSE",
+          "pais": "West Bank and Gaza",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 24.42,
+          "ano": "2022",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o nível de desemprego estrutural no território palestino antes do acirramento das hostilidades."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "Ataques letais dos EUA a embarcações no Mar do Caribe",
+      "paises_iso3": [
+        "USA"
+      ],
+      "fontes_ids": [
+        "N011"
+      ],
+      "fatos_verificaveis": [
+        "O Comando Sul dos EUA (SOUTHCOM) informou que a Força-Tarefa Conjunta Hemisfério Ocidental realizou um ataque militar letal contra uma embarcação no Mar do Caribe, matando duas pessoas, segundo a Al Jazeera.",
+        "Segundo a Al Jazeera, as operações militares norte-americanas contra barcos no Caribe e Pacífico Oriental somam ao menos 74 ataques e mais de 250 mortos desde setembro de 2025.",
+        "Entidades de direitos humanos e familiares de pescadores e trabalhadores locais moveram processos na justiça contra o governo dos EUA contestando as execuções sem devido processo legal, conforme a Al Jazeera."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "O governo dos EUA e o SOUTHCOM enquadram as ações como operações militares indispensáveis de combate ao narcotráfico para proteger vidas norte-americanas, enquanto defensores de direitos humanos e familiares caracterizam os ataques como execuções extrajudiciais ilegais de trabalhadores vulneráveis.",
+      "citacao": "Now we take out the boats.",
+      "citacao_fonte_id": "N011",
+      "contexto_historico": "A política de segurança dos EUA para a América Latina e o Caribe historicamente recorre a métodos repressivos e militarizados. A mudança da prática de interceptação e processamento judicial marítimo para bombardeios letais diretos representa uma escalada na aplicação unilateral da força militar em rotas de trânsito internacional no Hemisfério Ocidental.",
+      "relacoes_de_trabalho": "A precarização socioeconômica em áreas costeiras do Caribe e da América do Sul compele trabalhadores e pescadores informais a atuar em rotas marítimas sob elevado risco de violência estatal e superexploração.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "Aplica-se ao emprego do aparato militar repressivo do Estado para projetar coerção violenta fora de suas fronteiras territoriais."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a projeção de poder militar e jurisdicional dos EUA no Hemisfério Ocidental e o direito à vida e ao devido processo legal das populações periféricas caribenhas.",
+      "analise_materialista": "Em análise preliminar, a substituição da interceptação legal pela destruição violenta de embarcações reflete a atuação do aparato militar norte-americano para projetar coerção sobre rotas marítimas periféricas. A medida atua como propaganda política interna ao direcionar a força repressiva contra os elos vulneráveis do transporte informal marítimo, sem impactar as determinantes econômicas e financeiras que mantêm a circulação do comércio ilícito.",
+      "explicacoes_alternativas": "A administração norte-americana sustenta que ataques letais diretos são a única alternativa eficaz para deter cartéis transnacionais de drogas, alegando que métodos tradicionais de interceptação judicial se mostravam ineficientes.",
+      "hipoteses": [
+        "A recusa em apresentar fundamentação jurídica pode intensificar litígios em tribunais federais dos EUA e perante instâncias interamericanas de direitos humanos."
+      ],
+      "limites_da_evidencia": "Matéria baseada em fonte única (Al Jazeera) e comunicados militares oficiais, sem dados de verificação independente sobre as identidades das vítimas.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Corrigida a chave ortográfica 'fatos_verificables' para 'fatos_verificaveis'.",
+        "Explicitada a natureza preliminar da análise materialista devido à presença de fonte única (Al Jazeera English) e ao limite de 80 palavras."
+      ],
+      "fontes": [
+        {
+          "id": "N011",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "US military launches another boat strike in Caribbean Sea, killing two",
+          "publicado": "2026-12-07",
+          "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América do Norte",
+      "titulo": "Supervisão estatal sobre criptografia em inteligência artificial nos EUA",
+      "paises_iso3": [
+        "USA"
+      ],
+      "fontes_ids": [
+        "N028"
+      ],
+      "fatos_verificables": [
+        "O CEO da OpenAI, Sam Altman, declarou que o governo dos EUA busca supervisionar o trabalho das empresas de inteligência artificial em criptografia, segundo a France 24.",
+        "A supervisão pretendida envolve a verificação de algoritmos e a definição de quem obtém acesso a eles, conforme relatos citados pela France 24."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A France 24 destaca o relato corporativo de pressão das agências de inteligência dos EUA sobre o setor de inteligência artificial para limitar ou pausar avanços em criptografia.",
+      "citacao": "wants to oversee leading artificial intelligence companies’ work on cryptography",
+      "citacao_fonte_id": "N028",
+      "contexto_historico": "A indústria de inteligência artificial nos EUA desenvolveu-se em estreita integração com investimentos de defesa e inteligência do Estado norte-americano. Historicamente, tecnologias de uso duplo (civil e militar) sofrem regulamentação governamental para impedir a proliferação externa e assegurar a hegemonia tecnológica do país.",
+      "relacoes_de_trabalho": "Trabalhadores especializados em desenvolvimento de algoritmos e segurança da informação atuam sob contratos de confidencialidade e regulamentação estatal que impactam a circulação e comercialização internacional da sua força de trabalho intelectual.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "A tentativa de intervenção estatal sobre corporações de IA reflete a intersecção entre o capital monopolista tecnológico e o Estado imperialista na salvaguarda de ativos estratégicos."
+        }
+      ],
+      "contradicao_principal": "O conflito entre a expansão comercial de corporações de IA e a exigência de controle sobre tecnologias sensíveis de criptografia pelo aparato estatal de segurança.",
+      "analise_materialista": "Análise preliminar: A busca por supervisão estatal na criptografia de IA reflete a tentativa do aparato de defesa dos EUA de tutelar tecnologias privadas de uso duplo. A leitura materialista sugere uma disputa entre o capital tecnológico monopolista — interessado na expansão comercial — e a burocracia estatal que busca proteger a soberania e hegemonia imperialista. Por depender de relato de fonte única (France 24 citando Sam Altman), a conclusão sobre o alcance real das exigências estatais permanece sob reservas.",
+      "explicacoes_alternativas": "A perspectiva liberal defende que a intervenção governamental busca unicamente garantir a segurança cibernética, a proteção contra crimes digitais e a mitigação de riscos existenciais decorrentes do uso descontrolado da IA.",
+      "hipoteses": [
+        "O Estado norte-americano estuda aplicar restrições de exportação a novas ferramentas de criptografia criadas por IA para bloquear avanços de países concorrentes."
+      ],
+      "limites_da_evidencia": "A evidência restringe-se a declarações em podcast do CEO da OpenAI reportadas por um único veículo, sem portaria ou decreto governamental público anexado.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Removido indicador de PIB de dados_selecionados por não sustentar diretamente a discussão de supervisão de criptografia em IA."
+      ],
+      "fontes": [
+        {
+          "id": "N028",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "US government seeks oversight of AI cryptography work, Altman says",
+          "publicado": "2026-12-07",
+          "url": "https://www.france24.com/en/technology/20261207-us-government-oversight-ai-cryptography-altman"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "Manifestações populares e disputas sobre a autoridade eleitoral no México",
+      "paises_iso3": [
+        "MEX"
+      ],
+      "fontes_ids": [
+        "N031"
+      ],
+      "fatos_verificables": [
+        "Milhares de manifestantes marcharam na Cidade do México e em todo o país exigindo a nomeação de uma autoridade eleitoral independente antes das eleições legislativas de junho de 2027, segundo a France 24.",
+        "Os protestos ocorrem em meio a alegações de corrupção e acusações de que as regras eleitorais atuais favorecem o partido governista Morena, conforme a France 24."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A France 24 enfatiza a mobilização de rua contra as regras eleitorais vigentes e as acusações de favorecimento ao partido governista Morena.",
+      "citacao": "demanding the appointment of an independent electoral authority",
+      "citacao_fonte_id": "N031",
+      "contexto_historico": "As disputas sobre a organização e imparcialidade dos órgãos eleitorais no México marcaram o processo de transição política do país. O Morena assumiu o poder executivo em 2018 e impulsionou reformas institucionais que têm sido objeto de intensa contestação política pela oposição.",
+      "relacoes_de_trabalho": "As lutas por reformas eleitorais e controle do aparato estatal influenciam diretamente a capacidade da classe trabalhadora de defender direitos sociais e trabalhistas perante governos de diferentes coalizões políticas.",
+      "referencial": [
+        {
+          "ficha_id": "T010",
+          "conceito": "As ideias da classe dominante",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "A Ideologia Alemã",
+          "ano": 1846,
+          "secao": "Parte I (Feuerbach), seção B, 'Classe dominante e ideias dominantes'",
+          "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
+          "trecho": "The ideas of the ruling class are in every epoch the ruling ideas",
+          "idioma": "en",
+          "como_se_aplica": "O conceito auxilia na interpretação de como discursos institucionais sobre imparcialidade e democracia são empregados por frações políticas para disputar o controle do aparato estatal."
+        }
+      ],
+      "contradicao_principal": "A oposição entre o bloco governista Morena, que busca manter a hegemonia institucional, e setores oposicionistas que mobilizam protestos para alterar as regras do jogo eleitoral.",
+      "analise_materialista": "Análise preliminar: Os protestos eleitorais no México expressam a contestação de frações da oposição e camadas médias contra a hegemonia política do partido governista Morena. A leitura materialista aponta que as disputas sobre órgãos eleitorais funcionam como mediações para o controle do aparato estatal e dos recursos públicos. Como a evidência provém de fonte única sem detalhamento das lideranças organizadoras, a avaliação da abrangência social dos atos é preliminar.",
+      "explicacoes_alternativas": "A perspectiva liberal argumenta que as passeatas representam mobilizações cidadãs orgânicas voltadas à defesa do Estado de Direito, da transparência e da neutralidade eleitoral.",
+      "hipoteses": [
+        "Grupos de oposição utilizam a pauta da reforma eleitoral para articular alianças pré-eleitorais com vistas ao pleito legislativo de 2027."
+      ],
+      "limites_da_evidencia": "O despacho curto da France 24 não detalha os organizadores dos protestos, estimativas numéricas independentes nem o posicionamento do governo central.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Removido dado de emprego vulnerável de dados_selecionados por falta de nexo direto com o objeto central da reportagem (regras eleitorais)."
+      ],
+      "fontes": [
+        {
+          "id": "N031",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Thousands take to Mexico's streets to protest electoral rules",
+          "publicado": "2026-12-06",
+          "url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Fratura no projeto aeroespacial franco-alemão e a disputa de capitais na defesa europeia",
+      "paises_iso3": [
+        "DEU",
+        "FRA"
+      ],
+      "fontes_ids": [
+        "N040"
+      ],
+      "fatos_verificaveis": [
+        "O projeto Future Combat Air System (FCAS), parceria de desenvolvimento de caça de sexta geração entre Alemanha e França envolvendo Airbus e Dassault, colapsou por falta de consenso sobre a liderança do projeto, segundo a Deutsche Welle.",
+        "O governo alemão informou que pretende decidir até março de 2027 o substituto do projeto, estimado em no mínimo 80 bilhões de euros (87 bilhões de dólares).",
+        "O Chanceler Friedrich Merz avalia ingressar no Global Combat Air Program (GCAP, com Reino Unido, Itália e Japão), enquanto o Ministério da Defesa estuda parceria com a Suécia ou a aquisição suplementar de caças F-35 dos EUA."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Deutsche Welle enquadra o colapso do FCAS como um dilema estratégico da Alemanha entre autonomia europeia e cumprimento de prazos de modernização, destacando as disputas de liderança industrial entre Airbus e Dassault.",
+      "citacao": "failed because those involved couldn't decide who was to lead the project",
+      "citacao_fonte_id": "N040",
+      "contexto_historico": "O projeto FCAS foi acertado por Angela Merkel e Emmanuel Macron para desenvolver um sistema de combate aéreo integrado. Paralelamente, o GCAP foi articulado por Reino Unido, Itália e Japão para disponibilizar uma aeronave até 2035.",
+      "relacoes_de_trabalho": "O setor aeroespacial de defesa emprega mão de obra técnica altamente qualificada na Europa. Contratos de defesa garantem margens de lucro e encomendas de longo prazo para monopolistas privados e estatais, canalizando fundos públicos para frações do capital produtivo de alta tecnologia.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia a analisar como a concorrência entre frações monopolistas do capital produtivo de defesa busca assegurar contratos estatais e frações do fundo público."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a intenção política de integração militar europeia e a concorrência entre corporações nacionais por liderança industrial e recursos estatais.",
+      "analise_materialista": "O impasse no projeto FCAS evidencia como acordos geopolíticos europeus enfrentam a concorrência de capitais monopolistas sediados em diferentes Estados. A falta de acordo entre a francesa Dassault e a transnacional Airbus reflete disputas pela apropriação de verbas estatais estimadas em 80 bilhões de euros e pelo controle de patentes. A disposição alemã de buscar o programa GCAP ou adquirir aeronaves F-35 norte-americanas indica que a prioridade do Estado alemão é assegurar prazos de rearmamento e espaço para a sua própria base industrial, ainda que em detrimento da aliança bilateral com a França.",
+      "explicacoes_alternativas": "A perspectiva liberal-institucional sustenta que o fracasso decorre de divergências de governança corporativa, burocracia estatal e incompatibilidades nos requisitos operacionais das Forças Armadas da Alemanha e da França.",
+      "hipoteses": [
+        "A compra adicional de caças F-35 pode aumentar a dependência operacional da Alemanha em relação aos EUA.",
+        "A inclusão alemã no GCAP pode reabrir negociações industriais e provocar atrasos no cronograma estipulado até 2035."
+      ],
+      "limites_da_evidencia": "A apuração apoia-se em reportagem única da Deutsche Welle, sem declarações oficiais diretas fornecidas pelos governos francês ou japonês, nem das empresas Dassault e Airbus.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Rebaixada a confiança de média para baixa devido à dependência de fonte única e ausência de confirmações oficiais das demais partes envolvidas.",
+        "Ajustada a redação dos fatos verificáveis para atribuir as informações explicitamente à Deutsche Welle."
+      ],
+      "fontes": [
+        {
+          "id": "N040",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Germany is desperately seeking its fighter jet of the future",
+          "publicado": "2026-12-06",
+          "url": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "DEU",
+          "pais": "Germany",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 17.613151047784,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mede a fatia da indústria de transformação no PIB da Alemanha (17,61%), setor diretamente associado ao parque fabril de defesa."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Explosão fatal em Sarov e os riscos operacionais no setor de armas nucleares russo",
+      "paises_iso3": [
+        "RUS"
+      ],
+      "fontes_ids": [
+        "N047"
+      ],
+      "fatos_verificaveis": [
+        "Uma explosão na área de montagem experimental do centro de pesquisa nuclear de Sarov causou a morte de cinco funcionários, segundo autoridades russas e a Deutsche Welle.",
+        "Autoridades russas afirmaram que o incidente ocorreu por detonação espontânea de uma carga de pólvora durante trabalhos planejados em área de munição convencional, sem liberação de radioatividade.",
+        "Especialistas em controle de armas citados pela Deutsche Welle apontam que um acidente fatal em Sarov é um indicativo de possíveis falhas estruturais ou de segurança em instalação de alta segurança."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Deutsche Welle ressalta o histórico de sigilo em acidentes industriais-militares russos e a preocupação de analistas ocidentais sobre normas de segurança, reportando a nota oficial russa que nega alterações nos níveis de radiação.",
+      "citacao": "no radioactivity had been released, and there was no threat to people",
+      "citacao_fonte_id": "N047",
+      "contexto_historico": "A cidade fechada de Sarov (antiga Arzamas-16) é o centro histórico e atual do desenvolvimento e produção de ogivas nucleares da Rússia, além de abrigar pesquisas de física experimental e supercomputadores.",
+      "relacoes_de_trabalho": "Trabalhadores e técnicos em instalações de segurança máxima operam sob sigilo e rígido controle estatal. Acidentes com mortes indicam riscos à segurança da força de trabalho em meio às exigências de produção do setor bélico.",
+      "referencial": [
+        {
+          "ficha_id": "T028",
+          "conceito": "Sem investigação não há direito à palavra",
+          "autor": "Mao Tsé-Tung",
+          "obra": "Contra o culto dos livros",
+          "ano": 1930,
+          "secao": "seção 1",
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-6/mswv6_11.htm",
+          "trecho": "No investigation, no right to speak",
+          "idioma": "en",
+          "como_se_aplica": "Aplica-se à exigência metodológica de examinar empiricamente os fatos concretos antes de tirar conclusões definitivas diante da falta de dados diretos."
+        }
+      ],
+      "contradicao_principal": "A contradição entre as exigências de aceleração e produção do complexo industrial-militar e a manutenção dos protocolos de segurança do trabalho em instalações de alto risco.",
+      "analise_materialista": "Análise preliminar: a explosão em Sarov evidencia fragilidades humanas e operacionais no complexo militar estatal russo. Segundo analistas ouvidos pela DW, acidentes fatais em instalações de segurança máxima sugerem possíveis falhas de investimento preventivo ou pressões sobre ritmos de trabalho. O sigilo mantido em cidades fechadas atende à proteção do segredo militar estatal, contudo limita a fiscalização sobre as condições reais de trabalho e segurança dos operários e técnicos.",
+      "explicacoes_alternativas": "A versão oficial das autoridades russas afirma que o caso tratou-se de um acidente isolado envolvendo explosivos convencionais durante manutenção de rotina, descartando falhas sistêmicas de segurança ou qualquer contaminação radioativa.",
+      "hipoteses": [
+        "A aceleração da produção armamentista pode estar tensionando os protocolos de segurança e a infraestrutura das instalações estratégicas russas."
+      ],
+      "limites_da_evidencia": "Informações restritas à matéria da Deutsche Welle e a comunicados do governo russo, sem acesso a laudos independentes por se tratar de cidade fechada de segurança máxima.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Rebaixada a confiança de média para baixa pela escassez de dados e restrição a fontes secundárias sobre instalação fechada.",
+        "Manutenção da análise materialista preliminar curta (menos de 80 palavras) conforme regras de evidência escassa."
+      ],
+      "fontes": [
+        {
+          "id": "N047",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Russia: What really happened at the nuclear research center blast?",
+          "publicado": "2026-12-04",
+          "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "RUS",
+          "pais": "Russian Federation",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 13.6558110636678,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Indica a participação da indústria de transformação no PIB da Rússia (13,66%), na qual se insere o complexo fabril militar-estatal."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Vitória da oposição de centro-esquerda e perspectivas de reunificação no norte do Chipre",
+      "paises_iso3": [
+        "CYP"
+      ],
+      "fontes_ids": [
+        "N027"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a France 24, a oposição de centro-esquerda (Partido Turco Republicano) conquistou 25 dos 50 assentos com 40,3% dos votos nas eleições parlamentares no norte do Chipre.",
+        "Segundo a mesma fonte, a vitória ocorre um ano após a eleição do presidente pró-unificação Tufan Erhurman e renova a perspectiva de retomada de conversações com os cipriotas gregos."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A France 24 foca o enquadramento diplomático e institucional, interpretando o pleito como um avanço para o diálogo de paz entre os lados da ilha.",
+      "citacao": "pro-reunification opposition won Sunday’s parliamentary election",
+      "citacao_fonte_id": "N027",
+      "contexto_historico": "A ilha de Chipre está dividida desde a intervenção militar turca de 1974. A entidade do norte é reconhecida apenas pela Turquia, enquanto a República do Chipre integra a União Europeia.",
+      "relacoes_de_trabalho": "A força de trabalho no norte cipriota enfrenta limitações decorrentes do isolamento diplomático e da forte dependência em relação a fluxos econômicos e financeiros da Turquia.",
+      "referencial": [
+        {
+          "ficha_id": "T037",
+          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses, ponto 11",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "idioma": "en",
+          "como_se_aplica": "O conceito auxilia na análise de formações políticas com soberania formal limitada e forte dependência econômica e militar externa."
+        }
+      ],
+      "contradicao_principal": "Tensão entre os interesses de integração aos circuitos comerciais regionais pela reunificação e a dependência geopolítica coercitiva em relação à Turquia.",
+      "analise_materialista": "Em análise preliminar baseada em relato único, a votação na oposição expressa a busca por superar o estrangulamento econômico decorrente do isolamento internacional. A perspectiva de reunificação sinaliza o interesse da burguesia local e dos trabalhadores na abertura de mercados. Contudo, a ausência de maioria absoluta (25 de 50 assentos) e a tutela militar e financeira exercida por Ancara impõem limites concretos a mudanças estruturais no status quo político da ilha.",
+      "explicacoes_alternativas": "Análises liberais atribuem o resultado à preferência do eleitorado por lideranças moderadas e dispostas ao compromisso diplomático intermediado pela ONU.",
+      "hipoteses": [
+        "A escassez de recursos pode induzir o novo governo a propor acordos pragmáticos de exploração energética conjunta no Mediterrâneo Oriental."
+      ],
+      "limites_da_evidencia": "Despacho jornalístico curto de fonte única, sem detalhamento de alianças partidárias para composição de maioria governativa.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Rebaixada a confiança de 'média' para 'baixa' por contar com apenas uma fonte curta e sem checagem externa.",
+        "Adequada a análise materialista para o limite de 80 palavras com marcação explícita de caráter preliminar.",
+        "Removida a seleção de dados oficiais de CYP, visto que a tabela do Banco Mundial refere-se à República do Chipre e não ao norte do Chipre."
+      ],
+      "fontes": [
+        {
+          "id": "N027",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Pro-reunification opposition tops Northern Cyprus parliamentary election",
+          "publicado": "2026-12-07",
+          "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Escalada de violência armada no leste da RDC prejudica resposta ao surto de Ebola",
+      "paises_iso3": [
+        "COD"
+      ],
+      "fontes_ids": [
+        "N026",
+        "N061",
+        "N063"
+      ],
+      "fatos_verificaveis": [
+        "O diretor-geral da OMS alertou que confrontos no leste da RDC estão inviabilizando as ações de contenção do surto de Ebola (BBC World, UN News).",
+        "Dois motoristas que transportavam suprimentos médicos foram mortos em ataques armados na região (BBC World, UN News).",
+        "Segundo dados da OMS citados pela BBC, o surto causou mais de 6.000 mortes e acumulou mais de 12.000 casos registrados (BBC World).",
+        "Relatório da organização Médecins Sans Frontières (MSF) apontou que verbas de ajuda internacional não estão chegando às equipes de linha de frente, provocando falta de pagamentos e de insumos médicos básicos (BBC World)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC e as agências da ONU focam o enquadramento na crise humanitária e de saúde pública, apelando pela cessação dos combates. O relatório da MSF traz uma perspectiva crítica sobre gargalos e retenção na distribuição da ajuda internacional.",
+      "citacao": "Peace is a prerequisite for health",
+      "citacao_fonte_id": "N026",
+      "contexto_historico": "O leste da República Democrática do Congo vivencia conflitos armados desde os anos 1990, associados à disputa por territórios e minérios estratégicos entre dezenas de milícias locais e forças transfronteiriças.",
+      "relacoes_de_trabalho": "Agentes de saúde e motoristas humanitários atuam sob risco iminente de morte e sem garantia de remuneração regular, enquanto a maior parte da população local vive do trabalho vulnerável e informal de subsistência.",
+      "referencial": [
+        {
+          "ficha_id": "T005",
+          "conceito": "Acumulação primitiva, violência e colonialismo",
+          "autor": "Karl Marx",
+          "obra": "O Capital, Livro I",
+          "ano": 1867,
+          "secao": "cap. 31 (ed. inglesa; cap. 24 nas edições brasileiras)",
+          "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch31.htm",
+          "trecho": "capital comes dripping from head to foot, from every pore, with blood and dirt",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia no entendimento de como a expropriação violenta e o conflito desestruturam os serviços básicos e a reprodução social da população."
+        }
+      ],
+      "contradicao_principal": "Contradição entre a intensa pilhagem de recursos minerais da região e a incapacidade estrutural de prover segurança física e cuidados de saúde elementares à população.",
+      "analise_materialista": "O colapso no combate ao Ebola reflete a desestruturação dos serviços públicos sob a dinâmica de conflito contínuo no leste da RDC. A ação das milícias armadas opera em simbiose com circuitos de pilhagem mineral, mantendo o território desprovido de infraestrutura social estável. Paralelamente, o não pagamento das equipes de saúde denunciado pela MSF evidencia contradições na gestão do fluxo de ajuda internacional, submetendo os trabalhadores da ponta a condições extremas de vulnerabilidade física e econômica.",
+      "explicacoes_alternativas": "Análises institucionais enfatizam a falta de capacidade operacional do governo central congolês e o vácuo de autoridade estatal no leste do país como causas centrais do descontrole sanitário.",
+      "hipoteses": [
+        "A retórica de ajuda internacional contrasta com entraves burocráticos ou retenções financeiras por intermediários na cadeia da assistência humanitária."
+      ],
+      "limites_da_evidencia": "As fontes não fornecem a identificação precisa das facções armadas responsáveis pelo assassinato dos motoristas nem o detalhamento dos desvios de recursos citados pela MSF.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustada a redação da análise materialista para assegurar alinhamento rigoroso com os fatos documentados nas notícias.",
+        "Confirmada a pertinência dos dados de emprego vulnerável da RDC (COD) para apoiar a descrição das relações de trabalho no país.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N026",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+          "publicado": "2026-12-06",
+          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N061",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Deadly fighting derails Ebola response in DR Congo",
+          "publicado": "2026-12-06",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168941"
+        },
+        {
+          "id": "N063",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+          "publicado": "2026-12-05",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168938"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 3,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "COD",
+          "pais": "Congo, Dem. Rep.",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 81.5143422309767,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o nível de vulnerabilidade ocupacional e precariedade do trabalho no país."
+        }
+      ],
+      "numeros_nao_verificados": []
+    }
+  ],
+  "data": "2026-12-07",
+  "gerado_em": "2026-12-07T04:27:56+00:00",
+  "modo": "completo",
+  "modelos": [
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+    "gemini-3.6-flash"
+  ],
+  "modelo": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash",
+  "fontes_consultadas": {
+    "Brasil de Fato": "erro_http_404",
+    "Peoples Dispatch": "desatualizado",
+    "TeleSUR English": "erro_http_413",
+    "Africa Is a Country": "ok",
+    "Al Jazeera English": "ok",
+    "BBC World": "ok",
+    "The Guardian World": "erro_http_403",
+    "France 24": "ok",
+    "Deutsche Welle": "ok",
+    "NPR World": "ok",
+    "UN News": "ok"
+  },
+  "total_noticias_coletadas": 69,
+  "textos_integrais_lidos": 20,
+  "fatos_verificados_na_web": 0,
+  "duracao_minutos": 53.8,
+  "aviso_metodologico": "Referencial teórico declarado: marxismo-leninismo-maoísmo (Marx, Engels, Lenin, Mao Tsé-Tung e Ho Chi Minh). Os trechos citados são curtos e conferidos nas páginas do Marxists Internet Archive; os conceitos são ferramentas de leitura, não provas. Análise gerada por IA a partir de notícias de fontes com perfis editoriais distintos. Números vêm do Banco Mundial (preenchidos pelo código, não pelo modelo). Links e citações são conferidos automaticamente. A verificação na web é uma checagem auxiliar. O contexto histórico vem do conhecimento geral do modelo e deve ser conferido. A análise materialista é uma interpretação, não um fato."
+}
