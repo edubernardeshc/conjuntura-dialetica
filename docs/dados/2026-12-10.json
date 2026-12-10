@@ -1,0 +1,954 @@
+{
+  "biblioteca": {
+    "fichas_total": 38,
+    "fichas_conferidas": 38,
+    "ignoradas": []
+  },
+  "avisos_execucao": [
+    "Busca na web sem cota (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite.",
+    "Sem cota na hora da chamada (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash.",
+    "Causa provável: limites do plano gratuito da API do Gemini (modelos Pro e busca na web costumam exigir o plano pago).",
+    "A verificação independente na web não funcionou em nenhum fato: todos os itens ficam 'não verificados'.",
+    "O modelo de análise principal ('gemini-3.8-flash') não respondeu; foram usados: gemini-3.5-flash-lite, gemini-3.6-flash."
+  ],
+  "manchete_do_dia": "Escalada de conflitos globais, crises institucionais e tensões geopolíticas marcam o cenário internacional.",
+  "resumo_executivo": "A análise global destaca a destruição de infraestrutura na Ucrânia, a crise política e a formação de governo de minoria em Israel, além da disputa pelas reservas de ouro venezuelanas em Londres. Destacam-se também as sanções à Nvidia nos EUA, a escalada militar na Colômbia, tensões diplomáticas entre Nigéria e África do Sul, contatos de inteligência entre EUA e Rússia, consolidação estatal no Azerbaijão, desdobramentos pós-queda de regime na Síria e a crise sanitária na RDC.",
+  "itens": [
+    {
+      "regiao": "Europa",
+      "titulo": "Escalada de bombardeios na Ucrânia e destruição de infraestrutura logística e energética",
+      "paises_iso3": [
+        "UKR",
+        "RUS"
+      ],
+      "fontes_ids": [
+        "N005",
+        "N058",
+        "N064"
+      ],
+      "fatos_verificaveis": [
+        "Ataque aéreo atinge shopping center em Chernihiv e deixa pelo menos 20 pessoas feridas, incluindo quatro crianças, segundo a Al Jazeera.",
+        "Rússia adota o uso diurno e noturno de mísseis e drones velozes com motor a jato contra Kyiv, atingindo o entorno de embaixadas e afetando a malha ferroviária, segundo a NPR.",
+        "Relatório do Escritório de Direitos Humanos da ONU (OHCHR) registra que o dano a civis na Ucrânia entre junho e novembro atingiu o nível mais alto desde o início de 2022, destacando o ataque com bombas guiadas a Komyshuvakha que matou 67 pessoas em local de distribuição de ajuda.",
+        "Ataques diários das forças russas contra instalações de eletricidade e aquecimento provocam apagões prolongados na Ucrânia, enquanto forças ucranianas atingiram refinarias, centros de dados e infraestrutura energética na Rússia e em territórios ocupados, segundo o OHCHR."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera enfoca o impacto imediato sobre alvos civis urbanos. A rádio pública norte-americana NPR enfatiza o estresse social cotidiano na capital ucraniana. A ONU adota enquadramento multilateral e do direito internacional humanitário, documentando violações por ambas as partes ao atingirem alvos econômicos e cometerem maus-tratos contra prisioneiros de guerra.",
+      "citacao": "Russia is escalating. Russia is more and more reckless",
+      "citacao_fonte_id": "N058",
+      "contexto_historico": "O conflito armado direta entre Rússia e Ucrânia estende-se por quase cinco anos. Desde o final de 2022, a destruição sistemática da infraestrutura energética tornou-se elemento recorrente da tática militar nos meses de inverno, enquanto a Ucrânia buscou alvejar a capacidade de refino de petróleo e nós logísticos russos.",
+      "relacoes_de_trabalho": "A degradação das redes elétricas e de transporte desorganiza a reprodução da força de trabalho, paralisando serviços urbanos e alterando a rotina de deslocamento dos trabalhadores. A destruição de armazéns, postos de combustível e centros logísticos suspende atividades produtivas e precariza as condições básicas de subsistência.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "A categoria auxilia na leitura da disputa geopolítica entre potências e blocos pelo controle territorial e de infraestruturas estratégicas, resultando na degradação das condições de vida das populações."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a disputa militar entre a Rússia e os aliados ocidentais da Ucrânia pelo controle geopolítico e territorial versus o custo humano e material suportado pelas classes trabalhadoras de ambos os lados.",
+      "analise_materialista": "A escalada de ataques contra instalações energéticas, ferrovias e centros logísticos evidencia o uso do desgaste infraestrutural como instrumento de coerção militar e política. A destruição sistemática de redes elétricas antes do inverno impacta diretamente a reprodução social das populações urbanas e enfraquece a sustentação econômica das forças combatentes. A prática de alvejar alvos econômicos por ambas as partes demonstra como a dinâmica da guerra intercapitalista subordina as condições de sobrevivência dos trabalhadores aos objetivos estratégicos de controle territorial e projeção de poder regional.",
+      "explicacoes_alternativas": "A perspectiva liberal-institucional argumenta que a escalada decorre da agressão soberana unipolar da Rússia contra a integridade territorial da Ucrânia, exigindo sanções econômicas, dissuasão militar e responsabilização jurídica por violações do direito internacional humanitário.",
+      "hipoteses": [
+        "A intensificação dos bombardeios russos busca desgastar a capacidade de resistência ucraniana e pressionar os governos ocidentais a aceitar negociações em posição de desvantagem."
+      ],
+      "limites_da_evidencia": "Os dados sobre vítimas civis e danos materiais em territórios sob controle russo e áreas ocupadas fundamentam-se em declarações oficiais locais que o OHCHR declarou não ter conseguido verificar de forma independente.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustada a redação da análise materialista para manter alinhamento estrito aos fatos relatados pelas fontes e pela ONU.",
+        "Verificada a correspondência exata da citação literal e das referências ao quadro teórico.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N005",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Russia strikes another mall in Ukraine",
+          "publicado": "2026-12-10",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/russia-strikes-another-mall-in-ukraine?traffic_source=rss"
+        },
+        {
+          "id": "N058",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
+          "publicado": "2026-12-08",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv"
+        },
+        {
+          "id": "N064",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+          "publicado": "2026-12-09",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168969"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 3,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "UKR",
+          "pais": "Ukraine",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 214233312784.397,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Indica o tamanho do produto interno bruto da Ucrânia submetido à destruição material e logística pela guerra."
+        },
+        {
+          "pais_iso3": "RUS",
+          "pais": "Russian Federation",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 13.6558110636678,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mede o peso do setor fabril na economia russa direcionada ao esforço de guerra."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Crise política em Israel e votação de confiança para governo de minoria liderado por Gadi Eisenkot",
+      "paises_iso3": [
+        "ISR"
+      ],
+      "fontes_ids": [
+        "N007",
+        "N012",
+        "N016",
+        "N035"
+      ],
+      "fatos_verificaveis": [
+        "Gadi Eisenkot enfrentará votação de confiança no parlamento israelense (Knesset) para instalar um governo de minoria e substituir Benjamin Netanyahu, segundo reportam os veículos de imprensa.",
+        "A coalizão montada por Eisenkot conta com 54 assentos, enquanto o bloco liderado por Netanyahu reúne 46 assentos, conforme reportado por Al Jazeera e BBC.",
+        "Eisenkot assinou acordo com o partido ultraortodoxo UTJ, concordando em restabelecer a isenção legal de conscrição militar para estudantes religiosos em tempo integral, segundo informam Al Jazeera e BBC.",
+        "Os dois partidos de maioria árabe detêm 19 assentos no total e sinalizam apoio ou abstenção estratégica para permitir a aprovação do governo de Eisenkot sem integrar a coalizão oficial, segundo a BBC e a Al Jazeera."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC e a France 24 ressaltam a transição institucional como um esforço para restabelecer pontes diplomáticas internacionais e conter a violência de colonos extremistas na Cisjordânia. A Al Jazeera enfatiza o papel determinante das bancadas árabes e a fragmentação do sistema político israelense.",
+      "citacao": "deepen the divisions and hatred in Israeli society",
+      "citacao_fonte_id": "N016",
+      "contexto_historico": "As eleições gerais de outubro não concederam maioria absoluta a nenhum bloco no Knesset. A exigência do fim da isenção militar para os ultraortodoxos Haredi, anulada pela Suprema Corte em 2024, vinha alimentando forte tensão política em um momento de guerras em múltiplas frentes.",
+      "relacoes_de_trabalho": "A isenção do serviço militar obrigatório para a comunidade ultraortodoxa gera diferenciações no cumprimento de deveres estatais e no acesso ao mercado de trabalho, ampliando o ressentimento de outros setores da classe trabalhadora submetidos à mobilização militar e às exigências do mercado.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "O conceito permite analisar como o Estado atua na gestão das divisões e contradições entre diferentes frações políticas e sociais, reorganizando alianças governamentais para manter a dominação política."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a necessidade do Estado israelense de manter a mobilização militar contínua e a coesão nacional versus as concessões corporativas concedidas a frações religiosas conservadoras e a marginalização política da população árabe.",
+      "analise_materialista": "A construção do governo de minoria liderado por Gadi Eisenkot expressa uma tentativa de recomposição política das frações dominantes israelenses frente ao desgaste da gestão de Benjamin Netanyahu. Para articular a maioria parlamentar necessária, a coalizão recorreu a concessões pragmáticas ao partido ultraortodoxo UTJ, restabelecendo a isenção do serviço militar obrigatório. O novo arranjo governamental apoia-se pontualmente nos partidos de maioria árabe para afastar o grupo anterior, ao mesmo tempo em que preserva compromissos de fortalecimento dos assentamentos na Cisjordânia, demonstrando que a mudança parlamentar não altera a base material do expansionismo e da ocupação territorial.",
+      "explicacoes_alternativas": "A interpretação institucional enquadra a mudança governamental como o funcionamento regular da democracia parlamentar, voltada à restauração do equilíbrio de poderes, moderação política e reequilíbrio das relações diplomáticas internacionais de Israel.",
+      "hipoteses": [
+        "A heterogeneidade da coalizão de Eisenkot causará instabilidade legislativa frequente ao votar orçamentos e pautas territoriais sensíveis."
+      ],
+      "limites_da_evidencia": "Os detalhes definitivos das contrapartidas políticas negociadas com as bancadas árabes e o grau real de combate às ações de colonos extremistas dependem das primeiras deliberações executivas do novo governo.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustada a análise materialista para enfatizar o papel das concessões corporativas e acordos parlamentares.",
+        "Confirmada a exatidão das citações e das atribuições de fonte contidas no texto.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N007",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
+          "publicado": "2026-12-10",
+          "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss"
+        },
+        {
+          "id": "N012",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Eisenkot’s minority government set for confidence vote",
+          "publicado": "2026-12-10",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss"
+        },
+        {
+          "id": "N016",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+          "publicado": "2026-12-10",
+          "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N035",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
+          "publicado": "2026-12-10",
+          "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot"
+        }
+      ],
+      "cobertura": {
+        "fontes": 3,
+        "artigos": 4,
+        "campos": 3
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "ISR",
+          "pais": "Israel",
+          "indicador": "SI.POV.GINI",
+          "nome_indicador": "Índice de Gini (desigualdade de renda)",
+          "valor": 38.3,
+          "ano": "2022",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mede a desigualdade de renda em Israel, contexto no qual as isenções fiscais e corporativas para setores específicos geram fricção social."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "Disputa pelas reservas de ouro venezuelanas no Banco da Inglaterra",
+      "paises_iso3": [
+        "GBR",
+        "VEN"
+      ],
+      "fontes_ids": [
+        "N011"
+      ],
+      "fatos_verificaveis": [
+        "Autoridades venezuelanas e setores da oposição notificaram a justiça britânica sobre um acordo reconhecendo o Banco Central da Venezuela como autoridade para gerir reservas de ouro no Banco da Inglaterra, solicitando a liberação dos ativos, segundo a Al Jazeera (Al Jazeera English).",
+        "O ministro britânico Chris Elmore afirmou que o governo do Reino Unido não intervirá no processo judicial travado em tribunais ingleses referente à custódia do ouro, conforme noticiado pela Al Jazeera (Al Jazeera English)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera destaca o apelo humanitário venezuelano para liberar fundos para vítimas de terremotos e tensiona o congelamento de fundos pelo Reino Unido, enquanto retrata o governo britânico recorrendo à autonomia judicial para afastar responsabilidade política direta.",
+      "citacao": "pursue a resolution through the established legal process in the UK",
+      "citacao_fonte_id": "N011",
+      "contexto_historico": "O Banco Central da Venezuela manteve desde a década de 1980 parte de suas reservas de ouro em Londres para facilitar operações financeiras. A partir de 2018, após eleições contestadas, o Reino Unido não reconheceu a legitimidade do governo de Nicolás Maduro. Em 2021, a Suprema Corte britânica determinou que cabia ao Executivo reconhecer o chefe de Estado, validando a representação do opositor Juan Guaidó, o que bloqueou a movimentação dos ativos.",
+      "relacoes_de_trabalho": "O bloqueio de reservas soberanas reduz o financiamento público de infraestrutura e serviços essenciais, afetando diretamente as condições de reprodução material da classe trabalhadora venezuelana diante de emergências sociais e desastres naturais.",
+      "referencial": [
+        {
+          "ficha_id": "T016",
+          "conceito": "Sistema mundial de opressão colonial e estrangulamento financeiro",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo (Prefácio às edições francesa e alemã)",
+          "ano": 1920,
+          "secao": "Prefácio",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/pref02.htm",
+          "trecho": "a world system of colonial oppression and of the financial strangulation",
+          "idioma": "en",
+          "como_se_aplica": "Exemplifica como a retenção de ativos financeiros soberanos por instituições centrais atua como mecanismo de estrangulamento sobre países periféricos."
+        },
+        {
+          "ficha_id": "T037",
+          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses, ponto 11",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "idioma": "en",
+          "como_se_aplica": "Mostra a fragilidade da soberania econômica formal quando submetida à custódia e jurisdição de potências financeiras estrangeiras."
+        }
+      ],
+      "contradicao_principal": "A oposição entre o direito de soberania financeira de uma nação periférica sobre suas reservas e o controle jurisdicional-financeiro exercido por uma potência central.",
+      "analise_materialista": "Esta análise preliminar, baseada exclusivamente nas informações da Al Jazeera (Al Jazeera English), indica que a retenção das reservas de ouro venezuelanas em Londres expõe a vulnerabilidade de Estados periféricos no sistema financeiro global. A recusa de repatriação fundada no não reconhecimento diplomático instrumentaliza aparatos jurídicos e financeiros centrais. O bloqueio dos ativos atinge a capacidade estatal de responder a emergências sociais, enquanto o governo britânico recorre à suposta neutralidade do Judiciário para contornar responsabilidades políticas.",
+      "explicacoes_alternativas": "A interpretação liberal-institucional argumenta que a retenção do ouro decorre estritamente do cumprimento da independência do Judiciário britânico, que exige a delimitação legal de quem possui representatividade jurídica legítima do Estado venezuelano.",
+      "hipoteses": [
+        "A recusa do Executivo britânico em intervir visa manter pressão geopolítica e alavancagem financeira sobre o Estado venezuelano."
+      ],
+      "limites_da_evidencia": "Estudo baseado unicamente na matéria da Al Jazeera (Al Jazeera English); escassos detalhes sobre os termos exatos do acordo entre governo e oposição submetido à corte.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Ajustada a análise materialista para explicitar a dependência de fonte única (Al Jazeera English) e limitar a extensão do comentário conforme regras de evidência escassa.",
+        "Rebaixado o nível de confiança para 'baixa' devido à ausência de confirmação por fontes independentes adicionais."
+      ],
+      "fontes": [
+        {
+          "id": "N011",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
+          "publicado": "2026-12-10",
+          "url": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "VEN",
+          "pais": "Venezuela, RB",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 99661244155.6306,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Dimensiona o tamanho do PIB venezuelano em relação ao volume de reservas de ouro retidas."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América do Norte",
+      "titulo": "Investigações, restrições a chips e reestruturação salarial na Nvidia",
+      "paises_iso3": [
+        "USA",
+        "CHN"
+      ],
+      "fontes_ids": [
+        "N018",
+        "N036",
+        "N041",
+        "N053"
+      ],
+      "fatos_verificaveis": [
+        "A Nvidia reduziu o salário base do CEO Jensen Huang para US$ 1 até o ano fiscal de 2028 após sua renúncia e recondução ao cargo, segundo documentos enviados à SEC citados pela BBC (BBC World) e Deutsche Welle (Deutsche Welle).",
+        "O CEO da Nvidia prestou depoimentos perante o Congresso dos EUA em meio a investigações sobre contatos com uma suposta agente de inteligência chinesa e o suposto desvio ilegal de microchips para a China via empresa Megaspeed, de acordo com a BBC (BBC World), DW (Deutsche Welle) e NPR (NPR World).",
+        "O Departamento de Justiça dos EUA acusou o empresário chinês Shuwei Shao de utilizar empresas de fachada para adquirir servidores com chips de IA da Nvidia destinados à Megaspeed e à China, segundo informado pela NPR (NPR World)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "As mídias públicas ocidentais enquadram o evento em termos de riscos de segurança nacional, conformidade com leis de exportação de tecnologia e governança corporativa em momento de crise de liderança da Nvidia.",
+      "citacao": "a bid for symbolic legitimacy after a crisis",
+      "citacao_fonte_id": "N018",
+      "contexto_historico": "No âmbito da disputa pela hegemonia tecnológica e de inteligência artificial entre EUA e China, o governo americano aprovou rígidos controles de exportação proibindo o envio de semicondutores de ponta para empresas no território chinês.",
+      "relacoes_de_trabalho": "Embora as notícias foquem na remuneração executiva, a produção de microchips envolve cadeias globais com trabalho altamente especializado na manufatura de semicondutores em Taiwan e na Ásia, gerando valor apropriado pelos detentores de capital e altos executivos nos EUA.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Explica como a disputa geopolítica entre potências envolve o controle estatal e monopolista sobre semicondutores e tecnologias estratégicas de inteligência artificial."
+        },
+        {
+          "ficha_id": "T010",
+          "conceito": "As ideias da classe dominante",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "A Ideologia Alemã",
+          "ano": 1846,
+          "secao": "Parte I (Feuerbach), seção B, 'Classe dominante e ideias dominantes'",
+          "url": "https://www.marxists.org/archive/marx/works/1845/german-ideology/ch01b.htm",
+          "trecho": "The ideas of the ruling class are in every epoch the ruling ideas",
+          "idioma": "en",
+          "como_se_aplica": "Mostra como a reestruturação salarial simbólica serve como recurso ideológico de legitimidade para contornar críticas sobre a conduta corporativa."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a busca corporativa monopolista por expansão de mercados produtivos e a imposição de restrições de segurança nacional pelo Estado imperialista.",
+      "analise_materialista": "As investigações e sanções envolvendo a Nvidia revelam as tensões materiais entre os interesses de expansão do capital monopolista de tecnologia e as diretrizes geopolíticas do Estado norte-americano. Como maior fornecedora de chips de inteligência artificial, a Nvidia busca maximizar o aproveitamento do mercado mundial, inclusive através de terceiros países. No entanto, o Estado dos EUA atua reprimindo fluxos de tecnologia estratégica para a China a fim de resguardar sua hegemonia militar e industrial. A manobra corporativa de reduzir o salário base do CEO para valor simbólico de US$ 1 visa projetar responsabilidade e conter reações do mercado acionário, sem afetar o patrimônio acumulado pelo executivo ou as regras fundamentais de valorização do capital. O acionamento de recursos de inteligência e o cerco judicial sobre redes de distribuição terceirizadas evidenciam a intervenção direta do aparato estatal para policiar as frações do capital que tentam contornar barreiras geoeconômicas.",
+      "explicacoes_alternativas": "A visão da governança corporativa sustenta que as decisões de transparência, corte de salários e colaboração com auditorias federais representam padrões institucionais de conformidade ética e minimização de riscos reputacionais.",
+      "hipoteses": [
+        "Redes de intermediação comercial no Sudeste Asiático são utilizadas para contornar embargos e restrições tecnológicas de potências ocidentais."
+      ],
+      "limites_da_evidencia": "As matérias dependem de alegações de investigações governamentais em andamento e depoimentos sigilosos, sem acesso público às provas integrais dos processos.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustados os textos de aplicação teórica do referencial para rigorosa concisão e adequação temática.",
+        "Validado o enquadramento crítico e mantido o status de checagem e confiança suportados por múltiplas fontes.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N018",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "publicado": "2026-12-10",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N036",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Nvidia cuts Jensen Huang pay to $1, warns of potential probes and export penalties",
+          "publicado": "2026-12-10",
+          "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties"
+        },
+        {
+          "id": "N041",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Nvidia chief Jensen Huang's salary slashed to $1",
+          "publicado": "2026-12-10",
+          "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N053",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+          "publicado": "2026-12-09",
+          "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez"
+        }
+      ],
+      "cobertura": {
+        "fontes": 4,
+        "artigos": 4,
+        "campos": 4
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "Ataque com drone na Colômbia e escalada militar na fronteira",
+      "paises_iso3": [
+        "COL"
+      ],
+      "fontes_ids": [
+        "N025",
+        "N044"
+      ],
+      "fatos_verificaveis": [
+        "O presidente colombiano Abelardo De La Espriella afirmou que um ataque com drone em Pasto, departamento de Nariño, visava seu helicóptero",
+        "O drone caiu a poucas quadras do heliponto e atingiu uma residência, matando uma mulher e deixando outra pessoa ferida, segundo as autoridades e a mídia",
+        "Espriella atribuiu o ataque à facção dissidente da ex-guerrilha FARC denominada Jacobo Arenas e ordenou o desdobramento de 300 unidades da polícia militar",
+        "O Secretário de Estado dos EUA, Marco Rubio, manifestou preocupação com o ataque e destacou a dupla cidadania norte-americana de Espriella"
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "BBC e Deutsche Welle enfatizam a retórica punitiva de Espriella, apelidado de 'El Tigre', contrapõem sua política de confronto militar ao modelo de negociações de paz do governo anterior e sublinham seu alinhamento geopolítico com a administração Trump nos EUA.",
+      "citacao": "I'm prepared to win this war",
+      "citacao_fonte_id": "N025",
+      "contexto_historico": "Após o acordo de paz de 2016 e o desarme oficial das FARC, facções dissidentes e cartéis mantiveram presença em corredores estratégicos do narcotráfico como Nariño. A posse de um governo de direita alterou a abordagem estatal, abandonando negociações de paz em favor da militarização intensiva e da aliança ostensiva com Washington.",
+      "relacoes_de_trabalho": "A produção ilícita de coca e a economia informal absorvem populações rurais despossuídas de alternativas no mercado formal de trabalho, enquanto a militarização estatal amplia a violência repressiva sobre comunidades camponesas nas zonas de conflito.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "A resposta estatal com desdobramento de tropas ilustra o papel do aparato repressivo na gestão coercitiva de conflitos territoriais ligados às economias ilícitas."
+        },
+        {
+          "ficha_id": "T037",
+          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses, ponto 11",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "idioma": "en",
+          "como_se_aplica": "O apoio explícito dos EUA e o alinhamento em coalizões militares evidenciam a dependência de segurança e a tutela geopolítica externa sobre o Estado colombiano."
+        }
+      ],
+      "contradicao_principal": "A oposição entre a estratégia de securitização e militarização estatal e as condições socioeconômicas estruturais que alimentam o recrutamento pelas facções e o narcotráfico nas periferias rurais.",
+      "analise_materialista": "O ataque com drone em Nariño reflete a disputa pelo controle territorial de rotas estratégicas de exportação de cocaína na periferia colombiana. A opção da administração Espriella por uma ofensiva estritamente militar, articulada à iniciativa 'Shield of the Americas' impulsionada pelos EUA, reitera a função do Estado colombiano como fiador de segurança alinhado aos interesses de Washington na região. A leitura materialista aponta que o aumento do aparato repressivo atua sobre as manifestações violentas dos grupos armados sem alterar a dependência da economia agroexportadora ilícita nem as estruturas rurais que mantêm contingentes populacionais marginais ao trabalho formal. A narrativa do 'narcoterrorismo' atua como mediação ideológica para legitimar o fortalecimento coercitivo do Estado diante de contradições sociais acumuladas.",
+      "explicacoes_alternativas": "Análises liberais e institucionais sustentam que a violência decorre da ação de cartéis criminosos e dissidências insurgentes que rejeitam o estado de direito, justificando o uso legítimo da força e a cooperação internacional de segurança para restaurar a ordem.",
+      "hipoteses": [
+        "A intensificação de ataques por drones por dissidências busca desestabilizar a ofensiva militar recente e aumentar os custos políticos e operacionais do governo",
+        "O alinhamento ostensivo com Washington visa garantir respaldo político e financeiro externo diante de contestação interna sobre a eficácia da política de confronto"
+      ],
+      "limites_da_evidencia": "As fontes não fornecem perícia técnica independente sobre o equipamento utilizado nem confirmação de terceiros sobre a autoria dos disparos, dependendo de relatórios governamentais.",
+      "confianca": "média",
+      "revisao_notas": [
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N025",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Colombian president says his helicopter was targeted in fatal drone attack",
+          "publicado": "2026-12-10",
+          "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N044",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Colombia president says he was targeted by drone strike",
+          "publicado": "2026-12-10",
+          "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "COL",
+          "pais": "Colombia",
+          "indicador": "SI.POV.GINI",
+          "nome_indicador": "Índice de Gini (desigualdade de renda)",
+          "valor": 54.4,
+          "ano": "2024",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mede a elevada desigualdade de renda que sustenta vulnerabilidades socioeconômicas no campo."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Morte de cidadão nigeriano na África do Sul e escalada de tensões diplomáticas",
+      "paises_iso3": [
+        "NGA",
+        "ZAF"
+      ],
+      "fontes_ids": [
+        "N027"
+      ],
+      "fatos_verificaveis": [
+        "A Alta Comissão da Nigéria na África do Sul acusou a polícia sul-africana de execução extrajudicial do cidadão nigeriano Peter Nonso Nnondu",
+        "Segundo a cônsul-geral Ninikanwa Okey-Uche, Nnondu tentou fugir a pé durante uma abordagem por suspeita de drogas e foi alvejado mortalmente pela polícia",
+        "O governo nigeriano afirmou que pelo menos 120 cidadãos nigerianos foram mortos na África do Sul nos últimos quatro anos sem a devida responsabilização judicial",
+        "O incidente ocorre em meio a protestos e mobilizações anti-imigração na África do Sul exigindo a saída de migrantes indocumentados"
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC estrutura a matéria a partir das acusações da diplomacia nigeriana, relacionando a morte de Nnondu às crescentes tensões xenófobas e aos protestos sobre acesso a serviços públicos e desemprego na África do Sul.",
+      "citacao": "No-one should take laws into their own hands",
+      "citacao_fonte_id": "N027",
+      "contexto_historico": "Como grande polo econômico da África Subsaariana, a África do Sul atrai fluxos migratórios regionais. As elevadas taxas de desemprego estrutural e a precarização dos serviços públicos pós-apartheid têm sido canalizadas por movimentos locais em hostilidade contra trabalhadores imigrantes.",
+      "relacoes_de_trabalho": "A força de trabalho imigrante da África Ocidental insere-se majoritariamente em posições informais e precárias na África do Sul, exposta à ausência de garantias trabalhistas e à violência policial e social em meio à escassez de empregos formais.",
+      "referencial": [
+        {
+          "ficha_id": "T004",
+          "conceito": "Acumulação de riqueza e de miséria (lei geral)",
+          "autor": "Karl Marx",
+          "obra": "O Capital, Livro I",
+          "ano": 1867,
+          "secao": "cap. 25 (ed. inglesa; cap. 23 nas edições brasileiras)",
+          "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch25.htm",
+          "trecho": "accumulation of misery, agony of toil, slavery, ignorance, brutality, mental degradation",
+          "idioma": "en",
+          "como_se_aplica": "O desemprego maciço e a expansão do exército industrial de reserva na África do Sul geram atritos entre frações da classe trabalhadora, desviados ideologicamente para a xenofobia."
+        },
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "A atuação policial com uso de força letal reflete o papel do aparato repressivo estatal na gestão violenta de populações marginalizadas do mercado de trabalho."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a demanda de frações do capital por força de trabalho migrante desvalorizada na África do Sul e a fragmentação da classe trabalhadora expressa em reações xenófobas.",
+      "analise_materialista": "EVIDÊNCIA ESCASSA (Análise preliminar). A denúncia de execução extrajudicial de cidadão nigeriano pela polícia sul-africana evidencia a gestão repressiva de tensões sociais. O elevado desemprego e a precarização de serviços na África do Sul alimentam a hostilidade contra trabalhadores imigrantes, direcionando contradições econômicas para o conflito xenófobo. O aparato policial atua na contenção violenta de populações marginalizadas, gerando atritos diplomáticos regionais sem alterar os fatores materiais do desemprego e da dependência econômica.",
+      "explicacoes_alternativas": "Autoridades policiais e analistas institucionais tendem a enquadrar o caso como uma ação de combate ao narcotráfico em que a força policial respondeu a um incidente de suspeita e fuga, negando viés xenófobo institucional.",
+      "hipoteses": [
+        "A morosidade em investigações de violência contra imigrantes reflete pressão política interna por contenção da imigração informal",
+        "A firmeza do comunicado diplomático nigeriano busca responder a exigências domésticas de proteção a nacionais no exterior"
+      ],
+      "limites_da_evidencia": "A cobertura assenta-se em fonte única e reproduz precipuamente a versão da embaixada nigeriana, carecendo de laudos periciais e da posição oficial detalhada da polícia sul-africana.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Ajustado o texto da análise materialista para respeitar o limite máximo de 80 palavras exigido para itens de evidência escassa (fonte única)."
+      ],
+      "fontes": [
+        {
+          "id": "N027",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Nigeria demands justice after citizen is shot dead by South African police",
+          "publicado": "2026-12-10",
+          "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "ZAF",
+          "pais": "South Africa",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 32.391,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra a elevada taxa de desemprego estrutural na África do Sul que alimenta disputas entre trabalhadores por postos e serviços."
+        },
+        {
+          "pais_iso3": "NGA",
+          "pais": "Nigeria",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 66.479100046922,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Evidencia a alta proporção de trabalho vulnerável na Nigéria que impulsiona a emigração regional."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Diplomacia de segurança EUA-Rússia e dissuasão militar em Kaliningrado",
+      "paises_iso3": [
+        "USA",
+        "RUS"
+      ],
+      "fontes_ids": [
+        "N029",
+        "N031"
+      ],
+      "fatos_verificaveis": [
+        "O diretor do FBI, Kash Patel, realizou uma viagem não anunciada a Moscou para conversas com autoridades policiais russas, segundo declarações do procurador-geral Todd Blanche relatadas pela France 24.",
+        "O presidente russo Vladimir Putin anunciou que a Rússia reforçará sua presença militar em Kaliningrado, exclave fronteiriço com os membros da OTAN Polônia e Lituânia, conforme noticiado pela France 24."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A France 24 destaca o caráter inédito da viagem diplomático-policial do diretor do FBI (a primeira desde 2013) enquanto registra simultaneamente o fortalecimento defensivo anunciado por Moscou no exclave de Kaliningrado.",
+      "citacao": "first visit by an FBI director since Robert Mueller last visited Russia in 2013",
+      "citacao_fonte_id": "N029",
+      "contexto_historico": "O exclave de Kaliningrado converteu-se em ponto estratégico de atrito militar desde a expansão da OTAN em direção ao Leste Europeu e aos países bálticos, permanecendo cercado por territórios membros da aliança ocidental.",
+      "relacoes_de_trabalho": "O fortalecimento militar mobiliza trabalhadores do complexo industrial-militar e das forças armadas, enquanto a atuação de agências policiais preserva o controle estatal em cenários de alta tensão geopolítica.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "O diálogo entre agências de inteligência e o fortalecimento militar evidenciam o Estado utilizando seus aparatos repressivos no gerenciamento de rivalidades geopolíticas."
+        }
+      ],
+      "contradicao_principal": "A escalada de dissuasão militar entre potências em oposição à necessidade de manter canais diretos de inteligência para gerenciar atritos operacionais.",
+      "analise_materialista": "Análise preliminar: O reforço militar em Kaliningrado e a visita do diretor do FBI a Moscou expõem a dualidade nas relações entre potências rivais. Contatos de inteligência mantêm canais abertos para conter riscos operacionais sem alterar a rivalidade geopolítica estrutural.",
+      "explicacoes_alternativas": "Análises de orientação realista sustentam que o diálogo entre autoridades policiais constitui cooperação técnica contra ameaças transnacionais e que o reforço militar em Kaliningrado é medida defensiva e dissuasória.",
+      "hipoteses": [
+        "A visita pode buscar entendimentos táticos pontuais sobre cibercrime ou cooperação policial sem arrefecimento do confronto geopolítico global."
+      ],
+      "limites_da_evidencia": "Os despachos breves da imprensa não detalham a agenda específica das reuniões em Moscou nem a dimensão numérica do reforço militar em Kaliningrado.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Rebaixada a confiança para baixa devido à fonte única (France 24) cobrindo ambos os fatos.",
+        "Ajustados os fatos verificáveis para atribuir claramente à France 24."
+      ],
+      "fontes": [
+        {
+          "id": "N029",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Kash Patel made unannounced trip to Moscow, the first by an FBI director since 2013",
+          "publicado": "2026-12-10",
+          "url": "https://www.france24.com/en/europe/20261210-kash-patel-made-unannounced-trip-to-moscow-the-first-by-an-fbi-director-since-2013"
+        },
+        {
+          "id": "N031",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Live: Russia to bolster Kaliningrad defences, Putin tells year-end news conference",
+          "publicado": "2026-12-10",
+          "url": "https://www.france24.com/en/europe/20261210-live-putin-gives-annual-year-end-news-conference-as-ukraine-war-drags-on"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 2,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Condenação do líder oposicionista Karimli e consolidação estatal no Azerbaijão",
+      "paises_iso3": [
+        "AZE"
+      ],
+      "fontes_ids": [
+        "N045"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a Deutsche Welle, o líder oposicionista azeri Ali Karimli, presidente do Partido da Frente Popular do Azerbaijão (APFP), foi condenado a 17 anos de prisão sob a acusação de tentativa de tomada do poder por força.",
+        "O assessor político Mammad Ibrahim foi condenado a 15 anos de prisão no mesmo julgamento, realizado a portas fechadas sob a justificativa de envolver segredos de Estado, conforme a mesma fonte.",
+        "A Anistia Internacional denunciou o processo como parte de uma campanha governamental para esmagar a oposição política e suprimir a dissidência no país."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública alemã e organizações de direitos humanos enquadram o julgamento como perseguição autoritária, enquanto as autoridades de segurança do Azerbaijão alegam conspiração interna associada a interferência de inteligências estrangeiras.",
+      "citacao": "government's campaign to crush all political opposition and suppress all dissent in the country",
+      "citacao_fonte_id": "N045",
+      "contexto_historico": "O Azerbaijão mantém uma estrutura política centralizada ancorada na gestão do fluxo e exportação de hidrocarbonetos da bacia do Cáspio.",
+      "relacoes_de_trabalho": "A centralização do poder político correlaciona-se com a economia extrativista estatal, limitando a livre organização sindical e civil sob um aparato normativo e policial severo.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "O julgamento a portas fechadas e o encarceramento de opositores evidenciam a mobilização do aparato judicial-penal do Estado para assegurar a dominação política."
+        }
+      ],
+      "contradicao_principal": "A preservação do controle do aparato estatal para apropriação da renda petrolífera versus as demandas de oposição civil por abertura política e direitos democráticos.",
+      "analise_materialista": "Segundo a leitura materialista, a condenação de Ali Karimli e Mammad Ibrahim ilustra a atuação do aparato judiciário na contenção de forças dissidentes. Em economias com forte base extrativista, o controle político é acionado para assegurar a estabilidade das frações dirigentes no comando da máquina estatal, embora os dados e fontes disponíveis restrinjam-se à cobertura da imprensa ocidental e de ONGs de direitos humanos.",
+      "explicacoes_alternativas": "A versão governamental azeri sustenta que a condenação fundamenta-se estritamente na aplicação da lei penal contra planos concretos de subversão da ordem constitucional e cumplicidade com interesses desestabilizadores externos.",
+      "hipoteses": [
+        "A intensificação da repressão judicial pode sinalizar a apreensão das elites governantes diante de potenciais pressões sociais e econômicas."
+      ],
+      "limites_da_evidencia": "A condução do julgamento a portas fechadas impede a avaliação independente das provas apresentadas pela acusação e dos argumentos integrais da defesa.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Rebaixada a confiança para baixa por contar com fonte única (Deutsche Welle).",
+        "Ajustada a análise materialista para evitar tom conclusivo sobre o processo interno azeri, baseando-se apenas na alegação da fonte."
+      ],
+      "fontes": [
+        {
+          "id": "N045",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+          "publicado": "2026-12-09",
+          "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Aniversário da queda de regime e retorno de deslocados na Síria",
+      "paises_iso3": [
+        "SYR",
+        "RUS"
+      ],
+      "fontes_ids": [
+        "N054",
+        "N071"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a NPR e a ONU, comemora-se o aniversário de dois anos da queda do regime de Bashar al-Assad, que fugiu para a Rússia em 8 de dezembro de 2024 (NPR World, UN News).",
+        "A Agência da ONU para Refugiados (ACNUR) reportou que cerca de 4 milhões de refugiados e deslocados internos retornaram ao país desde a transição política (UN News).",
+        "Segundo dados da ONU citados pela NPR, 90% da população síria vive em pobreza e 15,6 milhões de pessoas necessitam de assistência humanitária (NPR World, UN News).",
+        "Organizações de direitos humanos registraram violência e tensões sectárias residuais, incluindo confrontos na província de Latakia e disputas com minorias curdas e cristãs (NPR World)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A NPR (mídia pública dos EUA) enfatiza a superação da ditadura e os relatos individuais de tortura sob o antigo regime, além de destacar temores de minorias étnicas e religiosas. A ONU (UN News) prioriza o balanço logístico do retorno de deslocados, os dados de assistência humanitária e a atuação de mecanismos internacionais de justiça e reconstrução.",
+      "citacao": "Nearly 4 million Syrian refugees and internally displaced people have returned home",
+      "citacao_fonte_id": "N071",
+      "contexto_historico": "A guerra civil síria iniciou-se em 2011 em meio aos protestos da Primavera Árabe, evoluindo para um conflito prolongado com intervenção militar de potências regionais e internacionais, como Rússia e Irã, resultando em destruição generalizada da infraestrutura e deslocamento em massa.",
+      "relacoes_de_trabalho": "A desestruturação econômica e as sanções internacionais impuseram níveis massivos de desemprego e precarização, empurrando a força de trabalho local para a informalidade ou migração forçada, enquanto jovens buscam oportunidades de sobrevivência em meio aos escombros da economia mercantil.",
+      "referencial": [],
+      "contradicao_principal": "A oposição entre a necessidade urgente de reconstrução material/social e a persistência de fraturas sectárias e dependência de assistência humanitária internacional.",
+      "analise_materialista": "A queda de Bashar al-Assad encerrou uma forma específica de dominação estatal burguesa baseada em laços de segurança interna e alianças externas (Rússia e Irã). Contudo, a base material do país permanece arrasada por 14 anos de conflito e sanções, mantendo a grande maioria da população em situação de extrema pobreza. A leitura materialista sugere que a mera alteração na cúpula do Estado não resolve por si a desarticulação das forças produtivas e a dependência de fluxos externos de ajuda.",
+      "explicacoes_alternativas": "A narrativa liberal-institucional atribui a crise exclusivamente ao autoritarismo político do regime deposto e enxerga na transição democrática e na ajuda humanitária multilateral o caminho natural para a estabilização.",
+      "hipoteses": [
+        "A estabilização do novo governo dependerá da capacidade de integrar as diferentes frações étnicas e religiosas em uma nova ordem econômica viável."
+      ],
+      "limites_da_evidencia": "Faltam dados detalhados sobre as condições de trabalho e propriedade nos territórios recém-reintegrados sob o novo governo.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removido dados oficiais de PIB da Rússia pois não sustentam diretamente o fato central da Síria.",
+        "Removida ficha V. I. Lenin, Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista) do referencial por falta de aplicação estrita aos conceitos de Estado semicolonial tutelado por potências financeiras neste recorte específico.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N054",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Syrians celebrate the anniversary of the fall of a dictator",
+          "publicado": "2026-12-09",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary"
+        },
+        {
+          "id": "N071",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Nearly 4 million Syrians return home two years after political transition",
+          "publicado": "2026-12-08",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168961"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Crise sanitária do Ebola e apelos por trégua na República Democrática do Congo",
+      "paises_iso3": [
+        "COD"
+      ],
+      "fontes_ids": [
+        "N063",
+        "N066",
+        "N072"
+      ],
+      "fatos_verificaveis": [
+        "A Organização Mundial da Saúde (OMS) registrou quase 13.000 casos confirmados e mais de 6.000 mortes por Ebola desde maio (UN News, UN News, UN News).",
+        "O chefe da missão da ONU na RDC (MONUSCO), James Swan, e o diretor-geral da OMS, Tedros Adhanom Ghebreyesus, solicitaram uma trégua humanitária de seis meses para conter a epidemia (UN News).",
+        "A OMS documentou 119 ataques a instalações e profissionais de saúde desde maio, exacerbados por conflitos armados no leste do país envolvendo forças estatais e grupos rebeldes (UN News, UN News)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "Os despachos da ONU centram-se na urgência técnico-sanitária e diplomática, destacando a necessidade de tréguas e o impacto desproporcionado sobre mulheres e crianças, ao mesmo tempo em que registram os conflitos armados sem aprofundar disputas geopolíticas inter-estatais pelas riquezas minerais da região.",
+      "citacao": "The best medicine is peace",
+      "citacao_fonte_id": "N063",
+      "contexto_historico": "O leste da República Democrática do Congo é marcado por instabilidade crônica e conflitos armados prolongados desde a década de 1990, alimentados pela disputa por recursos minerais estratégicos e pela interferência de potências e milícias regionais.",
+      "relacoes_de_trabalho": "Profissionais de saúde e comunidades locais enfrentam condições de extrema precariedade, risco de morte sob fogo cruzado e sobrecarga decorrente de papéis tradicionais de cuidado que expõem desproporcionalmente as mulheres ao contágio.",
+      "referencial": [],
+      "contradicao_principal": "A urgência da intervenção sanitária pública para salvar vidas em choque direto com a contínua violência armada ligada a disputas por controle territorial e de recursos.",
+      "analise_materialista": "A crise sanitária na RDC não é um evento puramente natural, mas o resultado da desorganização crônica das condições de vida e trabalho pelas guerras civis e intervenções na região dos Grandes Lagos. A incapacidade de conter o Ebola reflete a ruína da infraestrutura pública de saúde em territórios onde o Estado perdeu o monopólio da força e onde redes de exploração de recursos operam em meio ao caos.",
+      "explicacoes_alternativas": "Visões tecnocráticas e sanitaristas isolam a epidemia de Ebola como um problema estritamente de logística médica e de resistência cultural das comunidades locais, negligenciando as causas estruturais dos conflitos armados.",
+      "hipoteses": [
+        "A ausência de controle estatal efetivo no leste congolês continuará a sabotar qualquer resposta epidemiológica de longo prazo."
+      ],
+      "limites_da_evidencia": "As informações sobre o controle territorial exato e a dinâmica interna dos grupos armados baseiam-se em relatórios oficiais da ONU e exigem cautela quanto aos desdobramentos locais.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removida ficha Mao Tsé-Tung, Sobre a Nova Democracia do referencial teórico para evitar uso decorativo, mantendo a análise materialista estritamente ancorada nos fatos das fontes.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N063",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+          "publicado": "2026-12-09",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168970"
+        },
+        {
+          "id": "N066",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+          "publicado": "2026-12-09",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168966"
+        },
+        {
+          "id": "N072",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+          "publicado": "2026-12-08",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168959"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 3,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    }
+  ],
+  "data": "2026-12-10",
+  "gerado_em": "2026-12-10T10:51:18+00:00",
+  "modo": "completo",
+  "modelos": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.6-flash"
+  ],
+  "modelo": "gemini-3.5-flash-lite, gemini-3.6-flash",
+  "fontes_consultadas": {
+    "Brasil de Fato": "erro_http_404",
+    "Peoples Dispatch": "desatualizado",
+    "TeleSUR English": "erro_http_404",
+    "Africa Is a Country": "ok",
+    "Al Jazeera English": "ok",
+    "BBC World": "ok",
+    "The Guardian World": "erro_http_403",
+    "France 24": "ok",
+    "Deutsche Welle": "ok",
+    "NPR World": "ok",
+    "UN News": "ok"
+  },
+  "total_noticias_coletadas": 73,
+  "textos_integrais_lidos": 22,
+  "fatos_verificados_na_web": 0,
+  "duracao_minutos": 22.4,
+  "aviso_metodologico": "Referencial teórico declarado: marxismo-leninismo-maoísmo (Marx, Engels, Lenin, Mao Tsé-Tung e Ho Chi Minh). Os trechos citados são curtos e conferidos nas páginas do Marxists Internet Archive; os conceitos são ferramentas de leitura, não provas. Análise gerada por IA a partir de notícias de fontes com perfis editoriais distintos. Números vêm do Banco Mundial (preenchidos pelo código, não pelo modelo). Links e citações são conferidos automaticamente. A verificação na web é uma checagem auxiliar. O contexto histórico vem do conhecimento geral do modelo e deve ser conferido. A análise materialista é uma interpretação, não um fato."
+}
