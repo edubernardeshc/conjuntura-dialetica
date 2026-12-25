@@ -6,37 +6,38 @@
   },
   "avisos_execucao": [
     "Busca na web sem cota (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite.",
-    "Sem cota na hora da chamada (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash.",
+    "Sem cota na hora da chamada (erro 429) nos modelos: gemini-3.7-flash, gemini-3.8-flash.",
     "Causa provável: limites do plano gratuito da API do Gemini (modelos Pro e busca na web costumam exigir o plano pago).",
     "A verificação independente na web não funcionou em nenhum fato: todos os itens ficam 'não verificados'."
   ],
-  "manchete_do_dia": "Trégua tarifária entre EUA e China e acirramento de rivalidades geopolíticas marcam a economia política global",
-  "resumo_executivo": "A extensão da trégua comercial entre EUA e China contrasta com o endurecimento de controles de exportação de semicondutores e o impasse no Conselho de Segurança da ONU. Na Europa, destacam-se a dependência militar ucraniana de infraestrutura privada e ataques à infraestrutura local. No Oriente Médio, há reajuste tático na contenção contra o Irã e atritos em Ormuz. Globalmente, conflitos extrativos e disputas tecnológicas evidenciam os limites da governança multilateral e as contradições do capital.",
+  "manchete_do_dia": "Tréguas frágeis, disputas comerciais e conflitos armados tensionam a geopolítica global",
+  "resumo_executivo": "A conjuntura global destaca a trégua comercial sino-americana por minérios e semicondutores, além das pressões e disputas comerciais dos EUA contra Cuba e Europa. No Oriente Médio, incidentes em Ormuz impactam o petróleo, enquanto EUA e Israel alinham ações em Gaza. Na Europa, há pausa tática no conflito russo-ucraniano. Na África, agravam-se as crises no Sudão e na RDC, enquanto a Líbia avança na reconstrução de infraestruturas.",
   "itens": [
     {
       "regiao": "Global",
-      "titulo": "Trégua tarifária entre EUA e China e a gestão de atritos estruturais",
+      "titulo": "Extensão da trégua comercial sino-americana e o cerco tecnológico aos semicondutores",
       "paises_iso3": [
         "USA",
         "CHN"
       ],
       "fontes_ids": [
-        "N006",
-        "N016",
-        "N027"
+        "N046",
+        "N055",
+        "N057"
       ],
-      "fatos_verificables": [
-        "Autoridades do governo dos Estados Unidos anunciaram a prorrogação da trégua comercial com a China por seis meses, postergando o prazo de vigência até 10 de julho de 2027, segundo N006 e N016.",
-        "A China não havia confirmado nem comentado publicamente a extensão do pacto até o fechamento das matérias, conforme N006 e N016.",
-        "O anúncio norte-americano coincide com a tramitação de medidas legislativas aprovadas no Congresso dos EUA para ampliar controles à exportação de semicondutores avançados voltados à inteligência artificial, segundo N016."
+      "fatos_verificaveis": [
+        "EUA e China acordaram a prorrogação da trégua comercial por seis meses, até 10 de julho de 2027, mantendo tarifas e aliviando restrições sobre terras raras (segundo a NPR).",
+        "A Câmara dos Representantes dos EUA aprovou por 331 a zero o Export Controls Modernization Act, endurecendo restrições sobre semicondutores avançados e pressionando aliados (segundo a NPR).",
+        "O porta-voz do Ministério das Relações Exteriores chinês afirmou que a legislação de controle de chips compromete entendimentos bilaterais e advertiu para potenciais contramedidas (segundo a NPR).",
+        "Donald Trump manifestou ressalvas a proibições amplas e defendeu permitir a exportação à China de chips que não sejam de elite (segundo a Deutsche Welle e a NPR)."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A Al Jazeera destaca a ausência de confirmação imediata por Pequim e as alegações norte-americanos de proteção a indústrias críticas. Já a BBC e a France 24 enfocam os efeitos declarados sobre o setor agrícola norte-americano e as tensões no Congresso sobre a exportação de tecnologia de ponta.",
-      "citacao": "avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries",
-      "citacao_fonte_id": "N006",
-      "contexto_historico": "A disputa comercial entre Washington e Pequim intensificou-se a partir de 2018 com sucessivas rodadas de sobretaxas tarifárias. Acordos temporários e reduções parciais foram negociados em cúpulas internacionais, acompanhados paralelamente por disputas tecnológicas e restrições à exportação de semicondutores e minerais estratégicos.",
-      "relacoes_de_trabalho": "O discurso oficial em Washington mobiliza a proteção ao emprego industrial doméstico para justificar medidas protecionistas. Simultaneamente, capitais industriais e do agronegócio pressionam pela preservação de circuitos comerciais que garantem insumos acessíveis e escoamento de safras.",
+      "enquadramentos_comparados": "A mídia pública ocidental realça a fratura política em Washington entre a linha protecionista bipartidária do Congresso e o pragmatismo transacional de Trump, frisando também o constrangimento à soberania industrial de aliados. A diplomacia chinesa qualifica as restrições tecnológicas como politização ilegítima do comércio que desestabiliza cadeias globais de suprimento.",
+      "citacao": "Both sides will avoid further escalation. That means tariffs.",
+      "citacao_fonte_id": "N057",
+      "contexto_historico": "A rivalidade comercial e tecnológica entre Estados Unidos e China intensificou-se a partir de 2018 com rondas sucessivas de sobretaxas alfandegárias e barreiras à transferência de propriedade intelectual. Em 2025, novas rodadas de tarifas atingiram patamares elevados até a negociação de pausas temporárias, enquanto a China manteve preponderância no refino de terras raras e os EUA buscaram preservar dianteira na microeletrônica avançada.",
+      "relacoes_de_trabalho": "As medidas de restrição comercial afetam assimetricamente os mercados de trabalho. Nos EUA, o peso restrito da indústria no produto interno estimula a defesa corporativa de empregos de alto valor associados a pesquisa e design. Na China, a indústria manufatureira absorve contingente expressivo da força de trabalho, que fica sujeita a incertezas produtivas caso ocorram interrupções no fornecimento de componentes críticos.",
       "referencial": [
         {
           "ficha_id": "T014",
@@ -48,7 +49,7 @@
           "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
           "trecho": "imperialism is the monopoly stage of capitalism",
           "idioma": "en",
-          "como_se_aplica": "Permite analisar a disputa concorrencial e regulatória entre duas grandes potências pelo controle de setores estratégicos e tecnologias de ponta."
+          "como_se_aplica": "Permite interpretar a disputa por semicondutores como expressão da concorrência entre capitais monopolistas e seus Estados pelo controle técnico das forças produtivas."
         },
         {
           "ficha_id": "T013",
@@ -60,191 +61,127 @@
           "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
           "trecho": "given a cosmopolitan character to production and consumption in every country",
           "idioma": "en",
-          "como_se_aplica": "Ilumina o conflito entre a internacionalização das forças produtivas e as barreiras estatais erguidas para conter fluxos mercantis específicos."
+          "como_se_aplica": "Ilumina a tensão entre o caráter cosmopolita e integrado das cadeias de suprimento e as tentativas estatais de cerceamento protecionista."
         }
       ],
-      "contradicao_principal": "A tensão entre a necessidade material de integração produtiva e comercial das economias e a rivalidade geopolítica pelo domínio de cadeias tecnológicas estratégicas.",
-      "analise_materialista": "A extensão da trégua tarifária pelos Estados Unidos reflete as contradições enfrentadas pela economia norte-americana, cuja base produtiva e de consumo permanece amarrada a insumos e manufaturas chinesas. A imposição irrestrita de barreiras arriscaria pressões inflacionárias imediatas e retaliações agrícolas severas, razão pela qual o Executivo recorre a pausas pragmáticas. Ao mesmo tempo, a disputa pelo controle de tecnologias críticas, expressa na legislação de semicondutores no Congresso, indica que a rivalidade interestatal opera por canais de coerção tecnológica. Para a economia chinesa, a continuidade do acesso ao mercado norte-americano sustenta a realização do valor e o escoamento de manufaturas industriais. A leitura materialista sugere que a trégua constitui uma acomodação temporária entre frações do capital que dependem do comércio exterior e o aparato de segurança dos Estados.",
-      "explicacoes_alternativas": "Abordagens institucionalistas atribuem a extensão a acordos de cooperação diplomática e boa vontade dos líderes executivos para estabilizar a economia global, desconsiderando as coerções materiais de rentabilidade e as pressões de setores industriais e agrícolas.",
+      "contradicao_principal": "Contradição entre a necessidade recíproca de reprodução comercial e acumulação de capital e a disputa geopolítica pela hegemonia tecnológica em inteligência artificial e manufatura avançada.",
+      "analise_materialista": "A extensão da trégua comercial apoia-se na mútua dependência objetiva entre as economias de EUA e China: capitais norte-americanos necessitam de fluxo contínuo de minerais e terras raras, enquanto o parque fabril chinês consome mercados e circuitos integrados ocidentais. Todavia, a frente legislativa em Washington expressa a pressão de frações estatais e de segurança para conter o desenvolvimento técnico do rival. As declarações de Donald Trump em favor da venda de semicondutores convencionais sugerem tentativa de preservar receitas imediatas de grandes corporações de tecnologia sem abdicar do monopólio dos modelos de ponta. A imposição de prazos a parceiros como Japão e Holanda evidencia a tentativa de impor a política industrial norte-americana a capitais aliados.",
+      "explicacoes_alternativas": "Abordagens institucionalistas e liberais argumentam que a prorrogação do acordo decorre da preferência pessoal de governantes por estabilidade macroeconômica transitória, e que as sanções tecnológicas constituem medidas defensivas de salvaguarda democrática e segurança nacional.",
       "hipoteses": [
-        "A prorrogação temporária visa garantir tempo para que empresas norte-americanas reconfigurem o suprimento de matérias-primas antes de nova rodada de controles de exportação.",
-        "O silêncio inicial de Pequim indica cautela estratégica para avaliar se o Executivo norte-americano aplicará com rigor as restrições a semicondutores recém-aprovadas no Legislativo."
+        "A pressão de corporações norte-americanas de tecnologia pode retardar a regulamentação administrativa das restrições para não comprometer receitas operacionais no mercado chinês."
       ],
-      "limites_da_evidencia": "A falta de posicionamento oficial das autoridades chinesas impede verificar se os termos da extensão anunciada por Washington foram integralmente chancelados por Pequim.",
+      "limites_da_evidencia": "Os registros fornecidos não confirmam se o presidente norte-americano sancionará o projeto aprovado pelo Legislativo nem detalham os anexos tarifários completos da trégua.",
       "confianca": "baixa",
       "revisao_notas": [
-        "Rebaixado status de checagem para 'parcialmente corroborado' e confiança para 'média' devido à ausência de confirmação bilateral por parte de Pequim nas matérias.",
-        "Ajustada a redação dos fatos verificáveis para atribuir claramente o anúncio às autoridades norte-americanas.",
-        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+        "Status de checagem alterado para 'não verificado' devido à ausência de pesquisa web e de fontes de campos geopolíticos distintos.",
+        "Confiança rebaixada de alta para média em razão da ausência de checagem externa independente e confirmação primária chinesa."
       ],
       "fontes": [
         {
-          "id": "N006",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "US and China extend trade truce by 6 months, Trump administration says",
-          "publicado": "2026-12-24",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
+          "id": "N046",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Can the US and China preserve their brittle truce in 2027?",
+          "publicado": "2026-12-23",
+          "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-xml-mrss"
         },
         {
-          "id": "N016",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "US and China agree to extend trade truce by six months",
+          "id": "N055",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Legislation aimed at curbing chip sales to adversaries draws concerns",
           "publicado": "2026-12-24",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns"
         },
         {
-          "id": "N027",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "US and China extend trade truce by six months, freezing tariffs until July",
+          "id": "N057",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "U.S. and China agree to extend their trade truce for 6 months",
           "publicado": "2026-12-24",
-          "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
         }
       ],
       "cobertura": {
-        "fontes": 3,
+        "fontes": 2,
         "artigos": 3,
-        "campos": 3
+        "campos": 2
       },
       "citacao_verificada": true,
       "dados": [
         {
           "pais_iso3": "USA",
           "pais": "United States",
-          "indicador": "NE.TRD.GNFS.ZS",
-          "nome_indicador": "Comércio exterior (% do PIB)",
-          "valor": 25.0160172978284,
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 9.88312756909487,
           "ano": "2024",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Indica o grau de abertura e dependência da economia norte-americana em relação ao comércio internacional de bens e serviços."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Europa",
-      "titulo": "Dependência militar da Ucrânia e monopólio privado de infraestrutura corporativa",
-      "paises_iso3": [
-        "USA",
-        "UKR"
-      ],
-      "fontes_ids": [
-        "N003",
-        "N017"
-      ],
-      "fatos_verificables": [
-        "A SpaceX confirmou formalmente ter imposto limitações de velocidade à rede Starlink na Ucrânia em outubro sob a alegação de uso não autorizado para operações com drones, conforme N003 e N017.",
-        "A embaixada da Ucrânia em Washington rebateu a justificativa da empresa, afirmando que aeronaves de baixa velocidade estavam cobertas em contrato e que não recebeu alertas formais prévios sobre suposto mau uso, segundo N003 e N017.",
-        "A SpaceX informou ter levantado a restrição de velocidade em áreas controladas pelo governo ucraniano, mantendo o limite nos territórios sob ocupação militar russa, segundo N003 e N017."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A Al Jazeera enfoca os impactos militares imediatos da redução de velocidade no combate a drones russos e o atrito entre Kiev e Washington. A BBC prioriza o aumento de baixas civis citado por autoridades ucranianas e o escrutínio aberto por parlamentares democratas nos EUA sobre a dependência em relação à empresa.",
-      "citacao": "Ukraine military violated Starlink terms of service and used it for offensive drone strikes",
-      "citacao_fonte_id": "N003",
-      "contexto_historico": "Desde a invasão da Ucrânia pela Rússia em 2022, sistemas civis e militares de telecomunicações no front dependem intensamente da constelação de satélites Starlink. O episódio reflete a consolidação de monopólios corporativos privados em infraestruturas estratégicas que operam como instrumentos de condução da guerra moderna.",
-      "relacoes_de_trabalho": "A infraestrutura de comunicação militar articula o esforço dos soldados e operadores no campo de batalha ao trabalho altamente especializado de engenheiros e técnicos do complexo aeroespacial e de tecnologia sediado no centro norte-americano.",
-      "referencial": [
-        {
-          "ficha_id": "T037",
-          "conceito": "Independência política formal e dependência econômica, financeira e militar",
-          "autor": "V. I. Lenin",
-          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
-          "ano": 1920,
-          "secao": "Teses, ponto 11",
-          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
-          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
-          "idioma": "en",
-          "como_se_aplica": "Auxilia na caracterização da vulnerabilidade de Estados que, embora politicamente soberanos, operam sob estreita dependência militar e infraestrutural de corporações e potências externas."
-        }
-      ],
-      "contradicao_principal": "A oposição entre as exigências operacionais de defesa territorial de um Estado dependente e o controle privatista e unilateral sobre os meios materiais de comunicação militar.",
-      "analise_materialista": "O estrangulamento da conectividade da rede Starlink explicita como frações privadas do capital monopolista exercem poder material determinante sobre operações de guerra interestatais. Embora financiada em parte por contratos com o Estado norte-americano, a infraestrutura orbital permanece como propriedade privada de uma corporação, o que confere a sua direção executiva a prerrogativa técnica de regular velocidades e suspender funcionalidades unilateralmente. A justificativa corporativa baseada em 'termos de serviço civil' funciona como anteparo formal para arbitrar riscos políticos e empresariais próprios. A leitura materialista aponta que a autonomia decisória de um Estado periférico em conflito vê-se estruturalmente limitada quando suas forças militares operam desprovidas de base técnica soberana, permanecendo vulneráveis aos interesses corporativos do complexo de satélites privado.",
-      "explicacoes_alternativas": "A empresa e seus defensores sustentam que a limitação decorreu do cumprimento rigoroso de cláusulas de conformidade contratual para coibir a militarização imprópria de serviços voltados ao uso civil e prevenir escaladas bélicas. Essa interpretação minimiza a subordinação fática das operações bélicas ao comando corporativo privado.",
-      "hipoteses": [
-        "A imposição de limites buscou resguardar interesses comerciais e evitar represálias a ativos da SpaceX em mercados internacionais sensíveis.",
-        "A reação de membros do Congresso norte-americano reflete o incômodo de setores estatais diante da perda do monopólio estrito da política de defesa para corporações privadas de tecnologia."
-      ],
-      "limites_da_evidencia": "Não há declaração pública do Pentágono confirmando ou desmentindo se as restrições impostas pela SpaceX estavam em conformidade com as cláusulas originais do contrato.",
-      "confianca": "média",
-      "revisao_notas": [
-        "Precisão textual mantida na descrição do posicionamento de cada parte (SpaceX e Ucrânia).",
-        "Referencial teórico V. I. Lenin, Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista) mantido por abordar diretamente a dependência militar e infraestrutural sem extrapolar o alcance analítico.",
-        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
-      ],
-      "fontes": [
-        {
-          "id": "N003",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-          "publicado": "2026-12-24",
-          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss"
+          "por_que_importa": "Indica a participação reduzida da indústria manufatureira no produto interno bruto dos EUA, contextualizando a prioridade em monopólios de ponta."
         },
         {
-          "id": "N017",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-          "publicado": "2026-12-23",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "cobertura": {
-        "fontes": 2,
-        "artigos": 2,
-        "campos": 2
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "UKR",
-          "pais": "Ukraine",
-          "indicador": "NY.GDP.MKTP.CD",
-          "nome_indicador": "PIB (US$ correntes)",
-          "valor": 214233312784.397,
+          "pais_iso3": "CHN",
+          "pais": "China",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 24.7344421687689,
           "ano": "2025",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Evidencia a escala reduzida do produto interno ucraniano, o que explica sua incapacidade material de sustentar redes autônomas de satélites sem apoio e contratos externos."
+          "por_que_importa": "Demonstra o elevado peso da indústria de transformação na economia chinesa e sua vulnerabilidade a embargos de microprocessadores."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
       "regiao": "Europa",
-      "titulo": "Bombardeios contra a infraestrutura ucraniana precedem trégua tática de Natal",
+      "titulo": "Cessar-fogo natalino e reorganização de forças no impasse militar entre Rússia e Ucrânia",
       "paises_iso3": [
         "UKR",
         "RUS"
       ],
       "fontes_ids": [
-        "N011",
+        "N014",
         "N015",
+        "N016",
         "N028",
-        "N041"
+        "N030",
+        "N032",
+        "N033",
+        "N037",
+        "N045",
+        "N051",
+        "N052"
       ],
       "fatos_verificaveis": [
-        "Ataques aéreos russos com mísseis balísticos e drones atingiram Kiev, Zaporizhzhia e Dnipro na véspera de uma trégua de 48 horas, segundo autoridades ucranianas citadas por Al Jazeera e BBC.",
-        "Autoridades ucranianas relataram entre 12 e 17 mortos e dezenas de feridos decorrentes da onda de ataques, de acordo com BBC, France 24 e Al Jazeera.",
-        "Em Kiev, 360.000 famílias ficaram sem energia elétrica após cortes de emergência e danos a redes e estruturas civis, segundo a prefeitura e a concessionária DTEK relatadas pela BBC.",
-        "O prédio da delegação do Comitê Internacional da Cruz Vermelha em Kiev foi danificado, deixando uma pessoa levemente ferida, conforme comunicado oficial da organização citado pela BBC.",
-        "O plano prevê três períodos de trégua de 48 horas cada (Natal, Ano-Novo e Natal Ortodoxo), intermediados pelos Estados Unidos, além de trocas de prisioneiros, segundo a Deutsche Welle."
+        "Entrou em vigor às 21:00 GMT de quarta-feira a primeira de três tréguas de 48 horas mediadas pelos EUA durante as festas de fim de ano (segundo a BBC e a NPR).",
+        "Autoridades de ambos os governos confirmaram a contenção de bombardeios de longa distância, embora tenham registrado trocas de disparos e drones ao longo da linha de contato (segundo a BBC e a NPR).",
+        "Disparos de mísseis e drones russos efetuados antes do início do cessar-fogo causaram mortes e danificaram a infraestrutura energética na Ucrânia (segundo a BBC e a NPR).",
+        "Representantes de Kiev e líderes europeus defenderam estender a trégua de forma contínua até janeiro, o que não foi acolhido por Moscou (segundo a BBC e a France 24).",
+        "Houve troca de corpos de combatentes na fronteira bielorrussa, com a entrega de 251 militares à Ucrânia e 22 à Rússia (segundo a BBC)."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A mídia pública ocidental (BBC, France 24, DW) enquadra as ações russas como crimes de guerra brutais e agressão deliberada a infraestruturas civis às vésperas de celebrações religiosas, retratando o cessar-fogo como frágil manobra militar russa de reagrupamento. A Al Jazeera prioriza a denúncia institucional de Volodymyr Zelenskyy e o balanço de vítimas. Ambas as partes no conflito continuam negando oficialmente ataques contra civis.",
-      "citacao": "Is this the ceasefire that's coming tomorrow?",
-      "citacao_fonte_id": "N015",
-      "contexto_historico": "O conflito bélico aberto entre Rússia e Ucrânia, deflagrado em 2022 após anos de tensões fronteiriças e disputas geopolíticas envolvendo a expansão da OTAN para o leste europeu, aproximava-se de cinco anos de duração no final de 2026. A destruição sistemática da malha energética e das usinas termelétricas e hidrelétricas ucranianas tem sido empregada como tática de atrito no inverno para degradar a base logística e a capacidade de sustentação material do esforço defensivo de Kiev.",
-      "relacoes_de_trabalho": "Trabalhadores dos setores de energia elétrica (como os operários da operadora DTEK), serviços de emergência e socorristas desempenham suas funções sob risco de vida imediato em meio a bombardeios contínuos para reparar redes e desobstruir escombros. As populações urbanas trabalhadoras sofrem com cortes de aquecimento e eletricidade durante o inverno, enquanto o alistamento compulsório e as baixas na frente de batalha retiram trabalhadores da produção civil ativa.",
+      "enquadramentos_comparados": "A mídia pública ocidental enfatiza a urgência humanitária da proteção a civis e a destruição da infraestrutura energética por bombardeios russos, advogando uma extensão da pausa. O governo russo trata a suspensão como estritamente delimitada aos três períodos negociados, descartando tréguas longas sob a justificativa de que permitiriam a reorganização militar de Kiev.",
+      "citacao": "a chance to evacuate the wounded, recover dead bodies, send ammunition forward",
+      "citacao_fonte_id": "N016",
+      "contexto_historico": "Com a deflagração do conflito em larga escala em 2022, o cenário estabilizou-se em guerra de atrito e posições. Acordos de trégua pontuais em feriados religiosos anteriores não desataram os nós fundamentais da disputa territorial nem cessaram a dependência da Ucrânia em relação ao suprimento logístico ocidental.",
+      "relacoes_de_trabalho": "O conflito mobiliza maciçamente trabalhadores conscritos em trincheiras sob condições de risco e temperaturas extremas. Na Ucrânia, os danos à infraestrutura de utilidade pública afetam o cotidiano da classe trabalhadora urbana. Na Rússia, a canalização de operários para o esforço fabril militar e a conscrição sustentam taxas reduzidas de desemprego aberto, criando escassez de trabalho em setores civis.",
       "referencial": [
+        {
+          "ficha_id": "T024",
+          "conceito": "Antagonismo como uma forma da luta de contrários",
+          "autor": "Mao Tsé-Tung",
+          "obra": "Sobre a Contradição",
+          "ano": 1937,
+          "secao": "seção 7",
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm",
+          "trecho": "Antagonism is one form, but not the only form, of the struggle of opposites",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia a identificar que o cessar-fogo pontual é acomodação temporária que não suprime a natureza antagônica da disputa estatal e territorial."
+        },
         {
           "ficha_id": "T023",
           "conceito": "Contradição principal",
@@ -255,8 +192,270 @@
           "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm",
           "trecho": "one of them is necessarily the principal contradiction",
           "idioma": "en",
-          "como_se_aplica": "Identifica a contradição principal interestatal entre as potências bélicas em choque que condiciona as pausas táticas negociadas."
+          "como_se_aplica": "Permite distinguir as pausas operacionais táticas da dinâmica central de atrito geopolítico e militar entre os blocos beligerantes."
+        }
+      ],
+      "contradicao_principal": "Contradição antagônica entre as exigências territoriais e de segurança do Estado russo e a soberania territorial ucraniana respaldada pelo fornecimento militar ocidental.",
+      "analise_materialista": "A pausa de 48 horas atende primordialmente a imposições de manutenção tática imediata nas linhas de contato, servindo para retirada de feridos, sepultamento de corpos e remanejamento de munições e tropas. Os ataques desferidos contra a rede de energia ucraniana horas antes da trégua evidenciam a diretriz de debilitar a reprodução material das populações urbanas no inverno. A recusa russa em prolongar o armistício decorre do cálculo militar de evitar que as forças ucranianas realizem trabalhos extensivos de engenharia e fortificação. Ao mesmo tempo, o papel mediador dos EUA explicita a subordinação estratégica de Kiev aos calendários diplomáticos e ao fluxo de recursos de Washington.",
+      "explicacoes_alternativas": "Correntes liberais e diplomáticas veem o cessar-fogo como manifestação de respeito a símbolos e tradições religiosas partilhadas, interpretando a mediação como primeiro passo para restabelecimento gradual da confiança entre as partes.",
+      "hipoteses": [
+        "Comandos operacionais podem aproveitar a diminuição momentânea do fogo de artilharia para reorganizar rotas de abastecimento antes de novas ofensivas no início de 2027."
+      ],
+      "limites_da_evidencia": "A documentação disponível baseia-se em relatórios de forças militares contrapostas, impedindo aferição independente do número exato de violações ocorridas na linha de contato.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Status de checagem ajustado para 'não verificado' por ausência de pesquisa web e de checagem independente de ambos os lados da linha de frente.",
+        "Confiança rebaixada de alta para média em função das limitações probatórias dos comunicados de guerra.",
+        "Removido dado comercial da Ucrânia por não guardar relação causal direta com a trégua tática de Natal."
+      ],
+      "fontes": [
+        {
+          "id": "N014",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+          "publicado": "2026-12-24",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss"
         },
+        {
+          "id": "N015",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "publicado": "2026-12-24",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N016",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "publicado": "2026-12-24",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N028",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+          "publicado": "2026-12-24",
+          "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+        },
+        {
+          "id": "N030",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Christmas: What do Ukrainians and Russians think about the truce?",
+          "publicado": "2026-12-24",
+          "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce"
+        },
+        {
+          "id": "N032",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Ukraine: Is there any chance of an extension to the ceasefire?",
+          "publicado": "2026-12-24",
+          "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire"
+        },
+        {
+          "id": "N033",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+          "publicado": "2026-12-24",
+          "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins"
+        },
+        {
+          "id": "N037",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Ukraine: The Christmas truce takes effect after days of intense strikes",
+          "publicado": "2026-12-24",
+          "url": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes"
+        },
+        {
+          "id": "N045",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+          "publicado": "2026-12-23",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N051",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "publicado": "2026-12-24",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+        },
+        {
+          "id": "N052",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+          "publicado": "2026-12-24",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+        }
+      ],
+      "cobertura": {
+        "fontes": 5,
+        "artigos": 11,
+        "campos": 5
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "RUS",
+          "pais": "Russian Federation",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 2.133,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra a baixa taxa de desemprego na Rússia, impulsionada pela mobilização de efetivos e expansão industrial bélica."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "Pressão coercitiva e ameaça de intervenção militar dos EUA contra Cuba",
+      "paises_iso3": [
+        "USA",
+        "CUB"
+      ],
+      "fontes_ids": [
+        "N006",
+        "N027"
+      ],
+      "fatos_verificaveis": [
+        "Donald Trump afirmou que Marco Rubio tem conversado com Cuba e qualificou o país como uma 'failed nation' em estado enfraquecido.",
+        "Trump declarou que decidirá nas próximas semanas sobre a necessidade de operações militares contra Cuba e não descartou mudança de regime.",
+        "O Comando Sul dos EUA anunciou a realização de exercícios anfíbios e marítimos no Caribe, incluindo proximidades de Cuba e da base de Guantánamo.",
+        "A diplomata cubana em Washington, Lianys Torres Rivera, afirmou à Al Jazeera que Cuba não representa ameaça aos EUA e segue aberta ao diálogo.",
+        "A ONU alertou para uma emergência de combustíveis em Cuba que afeta o sistema de saúde em meio a apagões nacionais."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A imprensa ocidental e regional foca na escalada retórica de Washington e na pressão sobre o governo cubano, enquanto Havana enfatiza a disposição diplomática e denuncia o bloqueio energético.",
+      "citacao": "We’ll see what happens.",
+      "citacao_fonte_id": "N006",
+      "contexto_historico": "Cuba vive sob embargo econômico e sanções unilaterais impostas pelos Estados Unidos desde a década de 1960, mantendo a base naval de Guantánamo sob controle militar norte-americano.",
+      "relacoes_de_trabalho": "A escassez crônica de combustível e os cortes no fornecimento elétrico afetam o transporte, a operação de hospitais e a subsistência direta da força de trabalho cubana.",
+      "referencial": [
+        {
+          "ficha_id": "T016",
+          "conceito": "Sistema mundial de opressão colonial e estrangulamento financeiro",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo (Prefácio às edições francesa e alemã)",
+          "ano": 1920,
+          "secao": "Prefácio",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/pref02.htm",
+          "trecho": "a world system of colonial oppression and of the financial strangulation",
+          "idioma": "en",
+          "como_se_aplica": "Permite examinar a imposição de bloqueios econômicos e financeiros como instrumentos de pressão exercidos por potências centrais contra países dependentes."
+        },
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia a descrever as relações assimétricas de coerção e ameaça militar de um Estado hegemônico contra uma nação soberana periférica."
+        }
+      ],
+      "contradicao_principal": "Antagonismo entre a soberania estatal de Cuba e a estratégia de cerco econômico e projeção militar dos Estados Unidos no Caribe.",
+      "analise_materialista": "A retomada da ameaça de intervenção ocorre no contexto de fragilização energética interna em Cuba e corte de suporte financeiro e petrolífero externo, conforme mencionado por Trump sobre a Venezuela. A combinação de sanções, cerco logístico e demonstração de força naval opera como instrumento de pressão coercitiva sobre a infraestrutura básica do país.",
+      "explicacoes_alternativas": "A Casa Branca justifica suas declarações alegando que a fraqueza institucional cubana e sua gestão econômica interna geram instabilidade e constituem motivo para eventual intervenção de segurança.",
+      "hipoteses": [
+        "A fixação de prazo de semanas por Washington visa coagir concessões diplomáticas e desestabilizar internamente o governo cubano sem necessariamente iniciar uma invasão militar."
+      ],
+      "limites_da_evidencia": "Não há acesso aos conteúdos das conversas conduzidas por Marco Rubio nem a ordens de mobilização tática além dos exercícios navais já anunciados.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustada a redação para evidenciar que as declarações e relatos de exercícios foram confirmados tanto por fontes públicas francesas quanto pela Al Jazeera.",
+        "Reforçada a precisão conceitual na aplicação das fichas teóricas sobre assimetria e coerção interestatal.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N006",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+          "publicado": "2026-12-25",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss"
+        },
+        {
+          "id": "N027",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Trump says weighing whether Cuba military action necessary",
+          "publicado": "2026-12-24",
+          "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "CUB",
+          "pais": "Cuba",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 124.863238865053,
+          "ano": "2024",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o grau de dependência da economia cubana em relação ao comércio internacional e a fluxos de importação."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Disputa sobre relatos de minas navais e incidentes com petroleiros no Estreito de Ormuz",
+      "paises_iso3": [
+        "IRN",
+        "USA"
+      ],
+      "fontes_ids": [
+        "N007"
+      ],
+      "fatos_verificaveis": [
+        "O exército do Irã afirmou que dois petroleiros atingiram minas marítimas a leste do Estreito de Ormuz, totalizando catorze incidentes em dois dias.",
+        "O secretário do Tesouro dos EUA, Scott Bessent, refutou os relatórios como falsos e acusou a Guarda Revolucionária iraniana de mentir.",
+        "O Ministério das Relações Exteriores da Índia relatou que um petroleiro com tripulação indiana foi atacado próximo a Shinas, Omã, com três feridos e dois desaparecidos."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A versão militar de Teerã reporta múltiplos incidentes de segurança naval, em confronto direto com a negação oficial emitida pelo Tesouro norte-americano.",
+      "citacao": "lying about vessels striking sea mines in the waterway",
+      "citacao_fonte_id": "N007",
+      "contexto_historico": "O Estreito de Ormuz representa o principal ponto de estrangulamento para o escoamento global de petróleo, historicamente suscetível a disputas por controle de navegação e ameaças de bloqueio.",
+      "relacoes_de_trabalho": "Trabalhadores marítimos e marinheiros migrantes, como a tripulação indiana atacada, arcam diretamente com o risco físico da navegação em áreas conflagradas de transporte de commodities.",
+      "referencial": [
         {
           "ficha_id": "T014",
           "conceito": "Imperialismo como estágio monopolista do capitalismo",
@@ -267,118 +466,188 @@
           "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
           "trecho": "imperialism is the monopoly stage of capitalism",
           "idioma": "en",
-          "como_se_aplica": "Explica a rivalidade interestatal e as disputas por zonas de influência e contenção geopolítica na Europa Oriental."
+          "como_se_aplica": "Ajuda a interpretar disputas bélicas e tensões geopolíticas pelo controle de rotas de circulação e matérias-primas energéticas essenciais."
+        },
+        {
+          "ficha_id": "T028",
+          "conceito": "Sem investigação não há direito à palavra",
+          "autor": "Mao Tsé-Tung",
+          "obra": "Contra o culto dos livros",
+          "ano": 1930,
+          "secao": "seção 1",
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-6/mswv6_11.htm",
+          "trecho": "No investigation, no right to speak",
+          "idioma": "en",
+          "como_se_aplica": "Sublinha a exigência metodológica de verificação factual independente antes de validar alegações antagônicas em zonas de conflito."
         }
       ],
-      "contradicao_principal": "A oposição irreconciliável entre os objetivos estratégicos de controle territorial e contenção geopolítica de Moscou e a soberania e alinhamento euro-atlântico defendidos por Kiev e potências ocidentais.",
-      "analise_materialista": "A leitura materialista sugere que a ofensiva concentrada antes da pausa de 48 horas busca maximizar o dano à capacidade de reprodução material e logística do adversário, estabelecendo posições de força antes de qualquer congelamento formal dos combates. Como apontam análises militares citadas nas fontes, pausas curtas não visam à paz estrutural, mas servem à reorganização tática: evacuação de feridos, recomposição de suprimentos e reparos de posições desgastadas pelo inverno. A destruição de redes elétricas e a ameaça a hidrelétricas degradam diretamente as condições materiais básicas de vida da classe trabalhadora urbana, elevando o custo econômico de sustentação do front para o Estado ucraniano e seus financiadores externos. Os cessar-fogos fracionados de 48 horas refletem o equilíbrio temporário de forças em que nenhum dos blocos beligerantes possui capacidade operacional de impor capitulação imediata, nem disposição material de ceder em suas reivindicações fundamentais.",
-      "explicacoes_alternativas": "Analistas diplomáticos liberais argumentam que a trégua reflete considerações humanitárias e religiosas ligadas ao calendário natalino, ou um primeiro passo preliminar de construção de confiança estimulado pela mediação do governo norte-americano para testar a viabilidade de conversações de paz duradouras.",
+      "contradicao_principal": "Conflito entre o poder de dissuasão do Irã sobre a principal rota petrolífera do Golfo e a presença estratégica e sanções econômicas dos Estados Unidos.",
+      "analise_materialista": "Segundo a cobertura em tempo real, as alegações inconciliáveis sobre minas impactam diretamente o custo de fretes, prêmios de seguro e a estabilidade dos fluxos de petróleo. O controle físico ou a interdição discursiva do canal atua como mecanismo de pressão econômica mútua, com custos humanos suportados pela mão de obra embarcada.",
+      "explicacoes_alternativas": "O governo dos EUA sustenta que os comunicados iranianos configuram guerra psicológica calculada para elevar prêmios de risco e manipular o mercado de combustíveis sem lastro factual.",
       "hipoteses": [
-        "A intensificação dos bombardeios no dia anterior à trégua visou esgotar os estoques de interceptores aéreos da Ucrânia antes da paralisação momentânea dos ataques.",
-        "Ambas as forças armadas utilizarão a interrupção momentânea de disparos para recompor suprimentos e evacuar combatentes feridos da linha de frente."
+        "A divulgação de relatórios de minas navais pode ser usada para desestimular a navegação comercial e aumentar os custos operacionais de frotas rivais no estreito."
       ],
-      "limites_da_evidencia": "Os dados sobre baixas e danos materiais baseiam-se quase exclusivamente em comunicados de autoridades locais ucranianas; a imprensa independente não tem acesso livre às áreas de comando de operações militares de nenhum dos lados.",
-      "confianca": "média",
+      "limites_da_evidencia": "Baseado em boletim ao vivo com fonte única; não há perícia técnica independente disponível sobre o estado dos petroleiros mencionados.",
+      "confianca": "baixa",
       "revisao_notas": [
-        "Ajustado o vocabulário da análise materialista para evitar o uso inadequado do conceito de 'expropriação' referente a danos físicos em infraestrutura elétrica.",
-        "Verificada conformidade da citação literal da BBC (BBC World) com o limite de 15 palavras.",
-        "Revisada a aplicação conceitual da ficha V. I. Lenin, Imperialismo, fase superior do capitalismo para evitar jargão excessivo sem lastro fático direto.",
+        "Substituída a ficha Mao Tsé-Tung, Sobre a Prática pela ficha Mao Tsé-Tung, Contra o culto dos livros, mais adequada ao contexto de escassez de provas periciais e versões divergentes.",
+        "Mantida confiança baixa em decorrência da contradição factual insolúvel no despacho e da falta de fontes secundárias.",
         "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
       ],
       "fontes": [
         {
-          "id": "N011",
+          "id": "N007",
           "nome": "Al Jazeera English",
           "campo": "Mídia financiada pelo Estado (Catar)",
           "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-          "publicado": "2026-12-23",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss"
-        },
-        {
-          "id": "N015",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-          "publicado": "2026-12-23",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "N028",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-          "publicado": "2026-12-23",
-          "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
-        },
-        {
-          "id": "N041",
-          "nome": "Deutsche Welle",
-          "campo": "Mídia pública ocidental (Alemanha)",
-          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
-          "titulo_original": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-          "publicado": "2026-12-23",
-          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-xml-mrss"
+          "titulo_original": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+          "publicado": "2026-12-25",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
         }
       ],
       "cobertura": {
-        "fontes": 4,
-        "artigos": 4,
-        "campos": 4
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
       },
       "citacao_verificada": true,
       "dados": [
         {
-          "pais_iso3": "RUS",
-          "pais": "Russian Federation",
-          "indicador": "NY.GDP.MKTP.CD",
-          "nome_indicador": "PIB (US$ correntes)",
-          "valor": 2561310169359.34,
+          "pais_iso3": "IRN",
+          "pais": "Iran, Islamic Rep.",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 52.6637572618075,
           "ano": "2025",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Expressa a dimensão econômica agregada da Rússia para sustentar gastos e atrito militar prolongado."
-        },
-        {
-          "pais_iso3": "UKR",
-          "pais": "Ukraine",
-          "indicador": "NY.GDP.MKTP.CD",
-          "nome_indicador": "PIB (US$ correntes)",
-          "valor": 214233312784.397,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Mede a dimensão material da economia ucraniana sob forte destruição física de infraestruturas."
+          "por_que_importa": "Ilustra o peso do comércio exterior e das rotas de escoamento marítimo na economia iraniana."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
-      "regiao": "Oriente Médio",
-      "titulo": "Atrito aeronaval em Ormuz e Basra em meio ao bloqueio econômico ao Irã",
+      "regiao": "Europa",
+      "titulo": "Acusações mútuas de ciberguerra alimentar e tensões no Oriente Médio",
       "paises_iso3": [
-        "IRN",
-        "SAU",
-        "YEM"
+        "FRA",
+        "IRN"
       ],
       "fontes_ids": [
         "N008",
-        "N050"
+        "N038"
       ],
       "fatos_verificaveis": [
-        "A coalizão liderada pela Arábia Saudita afirmou ter interceptado e destruído quatro drones disparados pelo grupo houthi contra a região de Riad, segundo a Al Jazeera.",
-        "O Irã declarou que pelo menos quatro navios petroleiros pegaram fogo ao atingir minas marinhas durante a travessia do Estreito de Ormuz, de acordo com a Al Jazeera.",
-        "Três petroleiros foram atacados por drones perto do porto iraquiano de Basra, segundo declaração de autoridade de segurança à Al Jazeera.",
-        "Forças armadas dos Estados Unidos mantêm bloqueio naval a portos iranianos e conduzem escoltas a navios no Estreito de Ormuz, reportou a Deutsche Welle.",
-        "O chefe de segurança do Irã prometeu vingança contra os EUA após a morte de três iranianos em ataque de drone no sul do Iraque, informou a Deutsche Welle."
+        "O presidente francês Emmanuel Macron cobrou de Masoud Pezeshkian o fim de supostas ações hostis, atribuindo à Guarda Revolucionária iraniana ciberataques contra sistemas de refrigeração de supermercados franceses em outubro.",
+        "Segundo a agência AFP citada pela Al Jazeera, os ataques elevaram temperaturas em centenas de refrigeradores, provocando o descarte de dezenas de milhões de dólares em alimentos, com episódios similares em 11 países europeus.",
+        "O presidente iraniano Masoud Pezeshkian rejeitou categoricamente as acusações, classificando-as como infundadas, e acusou a diplomacia francesa de aprofundar divergências.",
+        "A União Europeia impôs sanções a três iranianos e a uma entidade ligados à Guarda Revolucionária devido aos ataques cibernéticos."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A Al Jazeera relata os incidentes operacionais de drones e ataques a embarcações em formato de atualizações de conflito regional em tempo real. A Deutsche Welle privilegia o enquadramento analítico ocidental sobre a capacidade de sobrevivência do regime político e militar iraniano frente ao bloqueio e às sanções econômicas impostas pelos Estados Unidos.",
-      "citacao": "Iran says at least four oil tankers have hit sea mines",
+      "enquadramentos_comparados": "A mídia pública francesa enfatiza a denúncia de Macron contra ações hostis estatais iranianas em solo europeu. A Al Jazeera contextualiza a troca de acusações no conflito mais amplo entre EUA/Israel e Irã, ressaltando o bloqueio naval a portos iranianos, as disputas no Estreito de Ormuz e a retórica de sanções do chanceler francês em visita a Israel.",
+      "citacao": "urges Tehran to stop ‘hostile actions’ as Paris blames the IRGC",
       "citacao_fonte_id": "N008",
-      "contexto_historico": "O Estreito de Ormuz é um dos principais pontos de estrangulamento ('choke points') do comércio marítimo internacional de petróleo. Desde os confrontos deflagrados no início de 2026 envolvendo Estados Unidos, Israel e Irã, as tensões elevaram-se à imposição de bloqueio naval norte-americano contra portos iranianos, respondido por ações assimétricas navais e ataques de mísseis e drones promovidos pelo governo iraniano e por aliados regionais no Iraque e no Iêmen.",
-      "relacoes_de_trabalho": "Tripulações da marinha mercante civil, compostas majoritariamente por trabalhadores de nações periféricas, operam sob risco iminente de explosões em navios-tanque em zonas de conflito. No Irã e no Iêmen, sanções econômicas, bloqueios navais e inflação atingem diretamente a classe trabalhadora, cujos salários reais e acesso a bens essenciais de consumo são corroídos pela crise prolongada.",
+      "contexto_historico": "As tensões entre Paris e Teerã inserem-se no desgaste duradouro do Plano de Ação Conjunto Global (JCPOA) e no alinhamento crescente das potências europeias às sanções norte-americanas. O conflito armado iniciado em fevereiro, que opõe EUA e Israel ao Irã, transferiu a confrontação para o bloqueio de rotas marítimas estratégicas, como o Estreito de Ormuz, e a ciberguerra.",
+      "relacoes_de_trabalho": "Embora os despachos não detalhem a organização sindical dos setores atingidos, ataques à cadeia logística e de frio em redes de distribuição afetam a rotina e o trabalho operacional no varejo alimentar e na logística.",
+      "referencial": [
+        {
+          "ficha_id": "T024",
+          "conceito": "Antagonismo como uma forma da luta de contrários",
+          "autor": "Mao Tsé-Tung",
+          "obra": "Sobre a Contradição",
+          "ano": 1937,
+          "secao": "seção 7",
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm",
+          "trecho": "Antagonism is one form, but not the only form, of the struggle of opposites",
+          "idioma": "en",
+          "como_se_aplica": "Ajuda a compreender o confronto cibernético e diplomático como desdobramento antagônico do choque interestatal e militar entre potências ocidentais e o Estado iraniano."
+        }
+      ],
+      "contradicao_principal": "A oposição entre a estratégia ocidental de contenção e sanções econômicas contra o Irã e a resposta assimétrica atribuída a Teerã contra a infraestrutura e o comércio de países adversários.",
+      "analise_materialista": "A leitura materialista sugere que a guerra contemporânea expande alvos para a infraestrutura de circulação de mercadorias. A destruição de estoques de alimentos em redes varejistas — atribuída pela França à Guarda Revolucionária iraniana e negada por Teerã — atinge a cadeia de distribuição comercial. Paralelamente, as sanções da União Europeia e a manutenção de restrições econômicas pela França atuam como instrumentos de coerção econômica contra o Irã. O confronto cibernético reflete o transbordamento das tensões geopolíticas no Oriente Médio para a infraestrutura civil no centro capitalista.",
+      "explicacoes_alternativas": "Analistas de segurança estatal interpretam o caso como agressão híbrida e violação do direito internacional por um regime autoritário para coagir democracias ocidentais a recuarem em exigências de não proliferação nuclear.",
+      "hipoteses": [
+        "A sabotagem de refrigeração pode ter sido executada por atores estatais iranianos como retaliação tática ao apoio diplomático francês a Israel e às sanções da União Europeia.",
+        "Existe a possibilidade de ações de grupos cibernéticos autônomos ou terceirizados visando explorar a escalada de tensões entre Teerã e governos ocidentais."
+      ],
+      "limites_da_evidencia": "Os despachos não trazem provas forenses digitais de acesso público que vinculem tecnicamente os ataques à Guarda Revolucionária, apoiando-se exclusivamente em declarações oficiais e governamentais.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustada a análise materialista para explicitar que a atribuição dos ciberataques ao Irã é uma alegação francesa contestada por Teerã, evitando tratar o fato como inconteste.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N008",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "In call with Macron, Iranian president rejects cyberattack accusations",
+          "publicado": "2026-12-24",
+          "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
+        },
+        {
+          "id": "N038",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
+          "publicado": "2026-12-24",
+          "url": "https://www.france24.com/en/france/20261224-macron-condemns-tehran-hostile-actions-against-france-call-iranian-president-pezeshkian"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "FRA",
+          "pais": "France",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 67.9747342736055,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mostra a inserção comercial francesa e sua vulnerabilidade a choques logísticos e tensões geopolíticas."
+        },
+        {
+          "pais_iso3": "IRN",
+          "pais": "Iran, Islamic Rep.",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 52.6637572618075,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Evidencia o peso do comércio exterior na economia iraniana, sob impacto de bloqueios e sanções internacionais."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América do Norte",
+      "titulo": "Disputa intercapitalista sobre indicações geográficas na lei agrícola dos EUA",
+      "paises_iso3": [
+        "USA",
+        "FRA"
+      ],
+      "fontes_ids": [
+        "N031"
+      ],
+      "fatos_verificaveis": [
+        "Produtores de alimentos europeus contestaram uma cláusula em lei agrícola dos Estados Unidos sancionada pelo presidente Donald Trump.",
+        "A lei norte-americana visa autorizar produtores dos EUA a comercializar mercadorias no exterior sob nomes tradicionais como 'Brie', 'Camembert' e 'prosciutto'.",
+        "Produtores europeus alegam que a medida prejudica especialidades protegidas da Europa."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A emissora francesa France 24 enfatiza o protesto dos produtores agrícolas europeus diante do que consideram uma apropriação indevida de denominações tradicionais por lei dos EUA.",
+      "citacao": "European food producers on Thursday denounced a provision in a US farm law",
+      "citacao_fonte_id": "N031",
+      "contexto_historico": "A disputa sobre denominações de origem protegida (DOP) e indicações geográficas é um ponto histórico de fricção comercial entre União Europeia e Estados Unidos. Enquanto o modelo regulatório europeu protege denominações tradicionais, o agronegócio dos EUA trata tais nomes como termos genéricos e barreiras ao livre comércio.",
+      "relacoes_de_trabalho": "O atrito reflete estruturas produtivas distintas: na Europa, a defesa das denominações associa-se a produtores agrários e cooperativas; nos EUA, favorece corporações agroindustriais de grande escala intensivas em capital e trabalho assalariado.",
       "referencial": [
         {
           "ficha_id": "T013",
@@ -390,264 +659,29 @@
           "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
           "trecho": "given a cosmopolitan character to production and consumption in every country",
           "idioma": "en",
-          "como_se_aplica": "Elucida como a interrupção de gargalos comerciais marítimos atinge o caráter mundializado da circulação de mercadorias vitais."
-        },
-        {
-          "ficha_id": "T016",
-          "conceito": "Sistema mundial de opressão colonial e estrangulamento financeiro",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo (Prefácio às edições francesa e alemã)",
-          "ano": 1920,
-          "secao": "Prefácio",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/pref02.htm",
-          "trecho": "a world system of colonial oppression and of the financial strangulation",
-          "idioma": "en",
-          "como_se_aplica": "Aplica-se ao bloqueio naval e às sanções como ferramentas de asfixia econômica e coerção sobre o comércio exterior."
+          "como_se_aplica": "Auxilia a analisar como a concorrência no mercado mundial compele o agronegócio a derrubar barreiras locais de denominação para padronizar e expandir mercadorias globalmente."
         }
       ],
-      "contradicao_principal": "A disputa entre a tentativa dos EUA de policiar e asfixiar o comércio exterior iraniano e a resistência militar assimétrica de Teerã e de forças aliadas nas rotas marítimas.",
-      "analise_materialista": "Sob a ótica da economia política internacional, os ataques a petroleiros e os incidentes nos gargalos de Ormuz expressam o emprego da coerção armada sobre os canais vitais de circulação de mercadorias energéticas. O bloqueio naval e as sanções norte-americanas visam drenar as receitas externas e a reprodução orçamentária do Estado iraniano. Em contrapartida, as ações assimétricas atribuídas ao Irã e aos combatentes houthis – visando embarcações e alvos sauditas – operam como mecanismos de dissuasão econômica, elevando prêmios de seguro marítimo, encarecendo o frete global e expondo a vulnerabilidade de aliados de Washington. Conforme análises citadas nas fontes, a estrutura governamental em Teerã ampara-se em redes financeiras e comerciais paralelas ('trasti') ligadas aos Guardiães da Revolução para sustentar o aparato militar, enquanto o custo da asfixia material e do encarecimento de itens básicos recai sobre as camadas trabalhadoras comuns.",
-      "explicacoes_alternativas": "Abordagens com foco em dissuasão convencional argumentam que os disparos de drones e as ameaças no mar derivam de retaliações táticas pontuais a assassinatos seletivos e incursões militares estrangeiras, sem necessariamente obedecer a uma estratégia coordenada sobre o mercado de seguros e comércio marítimo.",
+      "contradicao_principal": "O conflito entre a defesa de monopólios de denominação geográfica por produtores europeus e o impulso de expansão comercial da agroindústria norte-americana.",
+      "analise_materialista": "Em análise preliminar, diante da escassez de detalhes do despacho, o conflito evidencia uma disputa comercial entre frações capitalistas dos EUA e da Europa sobre a apropriação de marcas e denominações de origem no mercado mundial. A legislação dos EUA busca desmantelar barreiras regulatórias europeias para expandir a comercialização de seus produtos alimentícios processados no exterior, desafiando a proteção de mercado concedida aos produtores tradicionais da Europa.",
+      "explicacoes_alternativas": "A ótica jurídica e de livre mercado norte-americana sustenta que termos como 'Brie' tornaram-se descritores genéricos de tipos de alimentos no mercado global, constituindo protecionismo injustificado as restrições europeias à rotulagem internacional.",
       "hipoteses": [
-        "A escalada de incidentes com petroleiros busca forçar petromonarquias vizinhas a pressionar os EUA por flexibilização do bloqueio.",
-        "Companhias de navegação internacional redirecionarão frotas ou demandarão maior escolta militar após a sequência de ataques em Ormuz e Basra."
+        "A cláusula da lei agrícola pode ser usada pelos EUA como moeda de troca regulatória em negociações tarifárias futuras com a União Europeia."
       ],
-      "limites_da_evidencia": "Os registros de petroleiros incendiados e de ataques com minas baseiam-se em comunicados unilaterais de autoridades iranianas e declarações de fontes de segurança iraquianas, carecendo de confirmação independente por seguradoras ou monitoramento naval internacional.",
-      "confianca": "média",
-      "revisao_notas": [
-        "Mantida a confiança média em razão da ausência de auditoria independente e do caráter unilateral das alegações estatais sobre minas marinhas.",
-        "Verificada exatidão da citação da Al Jazeera (Al Jazeera English) e conferidos os indicadores da tabela de dados oficiais para IRN, SAU e YEM.",
-        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
-      ],
-      "fontes": [
-        {
-          "id": "N008",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-          "publicado": "2026-12-24",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
-        },
-        {
-          "id": "N050",
-          "nome": "Deutsche Welle",
-          "campo": "Mídia pública ocidental (Alemanha)",
-          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
-          "titulo_original": "Iran-US conflict: Will tensions escalate again in 2027?",
-          "publicado": "2026-12-22",
-          "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-xml-mrss"
-        }
-      ],
-      "cobertura": {
-        "fontes": 2,
-        "artigos": 2,
-        "campos": 2
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "IRN",
-          "pais": "Iran, Islamic Rep.",
-          "indicador": "NY.GDP.MKTP.CD",
-          "nome_indicador": "PIB (US$ correntes)",
-          "valor": 443227989277.014,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Demonstra o porte da base econômica iraniana submetida a bloqueio naval e pressões financeiras externas."
-        },
-        {
-          "pais_iso3": "SAU",
-          "pais": "Saudi Arabia",
-          "indicador": "NY.GDP.MKTP.CD",
-          "nome_indicador": "PIB (US$ correntes)",
-          "valor": 1273554666666.67,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Indica a escala da economia saudita, cuja exportação energética depende da estabilidade das rotas de navegação."
-        },
-        {
-          "pais_iso3": "YEM",
-          "pais": "Yemen, Rep.",
-          "indicador": "SL.UEM.TOTL.ZS",
-          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
-          "valor": 17.322,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Evidencia a crise de emprego e a vulnerabilidade da força de trabalho no território de origem dos drones disparados."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Oriente Médio | América do Norte",
-      "titulo": "Alinhamento tático EUA-Israel e contenção temporária de ofensiva contra o Irã",
-      "paises_iso3": [
-        "USA",
-        "ISR",
-        "IRN"
-      ],
-      "fontes_ids": [
-        "N025",
-        "N051",
-        "N052",
-        "N054"
-      ],
-      "fatos_verificaveis": [
-        "O presidente dos EUA, Donald Trump, e o novo primeiro-ministro de Israel, Gadi Eisenkot, declararam em reunião em Mar-a-Lago que não há planos imediatos para novas ações militares contra o Irã, segundo relatos da BBC e NPR.",
-        "Eisenkot assumiu o comando do governo israelense substituindo Benjamin Netanyahu e considerou que transformar a mudança de regime no Irã em objetivo militar foi um erro estratégico, conforme noticiado pela BBC.",
-        "O ex-primeiro-ministro Netanyahu afirmou ter preparado um ataque maciço ao Irã antes de transmitir o cargo, alegação minimizada por Trump, segundo reportado pela NPR.",
-        "O Ministério da Defesa do Irã negou a busca por armas nucleares ou químicas, classificando as acusações de potências ocidentais como tentativas de justificar hostilidades prévias."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A mídia pública ocidental (BBC e NPR) enquadra a reunião pelo prisma do pragmatismo diplomático, da transição de liderança em Israel e da busca por estabilização tática. O Ministério da Defesa iraniano enquadra as alegações sobre armas como retórica bélica deliberada para encobrir fracassos estratégicos dos EUA e de Israel.",
-      "citacao": "We're not looking for anything immediate",
-      "citacao_fonte_id": "N025",
-      "contexto_historico": "A reunião ocorre após ataques conjuntos desencadeados por EUA e Israel contra o Irã em fevereiro de 2026, que resultaram na morte do Líder Supremo Ayatollah Ali Khamenei e na intensificação do conflito regional com impacto direto nas cotações mundiais de petróleo. A posse de Eisenkot em dezembro de 2026 encerrou o ciclo de Netanyahu em meio a contestações e protestos em Israel.",
-      "relacoes_de_trabalho": "A instabilidade militar e as ameaças a rotas energéticas no Oriente Médio afetam diretamente os custos de transporte global e a reprodução da força de trabalho via choques nos preços dos combustíveis.",
-      "referencial": [
-        {
-          "ficha_id": "T014",
-          "conceito": "Imperialismo como estágio monopolista do capitalismo",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 7",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
-          "trecho": "imperialism is the monopoly stage of capitalism",
-          "idioma": "en",
-          "como_se_aplica": "A concertação militar entre EUA e Israel expressa o alinhamento de forças imperialistas na disputa pela hegemonia e controle estratégico de recursos na periferia."
-        }
-      ],
-      "contradicao_principal": "A oposição entre o projeto imperialista de dominação geopolítica e controle energético no Oriente Médio por EUA e Israel e a soberania do Irã e povos regionais.",
-      "analise_materialista": "A sinalização de que não haverá ação militar imediata contra o Irã representa um reajuste tático na gestão da dominação geopolítica no Oriente Médio. O custo econômico de um conflito aberto irrestrito impõe limites materiais ao capital financeiro e industrial do centro imperialista, visto que escaladas militares descontroladas ameaçam a estabilidade de fluxos energéticos globais. A transição de governo em Tel Aviv permitiu substituir a retórica de mudança direta de regime por uma postura de contenção e estrangulamento econômico. A mediação do Estado norte-americano busca harmonizar a projeção de poder militar com a preservação de patamares operacionais de preços de commodities estratégicas, evitando choques inflacionários desestabilizadores nas economias centrais.",
-      "explicacoes_alternativas": "A análise liberal-institucional argumenta que a moderação decorre da liderança técnica de Eisenkot, que busca uma abordagem prudente baseada em cálculo de risco institucional, distanciando-se do personalismo de Netanyahu.",
-      "hipoteses": [
-        "A pausa temporária em operações militares de grande porte visa permitir a recomposição de arsenais e a consolidação da sustentação política interna do novo governo israelense."
-      ],
-      "limites_da_evidencia": "A cobertura provém exclusivamente de veículos públicos ocidentais; faltam relatórios independentes e confirmação das tratativas por autoridades iranianas.",
-      "confianca": "média",
-      "revisao_notas": [
-        "Rebaixada a confiança de alta para média devido à ausência de fontes de outros campos midiáticos para triangulação.",
-        "Ajustado o status de checagem para parcialmente corroborado, pois as fontes disponíveis pertencem ao mesmo campo institucional (mídia pública ocidental).",
-        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
-      ],
-      "fontes": [
-        {
-          "id": "N025",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "publicado": "2026-12-23",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "N051",
-          "nome": "NPR World",
-          "campo": "Mídia pública ocidental (EUA)",
-          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-          "publicado": "2026-12-23",
-          "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
-        },
-        {
-          "id": "N052",
-          "nome": "NPR World",
-          "campo": "Mídia pública ocidental (EUA)",
-          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-          "publicado": "2026-12-23",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump"
-        },
-        {
-          "id": "N054",
-          "nome": "NPR World",
-          "campo": "Mídia pública ocidental (EUA)",
-          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-          "publicado": "2026-12-23",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
-        }
-      ],
-      "cobertura": {
-        "fontes": 2,
-        "artigos": 4,
-        "campos": 2
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "IRN",
-          "pais": "Iran, Islamic Rep.",
-          "indicador": "SL.UEM.TOTL.ZS",
-          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
-          "valor": 8.301,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Ilustra o nível de desemprego na economia iraniana submetida a sanções e agressões militares."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "América Latina",
-      "titulo": "Paralisação da mina Los Bronces e as contradições do extrativismo no Chile",
-      "paises_iso3": [
-        "CHL"
-      ],
-      "fontes_ids": [
-        "N013"
-      ],
-      "fatos_verificaveis": [
-        "Órgãos reguladores do Chile ordenaram o fechamento temporário da mina de cobre Los Bronces, operada pela transnacional britânica Anglo American, devido a poluição hídrica, segundo a Al Jazeera.",
-        "Descargas de efluentes ácidos e residuais atingiram o córrego San Francisco e o rio Mapocho, comprometendo a água que abastece a região metropolitana de Santiago, conforme a Al Jazeera.",
-        "Executivos da Anglo American enfrentam queixa-crime por crimes ambientais e por não notificarem formalmente as autoridades sobre as descargas iniciadas em novembro, segundo a Al Jazeera.",
-        "As ações da mineradora na Bolsa de Londres acumularam queda de 4,3% em cinco dias de negociação antes de registrar modesta recuperação, de acordo com a Al Jazeera."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A Al Jazeera destaca a gravidade do desastre ambiental no abastecimento de Santiago e a responsabilização criminal de executivos estrangeiros pelas autoridades chilenas.",
-      "citacao": "This is the greatest environmental tragedy the country has ever experienced",
-      "citacao_fonte_id": "N013",
-      "contexto_historico": "O Chile é o maior produtor global de cobre, setor extrativo estrutural para as contas externas do país, marcado por contínuas disputas pelo uso intensivo de água e impactos sobre ecossistemas e populações urbanas e rurais.",
-      "relacoes_de_trabalho": "Trabalhadores da mineração e populações urbanas periféricas suportam os riscos socioambientais da extração mineral, enquanto a riqueza gerada é apropriada por acionistas corporativos internacionais.",
-      "referencial": [
-        {
-          "ficha_id": "T015",
-          "conceito": "Exportação de capital",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 4",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch04.htm",
-          "trecho": "Typical of the latest stage of capitalism, when monopolies rule, is the export of capital",
-          "idioma": "en",
-          "como_se_aplica": "A atuação da empresa britânica exemplifica a exportação de capital das economias centrais para a exploração de recursos naturais na periferia."
-        }
-      ],
-      "contradicao_principal": "A contradição entre o imperativo de rentabilidade do capital minerador transnacional e a garantia das condições materiais básicas de reprodução da vida e consumo hídrico da população.",
-      "analise_materialista": "Análise preliminar baseada em fonte única. A paralisação da mina Los Bronces evidencia as contradições do extrativismo mineral no Chile. A busca de lucro pela transnacional Anglo American resultou no descarte indevido de efluentes tóxicos, afetando a água que abastece Santiago e transferindo os custos socioambientais à população. A intervenção estatal busca mitigar a crise de legitimidade e proteger a reprodução da força de trabalho local sem alterar a inserção dependente do país na divisão internacional do trabalho.",
-      "explicacoes_alternativas": "A narrativa corporativa sustenta que o evento decorreu de uma falha elétrica pontual e imprevista nos sistemas de bombeamento, devendo ser resolvido por meio de reparos técnicos, compliance e indenizações.",
-      "hipoteses": [
-        "A desvalorização das ações corporativas na Bolsa de Londres motivou o deslocamento imediato do CEO ao Chile para negociar reparações e mitigar riscos de cassação definitiva de licenças."
-      ],
-      "limites_da_evidencia": "A análise fundamenta-se em um único despacho de imprensa; faltam relatórios periciais independentes e posições formais dos sindicatos de mineradores.",
+      "limites_da_evidencia": "A notícia consiste em um resumo de frase única, sem citar quais associações patronais europeias se manifestaram ou os detalhes técnicos do texto legislativo aprovado.",
       "confianca": "baixa",
       "revisao_notas": [
-        "Reduzida a extensão da análise materialista para 79 palavras, em conformidade com a limitação exigida para itens de fonte única e evidência escassa.",
-        "Rebaixada a confiança de média para baixa devido à cobertura basear-se exclusivamente em um único despacho da imprensa."
+        "Reduzida a extensão da análise materialista para menos de 80 palavras e marcada explicitamente como preliminar devido à escassez de dados do despacho único."
       ],
       "fontes": [
         {
-          "id": "N013",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Chile shuts down major copper mine amid environmental contamination crisis",
-          "publicado": "2026-12-23",
-          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss"
+          "id": "N031",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+          "publicado": "2026-12-24",
+          "url": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names"
         }
       ],
       "cobertura": {
@@ -658,39 +692,50 @@
       "citacao_verificada": true,
       "dados": [
         {
-          "pais_iso3": "CHL",
-          "pais": "Chile",
-          "indicador": "NE.TRD.GNFS.ZS",
-          "nome_indicador": "Comércio exterior (% do PIB)",
-          "valor": 64.984377042281,
+          "pais_iso3": "USA",
+          "pais": "United States",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 30769700000000,
           "ano": "2025",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Demonstra a elevadíssima exposição e dependência da economia chilena em relação ao comércio exterior e à exportação de matérias-primas."
+          "por_que_importa": "Demonstra a magnitude econômica da potência que busca impor acesso de suas corporações agrícolas aos mercados externos."
+        },
+        {
+          "pais_iso3": "FRA",
+          "pais": "France",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 9.44825872361663,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Situa o peso da indústria de transformação francesa, na qual o setor de laticínios e processamento alimentar tem relevância expressiva."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
       "regiao": "Ásia",
-      "titulo": "Ataque a projeto de mineração no Paquistão evidencia contradições entre capital extrativo e demandas locais",
+      "titulo": "Extrativismo mineral no Baluchistão e contradições do capital transnacional no Paquistão",
       "paises_iso3": [
         "PAK"
       ],
       "fontes_ids": [
-        "N039"
+        "N043"
       ],
       "fatos_verificaveis": [
-        "Ataque armado ao projeto de mineração de cobre e ouro em Reko Diq, operado pela empresa canadense Barrick Mining no Baluchistão, resultou em oito reféns mortos e na evacuação de funcionários (segundo a Deutsche Welle).",
-        "O governo do Paquistão busca expandir suas exportações minerais no longo prazo como estratégia para diversificar a economia nacional (segundo a Deutsche Welle).",
-        "O arcabouço regulatório proposto pelo governo central em 2025 para harmonizar normas minerárias é criticado por analistas por centralizar o controle de recursos em Islamabad (segundo a Deutsche Welle)."
+        "O governo do Paquistão projeta expandir suas exportações minerais para US$ 14 bilhões até 2039, frente a um patamar atual inferior a US$ 1 bilhão, segundo a Deutsche Welle.",
+        "Um ataque ao projeto de cobre e ouro Reko Diq, operado pela empresa canadense Barrick Mining no Baluchistão, causou a morte de oito reféns e a evacuação de funcionários estrangeiros, segundo a Deutsche Welle.",
+        "A província do Baluchistão possui recursos minerais abundantes, mas permanece entre as regiões mais pobres do Paquistão, com histórico de conflito por autonomia e controle de recursos.",
+        "O National Minerals Harmonisation Framework de 2025 é criticado por economistas por concentrar o controle regulatório das concessões minerais no governo central em Islamabad."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A cobertura da Deutsche Welle contrapõe a narrativa oficial paquistanesa de atração de capital externo para desenvolvimento de infraestrutura e empregos às críticas de analistas e separatistas locais, que apontam a extração de recursos como processo desprovido de retorno social para as populações do Baluchistão.",
-      "citacao": "mining becomes synonymous with exploitation",
-      "citacao_fonte_id": "N039",
-      "contexto_historico": "A província do Baluchistão é marcada por décadas de conflito motivado por reivindicações de autonomia política, representação e controle local sobre os recursos naturais, situando-se como uma das regiões economicamente mais desfavoráveis do Paquistão.",
-      "relacoes_de_trabalho": "As operações de mineração transnacionais contratam quadros técnicos e operacionais sob elevados riscos de segurança, em um contexto regional caracterizado por escassez de empregos formais e precarização das condições de vida.",
+      "enquadramentos_comparados": "A Deutsche Welle contrapõe a meta estatal de atração de investimentos para a transição energética global às denúncias de analistas sobre militarização da segurança local e centralização do controle de recursos provinciais em Islamabad.",
+      "citacao": "A security-led approach can protect a mining site temporarily",
+      "citacao_fonte_id": "N043",
+      "contexto_historico": "O Baluchistão enfrenta conflitos de longa data decorrentes de demandas por autonomia política e repartição das receitas de recursos naturais. O avanço de megaprojetos extrativos por corporações estrangeiras sob mediação de Islamabad reacende contestações sobre a divisão territorial do desenvolvimento.",
+      "relacoes_de_trabalho": "O setor minerador de enclave gera restritos postos de trabalho qualificados na região, mantendo a maior parte da população em posições vulneráveis. A ausência de capacidade interna de processamento limita a retenção local de valor gerado.",
       "referencial": [
         {
           "ficha_id": "T015",
@@ -702,24 +747,24 @@
           "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch04.htm",
           "trecho": "Typical of the latest stage of capitalism, when monopolies rule, is the export of capital",
           "idioma": "en",
-          "como_se_aplica": "A atuação de mineradoras transnacionais expressa a exportação de capital das economias centrais rumo à periferia em busca de matérias-primas estratégicas."
+          "como_se_aplica": "Auxilia a compreender o papel do investimento corporativo transnacional direcionado à extração de matérias-primas na periferia."
         }
       ],
-      "contradicao_principal": "A oposição entre a necessidade de atração de capital estrangeiro pelo Estado central e o pleito de autonomia socioeconômica e territorial das populações provinciais do Baluchistão.",
-      "analise_materialista": "Análise preliminar (fonte única): a exploração mineral no Baluchistão insere a região como fornecedora de matérias-primas na divisão internacional do trabalho. A centralização regulatória promovida por Islamabad busca atrai capital transnacional para obter divisas. Sem contrapartida visível em investimentos públicos locais, a extração é percebida como pilhagem territorial, o que impulsiona a mobilização de queixas por grupos separatistas armados.",
-      "explicacoes_alternativas": "A abordagem liberal sustentaria que o estabelecimento de segurança jurídica e a padronização regulatória são medidas necessárias para atrair o capital privado indispensável ao desenvolvimento econômico e à criação de empregos na região.",
+      "contradicao_principal": "Contradição entre a necessidade do capital transnacional e do Estado central de apropriar-se de recursos minerais e a demanda comunitária por controle territorial e redistribuição social da riqueza.",
+      "analise_materialista": "Esta análise preliminar indica que a estratégia de Islamabad busca conectar minérios do Baluchistão às cadeias de transição energética. O modelo extrativo de enclave prioriza a remessa de valor a investidores externos e ao Tesouro central, enquanto leis de harmonização centralizam decisões regulatórias. A resistência local e os ataques armados expressam a contradição entre a apropriação dos recursos por capitais estrangeiros e as demandas das populações provinciais marginalizadas.",
+      "explicacoes_alternativas": "A perspectiva liberal defende que a violência decorre de déficits de governança e insegurança jurídica, que dificultam a entrada de capital privado capaz de infraestruturar a região.",
       "hipoteses": [
-        "A centralização regulatória promovida por Islamabad tende a aumentar os conflitos institucionais e a resistência provincial caso não haja repasse efetivo de receitas."
+        "A centralização regulatória pelo governo federal visa dar segurança jurídica a investidores transnacionais reduzindo a ingerência provincial."
       ],
-      "limites_da_evidencia": "Disponibilidade de apenas um veículo noticioso (DW), impossibilitando o confronto direto de visões com mídias locais ou independentes do Paquistão.",
+      "limites_da_evidencia": "Baseado em um único despacho jornalístico sem acesso aos balanços corporativos da Barrick Mining ou a dados fiscais locais consolidados.",
       "confianca": "baixa",
       "revisao_notas": [
-        "Condensada a análise materialista para adequação à regra de evidência escassa (fonte única).",
-        "Rebaixada a confiança de média para baixa por contar com apenas um despacho noticioso sem confirmação cruzada."
+        "Rebaixada a confiança para baixa devido à dependência de fonte única (Deutsche Welle).",
+        "Ajustada a análise materialista para marcar explicitamente o caráter preliminar e respeitar o limite de 80 palavras para evidência escassa."
       ],
       "fontes": [
         {
-          "id": "N039",
+          "id": "N043",
           "nome": "Deutsche Welle",
           "campo": "Mídia pública ocidental (Alemanha)",
           "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
@@ -738,40 +783,42 @@
         {
           "pais_iso3": "PAK",
           "pais": "Pakistan",
-          "indicador": "NE.TRD.GNFS.ZS",
-          "nome_indicador": "Comércio exterior (% do PIB)",
-          "valor": 27.215097355512,
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 55.5130260022914,
           "ano": "2025",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Demonstra a participação do comércio exterior na economia do Paquistão."
+          "por_que_importa": "Demonstra a predominância de ocupações vulneráveis na estrutura ocupacional do Paquistão."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
       "regiao": "Oriente Médio",
-      "titulo": "Intensificação de protestos no Líbano expõe pressões geopolíticas e desarmamento em contexto de crise",
+      "titulo": "Coordenação estratégica entre EUA e Israel e perpetuação do controle territorial em Gaza",
       "paises_iso3": [
-        "LBN",
-        "ISR"
+        "ISR",
+        "PSE",
+        "USA"
       ],
       "fontes_ids": [
-        "N021",
-        "N047"
+        "N049",
+        "N058",
+        "N059"
       ],
       "fatos_verificaveis": [
-        "Apoiadores do Hezbollah realizaram manifestações e bloqueios de vias e do acesso ao aeroporto internacional de Beirute em protesto contra ações do governo libanês (segundo a BBC e a DW).",
-        "O governo do Líbano instaurou procedimentos judiciais contra indivíduos, incluindo membros do Hezbollah, pela apreensão de explosivos (meia tonelada segundo a BBC; cerca de 800 kg segundo a DW).",
-        "O desarmamento do Hezbollah é exigência vinculada ao cessar-fogo de novembro de 2024 e condicionalidade imposta por doadores internacionais para envio de ajuda à reconstrução (segundo a DW).",
-        "Forças militares de Israel permanecem no sul do Líbano (segundo a BBC e a DW)."
+        "O primeiro-ministro de Israel, Gadi Eisenkot, reuniu-se com o presidente dos EUA, Donald Trump, na Flórida para alinhar posições sobre o plano para Gaza, a retirada de tropas da Síria e a política em relação ao Irã, segundo a NPR e a Deutsche Welle.",
+        "O processo de cessar-fogo em Gaza permanece paralisado, com o governo de Israel condicionando a reconstrução e a entrada de suprimentos ao desarme e demilitarização da região, segundo a Deutsche Welle.",
+        "Mais de 1.700 pessoas morreram na Faixa de Gaza desde o início do cessar-fogo de outubro de 2025, conforme dados do Ministério da Saúde de Gaza citados pela Deutsche Welle.",
+        "As restrições e a presença militar direta de Israel abrangem entre 65% e 70% do território de Gaza, de acordo com estimativas da OCHA e de autoridades israelenses reportadas pela DW."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "BBC e DW enquadram a crise sob o prisma da estabilidade institucional do Estado libanês e da pressão de doadores internacionais, enquanto registram a posição do Hezbollah de recusa ao desarmamento sob justificativa da manutenção de forças israelenses no sul do Líbano.",
-      "citacao": "Hezbollah will take every measure necessary to protect Lebanon on all fronts",
-      "citacao_fonte_id": "N047",
-      "contexto_historico": "O Líbano atravessa grave crise socioeconômica prolongada, agravada pela destruição de infraestruturas em conflitos com Israel e pelo modelo de partilha sectária do poder político nacional.",
-      "relacoes_de_trabalho": "A população libanesa enfrenta elevados níveis de desemprego e deterioração das condições de vida, agravados pelo colapso de serviços básicos e pela dependência de ajuda financeira externa.",
+      "enquadramentos_comparados": "A Deutsche Welle detalha o impacto social e a paralisação econômica vivida pelos moradores de Gaza, enquanto a NPR foca os desdobramentos diplomáticos em Washington e a acomodação política no governo de Israel.",
+      "citacao": "Life is miserable in every sense of the word",
+      "citacao_fonte_id": "N049",
+      "contexto_historico": "A Faixa de Gaza vivencia contínuo bloqueio econômico e fragmentação territorial. O traçado do cessar-fogo de 2025 (Linha Amarela) foi progressivamente alterado pela expansão do controle militar sobre o solo.",
+      "relacoes_de_trabalho": "O bloqueio de materiais de construção e insumos paralisou a atividade produtiva local, convertendo a força de trabalho de Gaza em dependente de ajuda humanitária e trabalhos de subsistência de baixíssima remuneração.",
       "referencial": [
         {
           "ficha_id": "T037",
@@ -783,401 +830,411 @@
           "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
           "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
           "idioma": "en",
-          "como_se_aplica": "O condicionamento da ajuda financeira de reconstrução à liquidação do aparato armado do grupo reflete a tutela de poderes externos sobre um Estado em crise."
+          "como_se_aplica": "Auxilia no exame da submissão de territórios sem soberania efetiva a controle militar e econômico externo."
         }
       ],
-      "contradicao_principal": "A oposição entre as exigências de doadores externos para a consolidação do monopólio estatal das armas e a resistência do Hezbollah apoiada em sua base social comunitária.",
-      "analise_materialista": "A análise materialista destaca como a soberania do Estado libanês se encontra limitada tanto pela presença militar israelense no sul quanto pela dependência de capitais externos para a reconstrução. Potências ocidentais e governos do Golfo utilizam a ajuda financeira como alavanca coercitiva para impor o desarmamento do Hezbollah. O grupo mobiliza sua base comunitária nas ruas para elevar o custo político do governo, visando garantir sua sobrevivência política sem precipitar confronto militar direto.",
-      "explicacoes_alternativas": "A perspectiva institucionalista argumenta que o monopólio estatal do uso da força é requisito indispensável para a restauração da estabilidade política, o cumprimento dos acordos internacionais e a atração de investimentos necessários à recuperação econômica.",
+      "contradicao_principal": "Contradição entre o projeto geopolítico-militar de controle territorial imposto por Israel e pelos EUA e as condições mínimas de sobrevivência da população palestina.",
+      "analise_materialista": "A aproximação entre a administração Trump e o governo Eisenkot reflete a busca por estabilização geopolítica sem alterar a dominação territorial. Ao exigir a demilitarização total prévia como condição para a reconstrução, a aliança estabelece um obstáculo formal que perpetua o bloqueio econômico sobre Gaza. Com cerca de dois terços do solo sob controle militar direto, inviabiliza-se a reprodução autônoma da vida social. A leitura materialista indica que a concertação diplomática atua no gerenciamento da ocupação sem solucionar a assimetria de poder subjacente.",
+      "explicacoes_alternativas": "A perspectiva diplomática institucional sustenta que a estagnação do cessar-fogo deriva do não cumprimento das cláusulas de desarmamento por grupos armados palestinos.",
       "hipoteses": [
-        "O Hezbollah continuará empregando a mobilização popular como ferramenta de barganha política para evitar ações de força do exército libanês e manter seu papel no cenário institucional."
+        "A redefinição da assistência militar dos EUA a Israel visa transitar para acordos bilaterais de defesa com menor custo político perante o eleitorado norte-americano."
       ],
-      "limites_da_evidencia": "A ausência de fontes locais independentes libanesas limita a verificação direta dos bastidores das negociações entre o governo e as lideranças comunitárias.",
+      "limites_da_evidencia": "As reportagens dependem de declarações oficiais e analistas, sem acesso ao teor integral das reuniões do Conselho de Paz ou aos registros diretos de lideranças locais.",
       "confianca": "média",
       "revisao_notas": [
-        "Registrada a divergência pontual entre BBC (meia tonelada) e DW (cerca de 800 kg) sobre a quantidade de explosivos apreendidos.",
-        "Ajustada a citação direta para trecho contínuo literal de Deutsche Welle com 12 palavras.",
-        "Ajustada a confiança de alta para média devido à dependência exclusiva de agências de notícias ocidentais sem acesso a documentos diretos do governo libanês.",
+        "Removida a referência indevida ao termo 'anglo-americano' no título, pois o Reino Unido não consta nas evidências.",
+        "Rebaixada a confiança de alta para média em razão da ausência de registros diretos das partes em Gaza sobre as negociações.",
         "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
       ],
       "fontes": [
         {
-          "id": "N021",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-          "publicado": "2026-12-23",
-          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "N047",
+          "id": "N049",
           "nome": "Deutsche Welle",
           "campo": "Mídia pública ocidental (Alemanha)",
           "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
-          "titulo_original": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+          "titulo_original": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
           "publicado": "2026-12-22",
-          "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-xml-mrss"
+          "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N058",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+          "publicado": "2026-12-23",
+          "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+        },
+        {
+          "id": "N059",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
+          "publicado": "2026-12-23",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump"
         }
       ],
       "cobertura": {
         "fontes": 2,
-        "artigos": 2,
+        "artigos": 3,
         "campos": 2
       },
       "citacao_verificada": true,
       "dados": [
         {
-          "pais_iso3": "LBN",
-          "pais": "Lebanon",
+          "pais_iso3": "PSE",
+          "pais": "West Bank and Gaza",
           "indicador": "SL.UEM.TOTL.ZS",
           "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
-          "valor": 10.985,
-          "ano": "2023",
+          "valor": 24.42,
+          "ano": "2022",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Indica a taxa de desemprego e a vulnerabilidade social da população libanesa."
+          "por_que_importa": "Exibe o elevado desemprego estrutural nos territórios palestinos sob cerco econômico."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
-      "regiao": "Global",
-      "titulo": "EUA ampliam controles de exportação de IA e semicondutores contra a China",
+      "regiao": "África",
+      "titulo": "Conflito armado e deslocamento populacional no Sudão",
       "paises_iso3": [
-        "USA",
-        "CHN"
+        "SDN"
       ],
       "fontes_ids": [
-        "N056",
-        "N060"
-      ],
-      "fatos_verificaveis": [
-        "O Congresso dos EUA aprovou um pacote legislativo que intensifica restrições de exportação de chips avançados e equipamentos de fabricação de semicondutores contra a China, aguardando sanção presidencial (segundo a NPR).",
-        "O Ministério do Comércio da China alertou sobre contramedidas para proteger suas empresas e acusou os EUA de buscarem um monopólio tecnológico (segundo a NPR).",
-        "O presidente Donald Trump referiu-se aos chips produzidos em Taiwan como 'feitos na China', gerando reação do governo de Taiwan e manifestações da mídia estatal chinesa (segundo a NPR)."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A NPR apresenta as medidas dos EUA sob a ótica da manutenção da liderança tecnológica e segurança nacional, enquanto retrata a reação chinesa como denúncia de restrições arbitrárias. A mídia estatal chinesa enquadrou as falas de Trump como recuo no apoio a Taiwan, ao passo que o governo taiwanês reiterou sua separação em relação a Pequim e seu papel na cadeia global de suprimentos.",
-      "citacao": "imposing frantic restrictions and barriers on cooperation in technology sectors",
-      "citacao_fonte_id": "N056",
-      "contexto_historico": "Desde a aprovação do CHIPS and Science Act e de sucessivas restrições de exportação, os EUA buscam conter o avanço chinês no setor de semicondutores avançados e inteligência artificial. A cadeia de valor de microchips, fortemente dependente do design estadunidense, da fotolitografia holandesa e da fundição em Taiwan, converteu-se no centro da competição geopolítica contemporânea.",
-      "relacoes_de_trabalho": "A produção de chips e o desenvolvimento de IA apoiam-se em uma divisão internacional do trabalho que combina engenharia de alta qualificação em centros de pesquisa com trabalho especializado e intensivo em capital em polos fabris específicos.",
-      "referencial": [
-        {
-          "ficha_id": "T014",
-          "conceito": "Imperialismo como estágio monopolista do capitalismo",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 7",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
-          "trecho": "imperialism is the monopoly stage of capitalism",
-          "idioma": "en",
-          "como_se_aplica": "O conceito de monopólio serve como chave analítica para interpretar a tentativa de controle sobre tecnologias críticas de semicondutores e IA como salvaguarda de posições hegemônicas no mercado mundial."
-        }
-      ],
-      "contradicao_principal": "A oposição entre a tentativa das corporações e do Estado norte-americano de monopolizar forças produtivas tecnológicas avançadas e o esforço chinês de desenvolver autonomia tecnológica.",
-      "analise_materialista": "Sob a perspectiva materialista, o endurecimento dos controles de exportação reflete a tentativa de salvaguardar rendas monopolistas associadas à propriedade intelectual e à infraestrutura de computação de alto desempenho, decisivas para a acumulação de capital e para a capacidade estatal. A tentativa de restringir a venda de equipamentos de fotolitografia da holandesa ASML expõe o uso de coerção regulatória sobre fornecedores internacionais para barrar concorrentes. A leitura materialista sugere que as sanções impulsionam o investimento estatal na China para substituição de importações e autonomia industrial, embora analistas apontem riscos de atrasos temporários no setor de IA.",
-      "explicacoes_alternativas": "A perspectiva de segurança nacional sustenta que os controles de exportação são salvaguardas regulatórias necessárias para mitigar riscos de uso militar da inteligência artificial por concorrentes estratégicos.",
-      "hipoteses": [
-        "A intensificação dos controles norte-americanos pode acelerar a destinação de subsídios estatais chineses para o desenvolvimento de equipamentos de fotolitografia sem componentes norte-americanos."
-      ],
-      "limites_da_evidencia": "Faltam detalhes sobre o texto final aprovado pelo Congresso norte-americano e os prazos de implementação das exigências de verificação geográfica.",
-      "confianca": "média",
-      "revisao_notas": [
-        "Ajustada a redação da análise materialista para assegurar tom analítico adequado e atribuir alegações específicas às fontes."
-      ],
-      "fontes": [
-        {
-          "id": "N056",
-          "nome": "NPR World",
-          "campo": "Mídia pública ocidental (EUA)",
-          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-          "publicado": "2026-12-22",
-          "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
-        },
-        {
-          "id": "N060",
-          "nome": "NPR World",
-          "campo": "Mídia pública ocidental (EUA)",
-          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-          "publicado": "2026-12-21",
-          "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
-        }
-      ],
-      "cobertura": {
-        "fontes": 1,
-        "artigos": 2,
-        "campos": 1
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "USA",
-          "pais": "United States",
-          "indicador": "NE.TRD.GNFS.ZS",
-          "nome_indicador": "Comércio exterior (% do PIB)",
-          "valor": 25.0160172978284,
-          "ano": "2024",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Ilustra a inserção do comércio exterior na economia dos EUA no contexto de escalada de restrições comerciais."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Europa",
-      "titulo": "Explosão em fábrica na Sérvia atrita relações diplomáticas com a Rússia",
-      "paises_iso3": [
-        "SRB",
-        "RUS",
-        "UKR"
-      ],
-      "fontes_ids": [
-        "N038"
-      ],
-      "fatos_verificaveis": [
-        "Uma explosão em uma fábrica de explosivos na Sérvia matou pelo menos 20 pessoas (segundo a France 24).",
-        "Surgiram alegações de envolvimento russo no incidente, em meio a acusações de Moscou de que empresas sérvias estariam fornecendo munições secretamente à Ucrânia via países da OTAN (segundo a France 24)."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A France 24 enfatiza as tensões nas relações históricas entre Moscou e Belgrado, destacando suspeitas de sabotagem e a contrariedade russa quanto ao fornecimento indireto de munições às forças ucranianas.",
-      "citacao": "killed at least 20 people at a Serbian explosives factory",
-      "citacao_fonte_id": "N038",
-      "contexto_historico": "A Sérvia busca equilibrar laços históricos e acordos de fornecimento energético com a Rússia com planos de integração econômica à União Europeia, o que gera frequentes pressões sobre sua indústria de defesa e sua diplomacia.",
-      "relacoes_de_trabalho": "Trabalhadores da indústria militar e de explosivos na Europa Oriental estão submetidos a elevadas exigências de produtividade e a riscos operacionais intensificados pela demanda de suprimentos de guerra.",
-      "referencial": [],
-      "contradicao_principal": "A contradição entre os interesses de frações industriais de defesa da Sérvia em comercializar artefatos em mercados ocidentais e as exigências diplomáticas de neutralidade impostas por Moscou.",
-      "analise_materialista": "Análise preliminar: diante da escassez de evidências provenientes de uma única matéria curta, o evento indica como a demanda por munições pressiona a produção industrial sérvia. A suposta triangulação de suprimentos via OTAN sugere a atração do capital industrial por mercados centrais pagantes, criando atritos geopolíticos com a Rússia. Contudo, a ausência de investigações conclusivas limita asserções mais amplas.",
-      "explicacoes_alternativas": "Análises técnicas de segurança industrial apontam que o evento pode ter decorrido de falha operacional ou violação acidental de protocolos de manuseio de material explosivo.",
-      "hipoteses": [
-        "O incidente pode levar o governo sérvio a endurecer a fiscalização sobre contratos de exportação e a segurança de instalações de material bélico."
-      ],
-      "limites_da_evidencia": "A notícia traz dados sucintos e não cita laudos periciais ou conclusões de investigações oficiais sobre as causas da explosão.",
-      "confianca": "baixa",
-      "revisao_notas": [
-        "Análise mantida em formato curto e estritamente preliminar devido à escassez de detalhes na fonte única."
-      ],
-      "fontes": [
-        {
-          "id": "N038",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
-          "publicado": "2026-12-23",
-          "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia"
-        }
-      ],
-      "cobertura": {
-        "fontes": 1,
-        "artigos": 1,
-        "campos": 1
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "SRB",
-          "pais": "Serbia",
-          "indicador": "NV.IND.MANF.ZS",
-          "nome_indicador": "Indústria de transformação (% do PIB)",
-          "valor": 12.2352326268248,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Mede o peso da indústria de transformação na economia sérvia."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Ásia",
-      "titulo": "Expansão nuclear norte-coreana e dissuasão estratégica",
-      "paises_iso3": [
-        "PRK"
-      ],
-      "fontes_ids": [
-        "N057"
-      ],
-      "fatos_verificaveis": [
-        "Segundo a NPR, Kim Jong Un convocou a expansão das forças nucleares da Coreia do Norte durante reunião plenária do Comitê Central do Partido dos Trabalhadores.",
-        "A matéria da NPR relata que Pyongyang mantém o compromisso com o fortalecimento de sua capacidade nuclear e recusa pressões externas contra seu status estratégico."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A NPR enquadra a declaração como uma postura ameaçadora à estabilidade regional e aos aliados dos Estados Unidos, enfatizando o desvio de recursos materiais para o setor bélico e a rejeição da desnuclearização.",
-      "citacao": "unconditional development-oriented line of bolstering up the nuclear forces",
-      "citacao_fonte_id": "N057",
-      "contexto_historico": "A península coreana permanece sob regime de armistício desde 1953, marcada por maciça presença militar dos EUA no Sul. O programa nuclear de Pyongyang consolidou-se nas últimas décadas como mecanismo de dissuasão e garantia de soberania contra potenciais intervenções e o regime de sanções ocidentais.",
-      "relacoes_de_trabalho": "A mobilização do trabalho social na Coreia do Norte é direcionada prioritariamente pelo Estado para o complexo industrial-militar e obras de infraestrutura, sob condições de escassez de insumos provocadas por sanções internacionais.",
-      "referencial": [
-        {
-          "ficha_id": "T014",
-          "conceito": "Imperialismo como estágio monopolista do capitalismo",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 7",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
-          "trecho": "imperialism is the monopoly stage of capitalism",
-          "idioma": "en",
-          "como_se_aplica": "O conceito de imperialismo e rivalidade entre blocos permite analisar como disputas geopolíticas e pressões de potências centrais levam Estados periféricos ou isolados a investir em capacidade de defesa dissuasória."
-        }
-      ],
-      "contradicao_principal": "A contradição entre a busca por segurança e dissuasão militar de Pyongyang e o sistema de sanções e cerco militar encabeçado pelos Estados Unidos e seus aliados.",
-      "analise_materialista": "Análise preliminar (evidência baseada em fonte única): A diretriz anunciada por Pyongyang reflete o imperativo material de garantir a sobrevivência estatal por meio da dissuasão bélica em um sistema internacional hierarquizado. A alocação de recursos escassos na indústria de defesa articula-se com a estratégia de contenção diante dos exercícios militares conjuntos dos EUA e Coreia do Sul. Além disso, a aproximação diplomática e militar com Rússia e China busca compensar o isolamento econômico, garantindo insumos e suporte político para contrabalançar o peso das sanções imposta pelas potências ocidentais.",
-      "explicacoes_alternativas": "A análise liberal e institucionalista argumenta que a expansão nuclear decorre da busca do regime por legitimidade interna e poder de barganha coercitivo, encarando as ações de Pyongyang como violações deliberadas do direito internacional que ameaçam a estabilidade regional.",
-      "hipoteses": [
-        "A expansão do arsenal nuclear visa elevar os custos de qualquer agressão externa e fortalecer a posição negociadora do país caso o diálogo diplomático com Washington seja retomado."
-      ],
-      "limites_da_evidencia": "As informações dependem da cobertura de uma única fonte pública dos EUA sobre despachos estatais norte-coreanos, sem dados independentes sobre a capacidade operacional real.",
-      "confianca": "baixa",
-      "revisao_notas": [
-        "Ajustado como_se_aplica do referencial teórico para evitar atribuição de opinião ao autor sobre o fato presente.",
-        "Mantida a confiança baixa e extensão reduzida da análise devido à limitação de fonte única."
-      ],
-      "fontes": [
-        {
-          "id": "N057",
-          "nome": "NPR World",
-          "campo": "Mídia pública ocidental (EUA)",
-          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-          "publicado": "2026-12-22",
-          "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
-        }
-      ],
-      "cobertura": {
-        "fontes": 1,
-        "artigos": 1,
-        "campos": 1
-      },
-      "citacao_verificada": true,
-      "dados": [],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Global",
-      "titulo": "Impasse no Conselho de Segurança da ONU e gestão interina",
-      "paises_iso3": [
-        "GUY"
-      ],
-      "fontes_ids": [
-        "N005",
-        "N010",
-        "N029",
-        "N062",
+        "N063",
         "N069"
       ],
-      "fatos_verificaveis": [
-        "A Assembleia Geral da ONU aprovou por aclamação a nomeação da diplomata guianense Catherine Pollard como secretária-geral interina por um período de dois meses.",
-        "A nomeação temporária ocorreu devido ao impasse no Conselho de Segurança, cujos cinco membros permanentes com direito a veto não chegaram a um acordo sobre o sucessor permanente de António Guterres após 11 rodadas de votação."
+      "fatos_verificables": [
+        "Segundo agências da ONU, os combates nos estados de Darfur, Kordofão e Nilo Azul provocaram o deslocamento de 380 mil pessoas, isolando comunidades do auxílio humanitário.",
+        "O Ministério da Saúde do Sudão concluiu a segunda fase da campanha de vacinação contra a pólio em 12 estados, visando atingir cerca de 6,6 milhões de crianças com apoio da OMS e do UNICEF."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "Al Jazeera e France 24 destacam o ineditismo histórico da liderança feminina na ONU e o travamento político entre as grandes potências no Conselho de Segurança. O serviço oficial UN News foca na trajetória profissional de Pollard e na continuidade administrativa da organização.",
-      "citacao": "first woman to lead the UN in its 81-year history",
-      "citacao_fonte_id": "N010",
-      "contexto_historico": "Criada em 1945, a ONU reflete no desenho institucional do Conselho de Segurança a arquitetura do poder global do pós-Segunda Guerra. Impasses no poder de veto dos membros permanentes já bloquearam escolhas de liderança no passado, como a paralisia registrada em 1961.",
-      "relacoes_de_trabalho": "A alta burocracia das organizações multilaterais opera com quadros diplomáticos e técnicos altamente especializados, cujas dinâmicas profissionais refletem arranjos institucionais desvinculados do mercado de trabalho de seus países de origem.",
+      "enquadramentos_comparados": "A cobertura institucional da ONU prioriza o impacto humanitário do conflito, os limites operacionais da ajuda internacional e os imperativos de saúde pública no atendimento a populações vulneráveis.",
+      "citacao": "cut entire communities off from all humanitarian aid",
+      "citacao_fonte_id": "N069",
+      "contexto_historico": "A crise sudanesa desdobra-se da incapacidade de consolidação de uma transição civil e da disputa de poder entre frações militares e forças paramilitares emergentes, agravando fragilidades históricas de um Estado perifericamente inserido no mercado internacional.",
+      "relacoes_de_trabalho": "O conflito armado destrói as bases da produção agrícola e de subsistência, forçando o deslocamento de camponeses e trabalhadores vulneráveis, aprofundando a precarização e a dependência da ajuda internacional.",
       "referencial": [
         {
-          "ficha_id": "T019",
-          "conceito": "O Estado como produto de antagonismos de classe",
-          "autor": "V. I. Lenin",
-          "obra": "O Estado e a Revolução",
-          "ano": 1917,
-          "secao": "cap. 1",
-          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
-          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "ficha_id": "T004",
+          "conceito": "Acumulação de riqueza e de miséria (lei geral)",
+          "autor": "Karl Marx",
+          "obra": "O Capital, Livro I",
+          "ano": 1867,
+          "secao": "cap. 25 (ed. inglesa; cap. 23 nas edições brasileiras)",
+          "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch25.htm",
+          "trecho": "accumulation of misery, agony of toil, slavery, ignorance, brutality, mental degradation",
           "idioma": "en",
-          "como_se_aplica": "O conceito sobre a natureza do Estado e das instituições de poder auxilia a compreender como organismos multilaterais funcionam como arenas de antagonismos geopolíticos, mantendo a burocracia ativa em momentos de paralisia de consenso entre potências."
+          "como_se_aplica": "A desestruturação produtiva pela guerra gera a expropriação sistemática dos meios de vida e a acumulação de miséria."
         }
       ],
-      "contradicao_principal": "A contradição entre a exigência formal de governança multilateral estável e as disputas geopolíticas antagônicas entre os membros permanentes do Conselho de Segurança.",
-      "analise_materialista": "O travamento na escolha do secretariado-geral expõe os limites da governança multilateral em momentos de acirramento das rivalidades geopolíticas globais. A nomeação temporária de Catherine Pollard — funcionária de carreira encarregada da gestão e conformidade burocrática — cumpre a função de manter o funcionamento administrativo da máquina institucional sem alterar o equilíbrio de forças entre os Estados hegemônicos. Ao escolher uma figura técnica para uma transição estritamente pontual, as potências evitam a paralisia operacional imediata do sistema multilateral, enquanto mantêm retida no Conselho de Segurança a disputa real pelo controle político da agenda internacional.",
-      "explicacoes_alternativas": "A perspectiva liberal institucionalista sustenta que o impasse é um fenômeno diplomático pontual sobre o perfil dos candidatos, demonstrando a maturidade procedimental da ONU ao utilizar mecanismos regimentais flexíveis para garantir a transição de liderança.",
+      "contradicao_principal": "A disputa violenta entre frações militares pela apropriação do aparato estatal e de seus recursos opõe-se às condições mínimas de reprodução física da classe trabalhadora.",
+      "analise_materialista": "O agravamento do conflito no Sudão evidencia a destruição das forças produtivas decorrente de confrontos entre frações da classe dominante e aparatos militares concorrentes. O isolamento de comunidades rurais e o deslocamento forçado de centenas de milhares de pessoas minam as bases materiais da produção de alimentos e da reprodução social. Nesse cenário, o aparato multilateral da ONU atua na mitigação de danos sanitários e na manutenção pontual da vida, cobrindo lacunas deixadas pelo colapso das funções estatais, sem contudo alterar a dinâmica estrutural de disputa violenta pelo controle do território e das rendas primárias.",
+      "explicacoes_alternativas": "Análises de cunho liberal e institucional interpretam a situação primordialmente como um desastre humanitário e um colapso pontual de governança, sugerindo acordos de trégua e ampliação do apoio diplomático internacional como vetores de resolução.",
       "hipoteses": [
-        "A escolha de uma gestão interina visa ganhar tempo para negociações bilaterais de bastidor entre as potências com direito a veto sem paralisar o orçamento da organização."
+        "A execução de campanhas sanitárias em estados afetados pode indicar a existência de negociações táticas locais e de curtas tréguas informais entre as forças combatentes."
       ],
-      "limites_da_evidencia": "As reportagens não divulgam quais candidatos específicos sofreram veto ou quais exigências concretas impediram o consenso no Conselho de Segurança.",
-      "confianca": "média",
+      "limites_da_evidencia": "Os dados disponíveis fundamentam-se unicamente em boletins da ONU, impedindo o mapeamento detalhado dos interesses econômicos e das alianças externas dos grupos armados.",
+      "confianca": "baixa",
       "revisao_notas": [
-        "Revisada a aplicação do referencial teórico V. I. Lenin, O Estado e a Revolução para assegurar neutralidade descritiva sem atribuição de julgamentos de valor ao autor sobre a crise atual.",
-        "Confirmada a manutenção de dados_selecionados vazio, pois os indicadores de Guiana não guardam relação direta com a dinâmica institucional global da ONU.",
-        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+        "Ajustada a confiança para baixa devido à dependência exclusiva de curtos comunicados institucionais da ONU e escassez de detalhes sobre os atores econômicos envolvidos."
       ],
       "fontes": [
         {
-          "id": "N005",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Catherine Pollard becomes first woman to lead UN on interim basis",
-          "publicado": "2026-12-24",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss"
-        },
-        {
-          "id": "N010",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-          "publicado": "2026-12-23",
-          "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss"
-        },
-        {
-          "id": "N029",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
-          "publicado": "2026-12-23",
-          "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
-        },
-        {
-          "id": "N062",
+          "id": "N063",
           "nome": "UN News",
           "campo": "Instituição multilateral (ONU)",
           "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
-          "titulo_original": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-          "publicado": "2026-12-23",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169065"
+          "titulo_original": "War-torn Sudan launches polio vaccine drive in 12 states",
+          "publicado": "2026-12-24",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169070"
         },
         {
           "id": "N069",
           "nome": "UN News",
           "campo": "Instituição multilateral (ONU)",
           "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
-          "titulo_original": "Catherine Pollard: A career behind the scenes at the United Nations",
-          "publicado": "2026-12-22",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169057"
+          "titulo_original": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+          "publicado": "2026-12-23",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169061"
         }
       ],
       "cobertura": {
-        "fontes": 3,
-        "artigos": 5,
-        "campos": 3
+        "fontes": 1,
+        "artigos": 2,
+        "campos": 1
       },
       "citacao_verificada": true,
-      "dados": [],
+      "dados": [
+        {
+          "pais_iso3": "SDN",
+          "pais": "Sudan",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 39.6653000762195,
+          "ano": "2022",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o elevado grau de vulnerabilidade ocupacional que antecede e amplifica os impactos das guerras."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Reconstrução infraestrutural e sucessão militar na Líbia",
+      "paises_iso3": [
+        "LBY"
+      ],
+      "fontes_ids": [
+        "N004",
+        "N009"
+      ],
+      "fatos_verificables": [
+        "O Governo de Unidade Nacional anunciou a reabertura do Aeroporto Internacional de Trípoli após 12 anos de fechamento motivado por conflitos militares.",
+        "O Primeiro-Ministro Abdul Hamid Dbeibah declarou que a expansão do aeroporto será realizada mediante parceria de investimentos envolvendo a Líbia, o Catar e a Turquia.",
+        "No leste da Líbia, o comandante Khalifa Haftar transferiu a liderança das forças armadas para seu filho Saddam Haftar, nomeação rejeitada pelo parlamento sediado em Trípoli."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera enfatiza a retórica governamental de normalização e atratividade econômica no oeste, ao mesmo tempo em que reporta o entrincheiramento e a sucessão hereditária do poder militar no leste.",
+      "citacao": "an important milestone in the field of air transport",
+      "citacao_fonte_id": "N004",
+      "contexto_historico": "Após a intervenção da OTAN em 2011 e a desintegração do regime de Gaddafi, a Líbia fragmentou-se em feudos militares e administrações paralelas, tornando a infraestrutura de transportes e energia objeto de disputas geoestratégicas.",
+      "relacoes_de_trabalho": "A duradoura divisão política e o fechamento de rotas comerciais mantêm elevadas taxas de desemprego, subordinando a classe trabalhadora local à dependência do emprego público fragmentado ou a economias informais e milicianas.",
+      "referencial": [
+        {
+          "ficha_id": "T037",
+          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses, ponto 11",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "idioma": "en",
+          "como_se_aplica": "Ilustra como a reconstrução estatal e infraestrutural ocorre sob dependência de capital financeiro e interesses militares estrangeiros."
+        }
+      ],
+      "contradicao_principal": "O esforço de recomposição infraestrutural para a circulação de capitais opõe-se à fragmentação política exercida por elites regionais e comandos milicianos.",
+      "analise_materialista": "A reabertura do Aeroporto Internacional de Trípoli sob consórcio financeiro turco-catari-líbio expressa a penetração de capitais regionais na reconstrução de infraestruturas logísticas cruciais. Essa movimentação no oeste visa reinserir a capital nos fluxos comerciais e aéreos, atendendo aos interesses da burguesia compradora local e de seus parceiros externos. Em contraposição, a transferência do comando militar no leste para Saddam Haftar reforça o caráter patrimonial e autocrático do controle territorial sobre áreas produtoras de petróleo. A coexistência de projetos de atratividade de investimentos com a perpetuação de oligarquias militares explicita a incapacidade de unificação do Estado líbio fora dos termos de barganha inter-burguesa e de influência geoestratégica externa.",
+      "explicacoes_alternativas": "Abordagens liberais focam no progresso técnico da infraestrutura e nos passos diplomáticos para a estabilização, interpretando a reabertura do aeroporto como um marco neutro de modernização administrativa.",
+      "hipoteses": [
+        "A passagem de comando militar no leste sinaliza um esforço de institucionalização dinástica visando barganhar fatias da renda petrolífera em eventuais negociações de unificação."
+      ],
+      "limites_da_evidencia": "As notícias baseiam-se em discursos oficiais e comunicados de imprensa veiculados por mídia de estado do Catar, parte interessada nos investimentos anunciados.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Corrigida grafia da palavra 'petróleo' na análise materialista.",
+        "Rebaixado o nível de confiança para baixa pelo uso de fonte única ligada a estado envolvido nos investimentos de infraestrutura relatados."
+      ],
+      "fontes": [
+        {
+          "id": "N004",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Libya reopens Tripoli International Airport after 12 years of closure",
+          "publicado": "2026-12-25",
+          "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss"
+        },
+        {
+          "id": "N009",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Libya’s eastern commander hands military command to son in succession move",
+          "publicado": "2026-12-24",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 2,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "LBY",
+          "pais": "Libya",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 166.870351410125,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Evidencia a altíssima dependência da economia líbia em relação ao comércio internacional e a fluxos externos."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Conflitos armados e paralisação sanitária no leste da RDC",
+      "paises_iso3": [
+        "COD"
+      ],
+      "fontes_ids": [
+        "N044"
+      ],
+      "fatos_verificaveis": [
+        "O diretor-geral da OMS pediu tréguas humanitárias no leste da RDC diante da paralisação dos esforços contra o vírus Ebola (segundo Deutsche Welle).",
+        "O surto de Ebola causou 6.800 mortes em 13.566 casos registrados no país, conforme dados do governo congolês citados pela DW (Deutsche Welle).",
+        "Combates armados tornaram inacessíveis 3 de 13 áreas de saúde na zona de Mongbwalu e 5 de 9 em Pawa, segundo a organização Action Against Hunger (Deutsche Welle)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A DW (mídia pública alemã) adota um enquadramento humanitário e institucional, enfatizando os apelos da OMS por tréguas e ressaltando as deficiências de governança como causa central da vulnerabilidade no Congo.",
+      "citacao": "The best medicine is peace",
+      "citacao_fonte_id": "N044",
+      "contexto_historico": "O leste da RDC enfrenta instabilidade persistente desde a década de 1990, impulsionada pelos desdobramentos do genocídio de 1994 em Ruanda, interferências regionais e a disputa de grupos armados pelo controle militar de territórios ricos em recursos minerais estratégicos.",
+      "relacoes_de_trabalho": "O conflito provoca contínuos deslocamentos populacionais, desorganizando a agricultura de subsistência e confinando trabalhadores a condições de extrema vulnerabilidade e informalidade labor laboral, sem acesso mínimo à infraestrutura de saúde.",
+      "referencial": [
+        {
+          "ficha_id": "T030",
+          "conceito": "Sociedade semicolonial e semifeudal",
+          "autor": "Mao Tsé-Tung",
+          "obra": "Sobre a Nova Democracia",
+          "ano": 1940,
+          "secao": "seção 1",
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-2/mswv2_26.htm",
+          "trecho": "semi-colonial and semi-feudal",
+          "idioma": "en",
+          "como_se_aplica": "Serve de lente analítica para compreender como a fragilidade de estruturas agrárias e a penetração do capital extrativo se articulam em contextos de dependência."
+        }
+      ],
+      "contradicao_principal": "A oposição entre a necessidade social de reprodução da vida e da saúde pública e a lógica da violência armada voltada ao controle territorial e extrativo.",
+      "analise_materialista": "Análise preliminar (fonte única Deutsche Welle): a inviabilidade de conter o surto de Ebola no leste da RDC deriva da fragilidade infraestrutural e da insegurança gerada por disputas territoriais. O fraco investimento em saúde reflete a inserção periférica do país como fornecedor primário na divisão internacional do trabalho. Os combates armados fragmentam o território e impedem a atuação de agentes de saúde, aprofundando a crise de reprodução da classe trabalhadora local.",
+      "explicacoes_alternativas": "A visão liberal-institucional atribui o fracasso no combate à epidemia à ausência de autoridade estatal efetiva, à corrupção e ao déficit de capacidade administrativa, argumentando que o fortalecimento institucional e a ajuda internacional resolveriam o impasse sanitário.",
+      "hipoteses": [
+        "A instabilidade armada no leste do Congo é alimentada por redes informais de extrativismo mineral que dependem da ausência do Estado para manter margens de lucro."
+      ],
+      "limites_da_evidencia": "Limitada a um despacho da DW com declarações da OMS e ONGs, sem detalhamento das forças combatentes específicas.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Sintetizada a análise materialista para respeitar o limite de 80 palavras exigido para itens de fonte única e evidência reduzida."
+      ],
+      "fontes": [
+        {
+          "id": "N044",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "DR Congo: Fighting threatens efforts to contain Ebola",
+          "publicado": "2026-12-23",
+          "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "COD",
+          "pais": "Congo, Dem. Rep.",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 81.5143422309767,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Evidencia a fragilidade estrutural do emprego e a falta de proteção social formal para a grande maioria da população congolesa."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Morte de ativista contrário a sanções econômicas na África do Sul",
+      "paises_iso3": [
+        "ZAF",
+        "ZWE"
+      ],
+      "fontes_ids": [
+        "N025"
+      ],
+      "fatos_verificaveis": [
+        "O ativista político zimbabuense Rutendo Matinyarare foi encontrado morto a tiros junto a outro homem perto de Pretória, África do Sul (segundo BBC World).",
+        "Matinyarare fundou o Zimbabwe Anti-Sanctions Movement e moveu ação judicial na África do Sul em 2022 contra o programa de sanções dos EUA ao Zimbábue (segundo BBC World).",
+        "Embora defensor do partido governante Zanu-PF, Matinyarare vinha fazendo críticas públicas ao governo do presidente Emmerson Mnangagwa em 2026 (segundo BBC World)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC enquadra o fato articulando a trajetória do ativista na contestação das sanções ocidentais, suas posições políticas recentes sobre o governo zimbabuense e o contexto geral de elevada violência armada na África do Sul.",
+      "citacao": "The circumstances surrounding the shooting are under investigation",
+      "citacao_fonte_id": "N025",
+      "contexto_historico": "As sanções econômicas contra o Zimbábue foram aplicadas por EUA e UE no início dos anos 2000 após disputas políticas e a reforma agrária no governo Mugabe. Em 2024, os EUA reformularam as sanções para focar em indivíduos específicos, mantendo contestações sobre seus efeitos econômicos.",
+      "relacoes_de_trabalho": "A migração de quadros políticos e trabalhadores do Zimbábue para a África do Sul insere-se no quadro de dependência econômica regional e do desemprego estrutural que afeta o mercado de trabalho sul-africano.",
+      "referencial": [
+        {
+          "ficha_id": "T016",
+          "conceito": "Sistema mundial de opressão colonial e estrangulamento financeiro",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo (Prefácio às edições francesa e alemã)",
+          "ano": 1920,
+          "secao": "Prefácio",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/pref02.htm",
+          "trecho": "a world system of colonial oppression and of the financial strangulation",
+          "idioma": "en",
+          "como_se_aplica": "Oferece chave analítica para examinar como a imposição de coerções econômicas e sanções sobre um país periférico condiciona suas contradições políticas internas."
+        }
+      ],
+      "contradicao_principal": "A oposição entre a resistência política ao estrangulamento financeiro externo e as disputas internas da elite pela apropriação do excedente econômico nacional.",
+      "analise_materialista": "Análise preliminar (fonte única BBC World): o assassinato de Matinyarare ocorre na intersecção entre a mobilização contra sanções econômicas externas e disputas na política interna zimbabuense. Enquanto o cerco financeiro afeta a economia do Zimbábue, a crise socioeconômica gera atritos políticos. O crime no entorno de Pretória dá-se em um contexto de alto desemprego e violência urbana na África do Sul, embora a motivação exata permaneça sob investigação policial.",
+      "explicacoes_alternativas": "Explicações policiais e analistas de segurança sugerem a hipótese de crime comum ou latrocínio decorrente da alta criminalidade na África do Sul, sem conexão necessária com a militância política da vítima.",
+      "hipoteses": [
+        "O assassinato pode ter motivação política vinculada a disputas internas no Zimbábue ou constituir um episódio de criminalidade urbana comum na África do Sul."
+      ],
+      "limites_da_evidencia": "Baseada exclusivamente em reportagem da BBC com investigações policiais sul-africanas ainda em fase preliminar.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Corrigido erro de grafia na chave do campo de fatos verificáveis (de 'fatos_verificables' para 'fatos_verificaveis').",
+        "Ajustado o tamanho da análise materialista para atender ao limite de 80 palavras devido à escassez de fontes."
+      ],
+      "fontes": [
+        {
+          "id": "N025",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+          "publicado": "2026-12-24",
+          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "ZAF",
+          "pais": "South Africa",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 32.391,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Ilustra as elevadas taxas de desemprego e marginalização social no país onde ocorreu o assassinato."
+        }
+      ],
       "numeros_nao_verificados": []
     }
   ],
-  "data": "2026-12-24",
-  "gerado_em": "2026-12-24T03:49:22+00:00",
+  "data": "2026-12-25",
+  "gerado_em": "2026-12-25T03:18:39+00:00",
   "modo": "completo",
   "modelos": [
-    "gemini-3.6-flash",
     "gemini-3.8-flash",
     "gemini-3.7-flash",
-    "gemini-3.5-flash",
-    "gemini-3.5-flash-lite"
+    "gemini-3.6-flash"
   ],
-  "modelo": "gemini-3.6-flash, gemini-3.8-flash, gemini-3.7-flash, gemini-3.5-flash, gemini-3.5-flash-lite",
+  "modelo": "gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash",
   "fontes_consultadas": {
     "Brasil de Fato": "erro_http_404",
     "Peoples Dispatch": "desatualizado",
@@ -1191,9 +1248,9 @@
     "NPR World": "ok",
     "UN News": "ok"
   },
-  "total_noticias_coletadas": 72,
-  "textos_integrais_lidos": 22,
+  "total_noticias_coletadas": 71,
+  "textos_integrais_lidos": 20,
   "fatos_verificados_na_web": 0,
-  "duracao_minutos": 67.0,
+  "duracao_minutos": 40.7,
   "aviso_metodologico": "Referencial teórico declarado: marxismo-leninismo-maoísmo (Marx, Engels, Lenin, Mao Tsé-Tung e Ho Chi Minh). Os trechos citados são curtos e conferidos nas páginas do Marxists Internet Archive; os conceitos são ferramentas de leitura, não provas. Análise gerada por IA a partir de notícias de fontes com perfis editoriais distintos. Números vêm do Banco Mundial (preenchidos pelo código, não pelo modelo). Links e citações são conferidos automaticamente. A verificação na web é uma checagem auxiliar. O contexto histórico vem do conhecimento geral do modelo e deve ser conferido. A análise materialista é uma interpretação, não um fato."
 }
