@@ -1,0 +1,1230 @@
+{
+  "biblioteca": {
+    "fichas_total": 38,
+    "fichas_conferidas": 38,
+    "ignoradas": []
+  },
+  "avisos_execucao": [
+    "Busca na web sem cota (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite.",
+    "Sem cota na hora da chamada (erro 429) nos modelos: gemini-3.8-flash, gemini-3.7-flash.",
+    "Causa provável: limites do plano gratuito da API do Gemini (modelos Pro e busca na web costumam exigir o plano pago).",
+    "A verificação independente na web não funcionou em nenhum fato: todos os itens ficam 'não verificados'."
+  ],
+  "manchete_do_dia": "Disputas geopolíticas, conflitos armados e vulnerabilidades materiais marcam o cenário internacional",
+  "resumo_executivo": "O cenário global é marcado por rivalidades e crises materiais. EUA e China disputam semicondutores, enquanto Cuba enfrenta bloqueio energético. No Oriente Médio, Israel ataca o Hezbollah e houthis atingem migrantes em Riad. A Europa registra bombardeios na Ucrânia, reconstrução em Mariupol e eleição na Sérvia. No Sahel, juntas revisam códigos minerários; a RSF disputa território no Sudão. A Coreia do Norte busca divisas, Bangladesh vive crise e o Equador sofre com o El Niño.",
+  "itens": [
+    {
+      "regiao": "Global",
+      "titulo": "Disputa intercapitalista e controle monopolista de semicondutores entre EUA e China",
+      "paises_iso3": [
+        "USA",
+        "CHN"
+      ],
+      "fontes_ids": [
+        "N007",
+        "N027"
+      ],
+      "fatos_verificaveis": [
+        "O Congresso dos EUA aprovou por consentimento unânime no Senado e por 331 a 0 na Câmara o Export Controls Modernization Act de 2026, impondo controles mais estritos à exportação de semicondutores e peças para IA.",
+        "A legislação amplia as multas por infração de exportação de 300 mil para 1,2 milhão de dólares e estipula a inclusão de mecanismos de segurança para rastrear eventuais desvios de chips.",
+        "O presidente Donald Trump afirmou em publicação em rede social que permitirá a entrada em vigor da lei sem sua assinatura, justificando que a medida prejudica a relação com a China.",
+        "O Ministério das Relações Exteriores da China instou Washington a não politizar o comércio de tecnologia e advertiu sobre potenciais contramedidas."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera contextualiza a medida no atrito entre o Congresso e a administração Trump em torno de investigações corporativas envolvendo a Nvidia. A France 24 foca na dimensão diplomática imediata e nos riscos de segurança alegados por Washington e contestados por Pequim.",
+      "citacao": "to stop politicising and weaponising economic, trade and technological issues",
+      "citacao_fonte_id": "N007",
+      "contexto_historico": "A disputa em torno de semicondutores aprofundou a rivalidade tecnológica sino-americana ao longo da última década, consolidando mecanismos de controle comercial para tentar frear o desenvolvimento chinês em áreas sensíveis de processamento avançado e inteligência artificial.",
+      "relacoes_de_trabalho": "O setor de microeletrônica e semicondutores baseia-se em trabalho de engenharia de alta complexidade e manufatura de precisão. O enrijecimento regulatório e penalidades financeiras alteram contratos, certificações de conformidade e o emprego especializado em empresas transnacionais.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Ajuda a examinar a disputa por semicondutores avançados como proteção de monopólios tecnológicos estratégicos entre potências capitalistas rivais."
+        },
+        {
+          "ficha_id": "T013",
+          "conceito": "Mercado mundial e produção cosmopolita",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "Manifesto do Partido Comunista",
+          "ano": 1848,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
+          "trecho": "given a cosmopolitan character to production and consumption in every country",
+          "idioma": "en",
+          "como_se_aplica": "Permite contrastar a internacionalização das cadeias produtivas de semicondutores com as barreiras regulatórias e comerciais erguidas pelo Estado nacional."
+        }
+      ],
+      "contradicao_principal": "Oposição entre a expansão global de mercados almejada por corporações de alta tecnologia e as restrições estatais impostas por razões de contenção geopolítica.",
+      "analise_materialista": "A opção de Trump de deixar o projeto tramitar até se tornar lei sem seu aval explícito expressa a tensão material na política norte-americana. De um lado, frações estatais e legislativas priorizam a contenção do desenvolvimento tecnológico da China via barreiras legais e fiscalização sobre empresas de chips. De outro lado, interesses de corporações do setor temem a perda de receitas de exportação no mercado chinês e possíveis represálias sobre o fornecimento de matérias-primas críticas. A leitura materialista sugere que a postura do Executivo equilibra o discurso de defesa da soberania tecnológica com a preocupação prática de preservar margens de manobra comercial.",
+      "explicacoes_alternativas": "Abordagens institucionais sugerem que a recusa da assinatura representou apenas uma manobra retórica de Trump para se distanciar de atritos diplomáticos com Xi Jinping, resguardando suas prerrogativas executivas.",
+      "hipoteses": [
+        "A hesitação presidencial decorreu de alertas informais de executivos da indústria sobre perdas financeiras no mercado asiático."
+      ],
+      "limites_da_evidencia": "As fontes não revelam relatórios internos sobre eventuais pressões diretas de grupos de tecnologia sobre a Casa Branca.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustada a redação para delimitar rigorosamente o processo legislativo (consentimento unânime no Senado) e manter a precisão terminológica nas frações de classe sem afirmações factuais não lastreadas.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N007",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+          "publicado": "2026-12-28",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss"
+        },
+        {
+          "id": "N027",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Trump says he will not sign bill tightening AI chip export restrictions",
+          "publicado": "2026-12-27",
+          "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "Bloqueio energético e asfixia material contra o Estado cubano",
+      "paises_iso3": [
+        "USA",
+        "CUB"
+      ],
+      "fontes_ids": [
+        "N006",
+        "N015",
+        "N025",
+        "N050"
+      ],
+      "fatos_verificaveis": [
+        "Os Estados Unidos impuseram restrições rigorosas ao fluxo de combustíveis para Cuba após a captura do ex-presidente venezuelano Nicolás Maduro em janeiro, cortando suprimentos da ilha.",
+        "Apagões de até 20 horas diárias têm afetado hospitais cubanos, acumulando mais de 100 mil cirurgias represadas, segundo alertas da ONU reportados pela imprensa.",
+        "A presença do navio militar USS Hershel 'Woody' Williams foi registrada a cerca de 12 km da costa cubana, acompanhada por exercícios anfíbios norte-americanos no Caribe.",
+        "Declarações públicas de integrantes do governo dos EUA apontaram fragilidade do regime cubano e menções a ações militares, enquanto parlamentares democratas alertaram contra ataques armados."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera enfatiza a crise sanitária, os limites impostos ao setor hospitalar e as sanções financeiras. BBC, France 24 e NPR concentram-se no destacamento naval norte-americano, no debate sobre mudança de regime e nas advertências políticas internas em Washington.",
+      "citacao": "The humanitarian crisis in Cuba must be addressed",
+      "citacao_fonte_id": "N050",
+      "contexto_historico": "O embargo econômico imposto pelos EUA remonta ao início da década de 1960. Ao longo das décadas, o bloqueio comercial e financeiro alternou momentos de flexibilização pontual e recrudescimento, afetando o suprimento de insumos básicos conforme flutuam as condições geopolíticas no Caribe.",
+      "relacoes_de_trabalho": "A escassez severa de energia e insumos precariza as condições de trabalho na rede hospitalar e produtiva em Cuba. Relatórios oficiais dos EUA atacam os convênios das brigadas médicas cubanas no exterior, qualificando o regime trabalhista de coercitivo, o que Havana rejeita.",
+      "referencial": [
+        {
+          "ficha_id": "T016",
+          "conceito": "Sistema mundial de opressão colonial e estrangulamento financeiro",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo (Prefácio às edições francesa e alemã)",
+          "ano": 1920,
+          "secao": "Prefácio",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/pref02.htm",
+          "trecho": "a world system of colonial oppression and of the financial strangulation",
+          "idioma": "en",
+          "como_se_aplica": "Serve para analisar a imposição de bloqueio financeiro e retenção de combustíveis como instrumento de coerção de potências centrais sobre um Estado dependente periférico."
+        },
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia na leitura da assimetria de poder entre o Estado norte-americano e Cuba, caracterizada por pressões territoriais e restrições materiais contínuas."
+        }
+      ],
+      "contradicao_principal": "Conflito entre o direito de soberania e sobrevivência social do Estado cubano e as medidas de pressão coercitiva e cerco estratégico aplicadas pelos EUA.",
+      "analise_materialista": "O bloqueio de combustíveis e a vigilância naval atuam sobre as bases materiais da sociedade cubana, desestruturando o transporte, a geração termoelétrica e o funcionamento de hospitais. A apreensão de cargas de diesel e a cautela extrema de bancos internacionais impedem transações comerciais e aquisição de insumos químicos e médicos essenciais. Sob a ótica materialista, a asfixia econômica e o deslocamento de ativos militares operam como ferramenta de desgaste da capacidade de reprodução social da ilha, visando induzir colapso estrutural sem necessariamente demandar invasão territorial imediata.",
+      "explicacoes_alternativas": "Representantes do governo dos EUA sustentam que os deslocamentos navais são manobras regulares de treinamento regional e que as carências da ilha decorrem da gestão econômica interna do regime cubano.",
+      "hipoteses": [
+        "O incremento da presença naval pode ter finalidade de dissuasão e guerra psicológica para precipitar fraturas internas no governo de Havana."
+      ],
+      "limites_da_evidencia": "Não há comprovação documental pública de planos operacionais deliberados para deflagração imediata de ataque terrestre contra território cubano.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Mantida a seleção do dado comercial de Cuba compatível com a tese de vulnerabilidade externa; refinada a análise materialista para manter distinção nítida entre coerção econômica e reprodução da força de trabalho.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N006",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+          "publicado": "2026-12-28",
+          "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss"
+        },
+        {
+          "id": "N015",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "publicado": "2026-12-27",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N025",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "US lawmakers warn against military action in Cuba as fears of attack grow",
+          "publicado": "2026-12-28",
+          "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
+        },
+        {
+          "id": "N050",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+          "publicado": "2026-12-27",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+        }
+      ],
+      "cobertura": {
+        "fontes": 4,
+        "artigos": 4,
+        "campos": 4
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "CUB",
+          "pais": "Cuba",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 124.863238865053,
+          "ano": "2024",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o nível de abertura e dependência da economia cubana em relação ao comércio internacional de mercadorias e serviços, expondo o país a choques por embargos de transporte e combustíveis."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Ofensiva militar de Israel e paralisia política estatal no Líbano",
+      "paises_iso3": [
+        "ISR",
+        "LBN"
+      ],
+      "fontes_ids": [
+        "N001",
+        "N008",
+        "N013",
+        "N022",
+        "N036",
+        "N038",
+        "N052"
+      ],
+      "fatos_verificaveis": [
+        "Ataque aéreo israelense ao sul de Beirute matou o chefe militar do Hezbollah, Mohammad Ali Sharaf (Bilal Abu Issa), fato confirmado tanto pelas forças armadas de Israel quanto pelo grupo libanês (BBC World, France 24, NPR World).",
+        "Três explosões sucessivas atingiram edifícios no bairro de Hay Madi, em Dahiyeh (Beirute); fontes de segurança libanesas atribuíram a ação a Israel, enquanto fontes militares israelenses negaram ataque aéreo na área (Al Jazeera English, Al Jazeera English).",
+        "Ataques aéreos de Israel alvejaram a região do vale do Bekaa; as forças israelenses afirmaram atingir locais de foguetes, enquanto o exército libanês declarou que casas residenciais civis sem uso militar foram atingidas (Al Jazeera English, Deutsche Welle).",
+        "Apoiadores do Hezbollah bloquearam vias de acesso ao aeroporto de Beirute em protesto contra a decisão governamental de encaminhar à Justiça uma apreensão de explosivos do grupo (BBC World, NPR World)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "Veículos ocidentais (BBC, DW, NPR) enfatizam a neutralização de ameaças militares por Israel, o enfraquecimento das lideranças do Hezbollah e as tensões confessionais no Líbano. A Al Jazeera foca a devastação urbana nos bairros civis, o deslocamento forçado de famílias e as denúncias libanesas de violação de soberania.",
+      "citacao": "in order to remove an immediate threat",
+      "citacao_fonte_id": "N013",
+      "contexto_historico": "Desde as invasões de 1978 e 1982 e a ocupação do sul libanês encerrada em 2000, o Hezbollah construiu autoridade armada autônoma paralela ao frágil pacto confessional do Líbano. A destruição recorrente da infraestrutura por conflitos externos e a crise financeira crônica reduziram a capacidade coercitiva e institucional do Estado libanês.",
+      "relacoes_de_trabalho": "A destruição da infraestrutura urbana e os bloqueios em artérias viárias afetam diretamente a reprodução de trabalhadores de transportes, serviços aeroportuários e comércio local, impedidos de circular ou expostos a riscos vitais. A classe trabalhadora libanesa arca com perdas habitacionais sob um quadro de desemprego elevado e dependência de redes assistenciais informais e confessionais.",
+      "referencial": [
+        {
+          "ficha_id": "T037",
+          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses, ponto 11",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "idioma": "en",
+          "como_se_aplica": "O conceito elucida a condição do Estado libanês, cuja soberania formal coexiste com dependência externa e contínua tutela política e militar perante potências regionais e internacionais."
+        },
+        {
+          "ficha_id": "T023",
+          "conceito": "Contradição principal",
+          "autor": "Mao Tsé-Tung",
+          "obra": "Sobre a Contradição",
+          "ano": 1937,
+          "secao": "seção 4",
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm",
+          "trecho": "one of them is necessarily the principal contradiction",
+          "idioma": "en",
+          "como_se_aplica": "Ajuda a hierarquizar o conflito armado entre Israel e o bloco militar liderado pelo Hezbollah como o eixo que condiciona e subordina as disputas políticas e institucionais internas do Líbano."
+        }
+      ],
+      "contradicao_principal": "O antagonismo entre a projeção militar estratégica de Israel no Levante e a sustentação armada de grupos não estatais libaneses, processo que fragmenta a soberania territorial e o funcionamento econômico do Líbano.",
+      "analise_materialista": "A ofensiva das forças armadas israelenses reflete a estratégia material de degradar a capacidade operacional e o comando logístico do Hezbollah, aproveitando o momento de vulnerabilidade do grupo para inviabilizar sua recomposição bélica. Ao alvejar comandantes e depósitos no Bekaa e nos subúrbios de Beirute, a ação atinge as redes logísticas da organização armada, mas transfere custos severos de destruição física e insegurança sobre bairros habitados pela população trabalhadora libanesa. Em simultâneo, o Estado central libanês expressa sua paralisia estrutural: pressionado por exigências diplomáticas externas para conter o armamento das milícias, carece de base coercitiva e legitimidade para desarmar o movimento xiita sem provocar convulsão civil. O bloqueio viário de artérias e do aeroporto ilustra como a mobilização de massas e as clivagens confessionais paralisam nós vitais da circulação econômica do país, subordinando a reprodução social cotidiana às exigências do conflito bélico.",
+      "explicacoes_alternativas": "Análises de segurança institucional sustentam que as operações de Israel visam estritamente à autodefesa preventiva contra foguetes e à neutralização de planos ofensivos de uma milícia armada. Por esse ângulo, o colapso viário e institucional libanês é resultado primário da insistência do Hezbollah em reter arsenais ilegais e desafiar a autoridade constitucional do Estado e os acordos diplomáticos de cessar-fogo.",
+      "hipoteses": [
+        "A intensificação de bombardeios pontuais contra a liderança do Hezbollah pode buscar forçar fissuras no governo libanês, pressionando-o a impor o desarmamento forçado do grupo sob ameaça de escalada total."
+      ],
+      "limites_da_evidencia": "Não há verificação pericial independente sobre a origem e natureza das três explosões no bairro de Hay Madi, havendo versões incompatíveis entre fontes de segurança libanesas e militares israelenses.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustada a redação dos fatos verificáveis para atribuir estritamente as alegações conflitantes sobre as explosões de Hay Madi e os alvos no Bekaa.",
+        "Refinada a aplicação dos conceitos teóricos V. I. Lenin, Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista) e Mao Tsé-Tung, Sobre a Contradição para evitar atribuição de juízos aos autores sobre a conjuntura presente.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N001",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+          "publicado": "2026-12-28",
+          "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss"
+        },
+        {
+          "id": "N008",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
+          "publicado": "2026-12-28",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss"
+        },
+        {
+          "id": "N013",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "publicado": "2026-12-27",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N022",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Beirut flights to resume after street protests stopped air travel",
+          "publicado": "2026-12-27",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N036",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Hezbollah commander killed near Beirut",
+          "publicado": "2026-12-27",
+          "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
+        },
+        {
+          "id": "N038",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Israel hits east Lebanon after strike kills Hezbollah leader",
+          "publicado": "2026-12-27",
+          "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N052",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Israel kills Hezbollah military chief in major attack in Lebanon",
+          "publicado": "2026-12-27",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+        }
+      ],
+      "cobertura": {
+        "fontes": 5,
+        "artigos": 7,
+        "campos": 5
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "LBN",
+          "pais": "Lebanon",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 10.985,
+          "ano": "2023",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "O desemprego estrutural evidencia a vulnerabilidade material da força de trabalho libanesa perante choques bélicos recorrentes."
+        },
+        {
+          "pais_iso3": "ISR",
+          "pais": "Israel",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 616594871568.678,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra a assimetria da escala econômica e da base produtiva de Israel em relação à fragilizada economia do Líbano."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Ataques aéreos de longo alcance e incidentes de fronteira na Ucrânia",
+      "paises_iso3": [
+        "RUS",
+        "UKR",
+        "MDA",
+        "POL"
+      ],
+      "fontes_ids": [
+        "N028"
+      ],
+      "fatos_verificaveis": [
+        "Ataques aéreos russos pela Ucrânia deixaram ao menos 12 pessoas mortas, segundo informações de autoridades locais reportadas pela France 24 (France 24).",
+        "Moldávia e Polônia reportaram a queda de drones em seus respectivos territórios (France 24).",
+        "Tanto Moscou quanto Kiev recorreram crescentemente a ataques aéreos de longo alcance ante a estagnação dos movimentos na linha de frente terrestre (France 24)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A France 24 enquadra os ataques sob a lógica do desgaste na linha de frente terrestre, salientando o número de mortos na Ucrânia e alertando para o risco de transbordamento territorial da guerra em direção a países vizinhos como Moldávia e Polônia.",
+      "citacao": "Both Moscow and Kyiv have increasingly relied on long-range aerial strikes",
+      "citacao_fonte_id": "N028",
+      "contexto_historico": "A guerra entre Rússia e Ucrânia assumiu feições de conflito de atrito prolongado, no qual a fixação das frentes de batalha terrestres impulsionou o uso massivo de mísseis e drones sobre alvos de retaguarda, gerando frequentes violações ou desvios de rota no espaço aéreo lindeiro ao Leste Europeu.",
+      "relacoes_de_trabalho": "Os ataques aéreos atingem infraestruturas civis e mobilizam intensamente equipes de trabalhadores de resgate, saúde e manutenção emergencial na Ucrânia, que atuam sob risco permanente de novos bombardeios em jornadas exaustivas.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Permite contextualizar a guerra na Ucrânia como manifestação de disputas materiais de poder entre potências por áreas de influência estratégica e mercados no Leste Europeu."
+        }
+      ],
+      "contradicao_principal": "A contradição entre os objetivos bélicos territoriais da Rússia e a defesa de integridade territorial pela Ucrânia, cujo impasse no solo desloca o confronto para bombardeios aéreos de longo alcance.",
+      "analise_materialista": "Leitura preliminar baseada em evidência escassa: o impasse operacional nas linhas terrestres de contato induz os beligerantes a empregar capacidade técnico-industrial em bombardeios aéreos de longo alcance. A saturação do espaço aéreo busca desgastar a retaguarda produtiva e a infraestrutura logística do oponente, transferindo a pressão para centros urbanos e serviços de emergência. A queda de artefatos em territórios vizinhos evidencia o atrito técnico decorrente da intensificação dos vetores não tripulados ao longo das fronteiras regionais.",
+      "explicacoes_alternativas": "Analistas ocidentais e autoridades governamentais sugerem que incidentes aéreos na Polônia e na Moldávia podem constituir testes intencionais da prontidão das defesas aéreas da OTAN ou atos de intimidação política, em vez de meras falhas técnicas de navegação decorrentes do combate.",
+      "hipoteses": [
+        "A dispersão de drones para fora do território de combate pode resultar de medidas de guerra eletrônica que interferem no sistema de orientação dos artefatos em áreas limítrofes."
+      ],
+      "limites_da_evidencia": "A matéria consiste em um despacho telegráfico resumido de fonte única, desprovido de detalhes periciais sobre modelos de drones, locais precisos das baixas ou posicionamento das autoridades russas.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Análise materialista mantida estritamente contida (menos de 80 palavras) e expressa como preliminar em razão da escassez do despacho de fonte única (France 24).",
+        "Verificado que o dado selecionado pertence ao país central atacado (Ucrânia)."
+      ],
+      "fontes": [
+        {
+          "id": "N028",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+          "publicado": "2026-12-27",
+          "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "UKR",
+          "pais": "Ukraine",
+          "indicador": "SL.TLF.TOTL.IN",
+          "nome_indicador": "Força de trabalho total (pessoas)",
+          "valor": 20538715,
+          "ano": "2021",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o contingente da força de trabalho ucraniana sob pressão material e humana decorrente do desgaste continuado da guerra."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Reconstrução imobiliária e colonização demográfica russa em Mariupol ocupada",
+      "paises_iso3": [
+        "RUS",
+        "UKR"
+      ],
+      "fontes_ids": [
+        "N041"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a Deutsche Welle, a empreiteira russa Su-2007 demoliu edifícios danificados pela guerra na Avenida da Metalurgia e construiu o complexo residencial Leningradsky Kvartal.",
+        "A matéria relata que o governo russo oferece hipotecas com taxa subsidiada de 2% ao ano e teto de 6 milhões de rublos para compradores com cidadania russa nas regiões ocupadas.",
+        "De acordo com a fonte, apartamentos no novo complexo têm sido adquiridos principalmente por militares, policiais e funcionários de logística russos, registrando alta de preços imobiliários na zona litorânea."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Deutsche Welle enquadra as obras de reconstrução como apagamento deliberado de vestígios de crimes de guerra e colonização demográfica induzida por crédito. Narrativas governamentais russas, não ouvidas diretamente na matéria, tendem a apresentar tais projetos como normalização urbana e desenvolvimento regional.",
+      "citacao": "They're building on human bones, and fast",
+      "citacao_fonte_id": "N041",
+      "contexto_historico": "Mariupol, importante centro portuário no Mar de Azov, sofreu severa destruição de infraestrutura habitacional durante os combates de 2022. Após a anexação formal declarada por Moscou no mesmo ano, o governo russo iniciou programas estatais de reconstrução urbana e integração socioeconômica das áreas sob seu controle militar.",
+      "relacoes_de_trabalho": "A matéria aponta a presença de funcionários públicos, membros das forças de segurança e trabalhadores da logística militar russa como principais compradores de imóveis. O setor da construção civil opera sob contratos de empreiteiras russas em contexto de ocupação, com relatos de cortes de custos na qualidade das obras.",
+      "referencial": [
+        {
+          "ficha_id": "T005",
+          "conceito": "Acumulação primitiva, violência e colonialismo",
+          "autor": "Karl Marx",
+          "obra": "O Capital, Livro I",
+          "ano": 1867,
+          "secao": "cap. 31 (ed. inglesa; cap. 24 nas edições brasileiras)",
+          "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch31.htm",
+          "trecho": "capital comes dripping from head to foot, from every pore, with blood and dirt",
+          "idioma": "en",
+          "como_se_aplica": "O conceito auxilia na compreensão de como a destruição bélica e a expropriação forçada antecedem a formação de novos mercados imobiliários respaldados pelo aparato estatal."
+        },
+        {
+          "ficha_id": "T032",
+          "conceito": "Expropriação de terras e propriedade privada imposta",
+          "autor": "Ho Chi Minh",
+          "obra": "Relatório sobre as questões nacional e colonial (V Congresso da Internacional Comunista)",
+          "ano": 1924,
+          "secao": "Relatório",
+          "url": "https://www.marxists.org/reference/archive/ho-chi-minh/works/1924/07/08.htm",
+          "trecho": "abolished the right of collective ownership and replaced it by private ownership",
+          "idioma": "en",
+          "como_se_aplica": "Permite analisar a substituição forçada da posse habitacional anterior pela imposição de um novo regime de propriedade privada chancelado pela potência ocupante."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a perda patrimonial e deslocamento da população original atingida pelos combates e a valorização imobiliária aproveitada por novos compradores e empresas de construção sob proteção militar.",
+      "analise_materialista": "A reconstituição imobiliária descrita em Mariupol reflete a articulação entre coerção militar e reprodução do capital. Segundo a reportagem da Deutsche Welle (única fonte sobre o fato), o solo urbano devastado abre oportunidade para a expansão da construção civil e do crédito imobiliário. A oferta de financiamento a juros reduzidos (2% ao ano) atua como mediação econômica para atrair quadros burocráticos e militares, consolidando uma base social vinculada à administração russa. Empreiteiras privadas captam rendas estatais no processo, embora subsistam dúvidas sobre a qualidade construtiva. A análise materialista indica que a garantia militar e estatal é o pressuposto para essa reestruturação mercantil do espaço ocupado.",
+      "explicacoes_alternativas": "Defensores da administração russa argumentam que a construção de habitacionais visa restabelecer a infraestrutura destruída e prover moradia a novos e antigos moradores, tratando o incentivo de crédito como política pública de desenvolvimento urbano e recuperação econômica regional.",
+      "hipoteses": [
+        "Os subsídios de crédito habitacional funcionam como política de incentivo demográfico para fixar contingentes populacionais alinhados à administração ocupante.",
+        "As margens de lucro de empreiteiras operando em Mariupol dependem centralmente de garantias e verbas orçamentárias do Estado russo."
+      ],
+      "limites_da_evidencia": "A análise limita-se a um único relato jornalístico sem acesso presencial ou auditoria de registros prediais e contratuais das empreiteiras citadas.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustada a redação dos fatos para explicitar a atribuição à fonte única (DW).",
+        "Reforçado na análise materialista o caráter dependente de fonte única e ajustada a precisão conceitual sobre expropriação territorial."
+      ],
+      "fontes": [
+        {
+          "id": "N041",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Russians snap up new homes built on Ukraine 'graveyard'",
+          "publicado": "2026-12-26",
+          "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Ruptura anticolonial e dependência estrutural no Sahel",
+      "paises_iso3": [
+        "MLI",
+        "BFA",
+        "NER",
+        "FRA"
+      ],
+      "fontes_ids": [
+        "N005"
+      ],
+      "fatos_verificaveis": [
+        "Segundo a Al Jazeera, Mali, Burkina Faso e Níger criaram a Confederação dos Estados do Sahel (AES) e efetivaram sua saída da CEDEAO em janeiro de 2025.",
+        "A reportagem indica que as tropas francesas concluíram a retirada militar do Mali em 2022 e de Burkina Faso e Níger em 2023.",
+        "De acordo com a matéria, os três governos alteraram seus códigos minerários para elevar a participação estatal (Mali garantindo até 30% e Burkina Faso 15% gratuitos) e estabeleceram cooperação militar com a Rússia."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera enfatiza o descompasso entre a busca por soberania política e a contínua dependência de apoio externo em segurança e economia. Mídias ocidentais costumam focar no ganho de influência geopolítica russa, enquanto governos da AES retratam a mudança como ruptura descolonizadora.",
+      "citacao": "seek greater independence but remain reliant on foreign powers",
+      "citacao_fonte_id": "N005",
+      "contexto_historico": "A região do Sahel manteve laços de dependência militar e financeira com a França nas décadas posteriores às independências formais. O agravamento da crise de segurança e insurgências armadas fragilizou governos civis na região, resultando em reveses militares, tomadas de poder por juntas militares e reorientação das alianças diplomáticas e de defesa a partir de 2020.",
+      "relacoes_de_trabalho": "Os dados oficiais apontam elevada proporção de emprego vulnerável e informal no Níger (83,73%) e no Mali (75,76%). A estrutura produtiva baseia-se na extração mineral primária e na agricultura de subsistência, sem absorção assalariada ampla nem diversificação industrial das forças produtivas.",
+      "referencial": [
+        {
+          "ficha_id": "T037",
+          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses, ponto 11",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia a explicar o contraste entre a proclamação de independência política e a persistência de dependência econômica e militar externa."
+        },
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Permite analisar a reorganização da presença de potências externas na disputa por recursos naturais e influência estratégica regional."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a busca declarada de autodeterminação perante a antiga metrópole e as limitações materiais e securitárias internas que impelem os Estados a recorrer a novos parceiros externos.",
+      "analise_materialista": "A reconfiguração geopolítica no Sahel reflete tensões estruturais da periferia dependente. As juntas militares buscaram ampliar a arrecadação pública ao revisar os códigos minerários, retendo participações estatais maiores nas jazidas de ouro e outros recursos. Contudo, a leitura materialista indica que o aumento percentual de cotas minerárias não altera de imediato o caráter primário-exportador dessas economias. Na ausência de parque industrial endógeno e frente a graves desafios de segurança, os governos da AES substituem a cooperação militar francesa pela assistência russa (Africa Corps). A soberania política formal enfrenta, assim, a base material caracterizada por elevada vulnerabilidade do trabalho informal e dependência de tecnologia de defesa externa.",
+      "explicacoes_alternativas": "Análises de relações internacionais sustentam que a substituição da França pela Rússia e a criação da AES constituem movimentos pragmáticos de diversificação de parcerias para maximizar a margem de manobra diplomática e combater insurgências com maior flexibilidade operacional.",
+      "hipoteses": [
+        "A remuneração do apoio securitário externo pode demandar concessões diretas ou preferenciais no setor extrativo mineral.",
+        "A saída definitiva da CEDEAO pode gerar barreiras comerciais e pressões sobre o abastecimento de bens de consumo no médio prazo."
+      ],
+      "limites_da_evidencia": "A matéria não detalha os termos financeiros específicos dos acordos de defesa com a Rússia nem o impacto real da execução dos novos códigos minerários nas receitas públicas.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Mantida a consistência dos dados de emprego vulnerável vinculados diretamente ao argumento da vulnerabilidade produtiva.",
+        "Ajustada a redação da análise materialista para manter o foco na base produtiva e nas fontes disponíveis."
+      ],
+      "fontes": [
+        {
+          "id": "N005",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "After France, who will shape the Sahel?",
+          "publicado": "2026-12-28",
+          "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "NER",
+          "pais": "Niger",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 83.7301943727191,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Indica a prevalência do trabalho informal e vulnerável no Níger, sustentando a tese de fragilidade da base produtiva."
+        },
+        {
+          "pais_iso3": "MLI",
+          "pais": "Mali",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 75.7600007193145,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o elevado índice de emprego vulnerável no Mali, evidenciando os limites materiais da economia local."
+        },
+        {
+          "pais_iso3": "MLI",
+          "pais": "Mali",
+          "indicador": "NY.GDP.MKTP.CD",
+          "nome_indicador": "PIB (US$ correntes)",
+          "valor": 30134169939.2029,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Citado no texto da análise."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Abertura de resort na Coreia do Norte e a busca por divisas sob sanções",
+      "paises_iso3": [
+        "PRK",
+        "CHN",
+        "RUS"
+      ],
+      "fontes_ids": [
+        "N043"
+      ],
+      "fatos_verificaveis": [
+        "Kim Jong Un participou da inauguração de uma estância de esqui na cidade de Samjiyon, próxima à fronteira com a China, com a presença de sua filha Ju Ae.",
+        "Segundo a agência estatal KCNA, a obra visa promover a cultura de esqui e elevar os padrões de vida da população.",
+        "Segundo o jornal The Korea Times, citado pela Deutsche Welle, o resort é visto como voltado a turistas chineses e russos para gerar receitas enquanto o país segue sob sanções internacionais.",
+        "A economia norte-coreana cresceu mais de 3% em 2025, pelo terceiro ano consecutivo, segundo estimativa do banco central da Coreia do Sul citada na matéria, que atribuiu o avanço à cooperação bélica com a Rússia.",
+        "Coreia do Norte e Rússia assinaram um tratado de defesa mútua em junho de 2024, após o qual Pyongyang enviou tropas para apoiar a ofensiva militar russa."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A agência estatal norte-coreana (KCNA) enquadra o complexo como símbolo de modernização, desenvolvimento civilizatório e liderança de Kim Jong Un; veículos ocidentais e sul-coreanos interpretam o projeto como instrumento de captação de divisas para contornar sanções e como exibição de prestígio dinástico.",
+      "citacao": "raise vital revenues as it continues to reel from international sanctions",
+      "citacao_fonte_id": "N043",
+      "contexto_historico": "A República Popular Democrática da Coreia encontra-se sob regimes sucessivos de sanções multilaterais e unilaterais decorrentes de seus programas nuclear e de mísseis balísticos. Desde a ascensão de Kim Jong Un em 2011, o Estado tem impulsionado megaprojetos de construção civil ao mesmo tempo em que aprofunda alianças geopolíticas, consolidando a aproximação militar e econômica com a Rússia após o tratado bilateral de 2024.",
+      "relacoes_de_trabalho": "A força de trabalho do país apresenta elevada proporção de emprego vulnerável em estimativas multilaterais. A execução de grandes empreendimentos estatais mobiliza historicamente contingentes de trabalhadores públicos e brigadas de soldados-construtores sob alocação e planejamento centralizados.",
+      "referencial": [
+        {
+          "ficha_id": "T016",
+          "conceito": "Sistema mundial de opressão colonial e estrangulamento financeiro",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo (Prefácio às edições francesa e alemã)",
+          "ano": 1920,
+          "secao": "Prefácio",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/pref02.htm",
+          "trecho": "a world system of colonial oppression and of the financial strangulation",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia na leitura de como o estrangulamento financeiro e comercial imposto por potências centrais força a economia bloqueada a conceber mecanismos alternativos de obtenção de divisas."
+        }
+      ],
+      "contradicao_principal": "Tensão entre o cerco econômico-financeiro internacional e as exigências materiais de reprodução do Estado e captação de moeda estrangeira conversível.",
+      "analise_materialista": "A leitura materialista sugere que o investimento em infraestrutura turística na zona fronteiriça com a China configura uma tentativa de captação de divisas conversíveis em um contexto de severo bloqueio financeiro liderado pelas potências ocidentais. Privado de canais bancários e comerciais convencionais, o planejamento estatal busca capturar fluxos de serviços e renda de visitantes de potências aliadas (China e Rússia). Essa alocação de trabalho excedente na construção civil cumpre simultaneamente a função econômica de canalizar moeda estrangeira fora do circuito controlado pelo Ocidente e a função política de exibição de estabilidade material e coesão interna frente às pressões externas.",
+      "explicacoes_alternativas": "Enfoques centrados em dinâmicas personalistas sustentam que tais construções expressam prioritariamente projetos de vaidade e propaganda da elite dirigente para reforçar a legitimidade dinástica da família Kim, com retorno fiscal incerto ou marginal.",
+      "hipoteses": [
+        "A estância em Samjiyon pode operar como entreposto para transações financeiras e comerciais bilaterais informais com operadores turísticos russos e chineses."
+      ],
+      "limites_da_evidencia": "A notícia apoia-se em declarações de propaganda estatal e estimativas sul-coreanas; não há dados contábeis independentes sobre custos de construção, fluxos turísticos reais ou receitas efetivas.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ratificada a classificação de 'não verificado' devido à ausência de verificação web independente além das fontes citadas na matéria.",
+        "Ajustada a redação dos fatos verificáveis para atribuir explicitamente as alegações econômicas ao banco central sul-coreano e à imprensa sul-coreana.",
+        "Conceito V. I. Lenin, Imperialismo, fase superior do capitalismo (Prefácio às edições francesa e alemã) mantido com delimitação clara sem atribuir avaliações de conjuntura ao autor clássico."
+      ],
+      "fontes": [
+        {
+          "id": "N043",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "North Korea's Kim opens ski resort in tourism drive",
+          "publicado": "2026-12-26",
+          "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "PRK",
+          "pais": "Korea, Dem. People's Rep.",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 56.765621444692,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o patamar estrutural de vulnerabilidade ocupacional na força de trabalho do país."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "África",
+      "titulo": "Disputa territorial e transbordamento regional da guerra civil sudanesa",
+      "paises_iso3": [
+        "SDN",
+        "ETH"
+      ],
+      "fontes_ids": [
+        "N046",
+        "N060"
+      ],
+      "fatos_verificaveis": [
+        "As Forças Armadas Sudanesas (SAF) e as Forças de Suporte Rápido (RSF) travaram combates armados no estado de Gedaref, perto da fronteira com a Etiópia, com ambas alegando vitória militar sem confirmação independente.",
+        "Ataques com drones causaram a morte de três civis na cidade de Gedaref, segundo declaração de fonte médica à AFP.",
+        "Disparos de artilharia atingiram residências e postos de combustível na cidade fronteiriça etíope de Genda Wuha, deixando dezenas de feridos, segundo relatos de residentes à Reuters.",
+        "O Ministério das Relações Exteriores do Sudão acusou a Etiópia de apoio militar e logístico à RSF e exigiu cessação desse envolvimento; o primeiro-ministro etíope rejeitou a acusação e afirmou neutralidade.",
+        "A ONU reportou que a escalada dos confrontos em Gedaref gerou a fuga forçada de milhares de pessoas e ameaça a segurança da população civil."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A cobertura jornalística internacional foca na instabilidade militar fronteiriça e no perigo de conflagração regional; a agência multilateral da ONU concentra-se nas consequências humanitárias e na emergência de proteção aos deslocados civis.",
+      "citacao": "Both rival factions in Sudan's civil war claimed victory on Friday",
+      "citacao_fonte_id": "N046",
+      "contexto_historico": "A guerra civil sudanesa iniciada em 2023 resultou da ruptura armada entre o exército regular e os paramilitares da RSF pelo domínio do Estado e de suas rendas. O estado de Gedaref é uma região de produção agrícola estratégica no leste sudanês que faz fronteira com a Etiópia, zona historicamente marcada por contenciosos territoriais e fundiários, com destaque para a região de Al-Fashaga.",
+      "relacoes_de_trabalho": "A conflagração desestrutura diretamente a produção agrícola e a economia camponesa em Gedaref, acelerando a expulsão forçada de mão de obra rural e elevando os índices de vulnerabilidade laboral e dependência de socorro humanitário.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "Serve para analisar a disputa armada entre exército e paramilitares como uma cisão violenta pelo controle do aparelho estatal e de suas capacidades coercitivas."
+        }
+      ],
+      "contradicao_principal": "Conflito violento entre facções militarizadas pelo domínio do aparato de coerção estatal e pela apropriação dos circuitos territoriais e excedentes econômicos.",
+      "analise_materialista": "A incursão da RSF no estado de Gedaref reflete o interesse material em fraturar o controle logístico das Forças Armadas Sudanesas e disputar o excedente agrário do leste do país, bem como o acesso aos corredores de fronteira com a Etiópia. A guerra civil expressa o choque fratricida entre frações militares pela apropriação dos recursos públicos, minerais e fundiários. A internacionalização das tensões com a Etiópia demonstra a subordinação das populações periféricas a disputas geopolíticas regionais, onde o transbordamento bélico destrói infraestruturas vitais e desloca camponeses para a precarização e desapropriação total.",
+      "explicacoes_alternativas": "Abordagens institucionalistas e diplomáticas atribuem os confrontos ao vácuo de autoridade estatal pós-transição, à falência de canais diplomáticos bilaterais e a desavenças personalistas entre as lideranças militares de Cartum e da RSF.",
+      "hipoteses": [
+        "O avanço da RSF em direção à fronteira etíope visa consolidar rotas terrestres alternativas de reabastecimento logístico e bélico."
+      ],
+      "limites_da_evidencia": "Não há meios independentes no terreno para aferir o volume real de combatentes mortos de lado a lado nem a veracidade da assistência etíope à RSF.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Confirmada a qualificação de 'parcialmente corroborado' com base no contraste entre dados humanitários da ONU e versões militares conflitantes.",
+        "Delimitada estritamente a aplicação da ficha teórica V. I. Lenin, O Estado e a Revolução à natureza da disputa coercitiva estatal.",
+        "Mantida a citação textual idêntica ao despacho da DW e verificado o tamanho das frases analíticas.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N046",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+          "publicado": "2026-12-26",
+          "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N060",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Escalating violence forces thousands to flee in Sudan",
+          "publicado": "2026-12-27",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169076"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 2,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "SDN",
+          "pais": "Sudan",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 39.6653000762195,
+          "ano": "2022",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Evidencia a vulnerabilidade estrutural das relações ocupacionais no Sudão, agravada pelas dinâmicas bélicas de expropriação e deslocamento."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Ataque houthi atinge trabalhadores migrantes em Riad em meio à escalada regional",
+      "paises_iso3": [
+        "SAU",
+        "YEM"
+      ],
+      "fontes_ids": [
+        "N021"
+      ],
+      "fatos_verificaveis": [
+        "A defesa civil da Arábia Saudita informou a morte de duas mulheres (uma egípcia e uma síria) e ferimentos em 24 pessoas devido à queda de destroços de um míssil houthi interceptado em Riad.",
+        "Entre os feridos registrados pelas autoridades sauditas constam cidadãos de Egito, Síria, Iêmen, Bangladesh, Filipinas, Índia e Etiópia, além de oito sauditas.",
+        "O porta-voz houthi, Yahya Sarea, alegou ter atingido duas usinas elétricas em Riad e um alvo em Khamis Mushait (não confirmados oficialmente), além de atribuir a caças sauditas 197 ataques aéreos contra Sanaa em 24 horas."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC enfatiza as baixas civis e os danos a infraestruturas na capital saudita, situando o ataque no contexto da reintensificação do conflito após o rompimento do cessar-fogo informal. As autoridades sauditas destacam a resposta imediata e o caráter limitado dos danos, enquanto o porta-voz houthi enquadra a ação como retaliação a bombardeios em Sanaa e ao bloqueio marítimo.",
+      "citacao": "Civilian infrastructure suffered \"limited\" damage, authorities said.",
+      "citacao_fonte_id": "N021",
+      "contexto_historico": "A intervenção liderada pela Arábia Saudita no Iêmen iniciou-se em 2015 em apoio ao governo reconhecido internacionalmente contra o movimento Ansar Allah (Houthis). Após anos de guerra e grave crise humanitária, um cessar-fogo informal vigorou até julho, quando os Houthis anunciaram embargo marítimo e retomaram ataques no Mar Vermelho e contra a infraestrutura saudita.",
+      "relacoes_de_trabalho": "A presença de migrantes de Egito, Síria, Bangladesh, Filipinas, Índia e Etiópia entre as vítimas reflete a dependência da infraestrutura urbana saudita da força de trabalho estrangeira, frequentemente submetida a regimes de contratação precarizados e exposta aos riscos de conflitos militares nas áreas urbanas.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Permite analisar a dimensão geopolítica dos confrontos no Oriente Médio no âmbito das disputas sobre rotas comerciais e infraestruturas energéticas."
+        },
+        {
+          "ficha_id": "T023",
+          "conceito": "Contradição principal",
+          "autor": "Mao Tsé-Tung",
+          "obra": "Sobre a Contradição",
+          "ano": 1937,
+          "secao": "seção 4",
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm",
+          "trecho": "one of them is necessarily the principal contradiction",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia a identificar o choque entre o bloco de coalizão e o movimento iemenita como contradição central na dinâmica regional recente."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a projeção de segurança e estabilidade econômica do Estado saudita e as ações de retaliação militar contra sua infraestrutura produtiva e urbana.",
+      "analise_materialista": "Em caráter preliminar, a leitura materialista baseada na única fonte disponível destaca que a composição das baixas civis — majoritariamente trabalhadores migrantes subalternos — expõe a vulnerabilidade da força de trabalho que sustenta os serviços e a infraestrutura saudita. A alegação houthi de ter visado usinas elétricas aponta para a tentativa de infligir custos à base produtiva do adversário em meio à escalada militar regional.",
+      "explicacoes_alternativas": "Análises liberais de relações internacionais interpretam as ações houthis como agressão assimétrica por procuração em favor dos interesses estatais iranianos, visando desestabilizar os acordos regionais de segurança.",
+      "hipoteses": [
+        "A reiteração de ataques contra centros urbanos sauditas pode elevar os custos de seguros de transporte marítimo e energia na região.",
+        "A vitimização de migrantes pode intensificar pressões diplomáticas de países emissores de mão de obra por maiores garantias de proteção."
+      ],
+      "limites_da_evidencia": "Há apenas uma fonte noticiosa disponível, assentada em declarações das partes combatentes sem confirmação neutra independente sobre o volume de baixas ou a precisão dos alvos.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Reduzida a análise materialista para menos de 80 palavras e marcada como preliminar devido à escassez de evidências (fonte única BBC World).",
+        "Rebaixada a confiança de 'média' para 'baixa' pela ausência de verificação independente dos relatos dos beligerantes.",
+        "Ajustada a redação para explicitar a atribuição de alegações ao porta-voz houthi e às autoridades sauditas."
+      ],
+      "fontes": [
+        {
+          "id": "N021",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+          "publicado": "2026-12-27",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Ásia",
+      "titulo": "Tensões políticas e distúrbios fronteiriços com retorno de Sheikh Hasina a Bangladesh",
+      "paises_iso3": [
+        "BGD",
+        "IND"
+      ],
+      "fontes_ids": [
+        "N009",
+        "N026",
+        "N032"
+      ],
+      "fatos_verificaveis": [
+        "Um policial foi morto a tiros e outro ficou ferido em distúrbios armados no distrito de Jessore e em Chittagong, atribuídos pela polícia a apoiadores da Liga Awami.",
+        "O governo de Bangladesh anunciou intenção de prender a ex-primeira-ministra Sheikh Hasina caso ela cruze a fronteira pelo posto de Benapole, mencionando sua condenação à morte à revelia por crimes contra a humanidade relativos à repressão de protestos em 2024.",
+        "Na Índia, o ministro-chefe de Bengala Ocidental, Suvendu Adhikari, afirmou que a polícia estadual recebeu instruções federais para garantir a segurança de Hasina até a linha de fronteira.",
+        "Segundo a polícia e grupos de direitos humanos citados pela imprensa, ao menos 26 pessoas morreram em distúrbios e milhares de apoiadores da Liga Awami foram detidos desde meados de novembro."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A Al Jazeera detalha os confrontos físicos, o uso de coquetéis molotov, a reação armada do BNP e as declarações da polícia. A France 24 enfoca a dimensão legal da condenação à revelia e os reforços de segurança na passagem fronteiriça de Benapole.",
+      "citacao": "A police officer has been shot dead, and another was injured in riots",
+      "citacao_fonte_id": "N009",
+      "contexto_historico": "Sheikh Hasina governou Bangladesh de 2009 até ser deposta em 2024 por intensos protestos populares e estudantis. Refugiada na Índia, foi julgada à revelia sob acusação de crimes contra a humanidade. A transição política abriu espaço para o fortalecimento do partido opositor BNP e novos arranjos de poder sob forte polarização social.",
+      "relacoes_de_trabalho": "A economia bengalesa apoia-se centralmente no setor fabril exportador de vestuário. A instabilidade política e a violência de rua mobilizam frações populares e jovens desempregados em disputas partidárias, enquanto as reivindicações materiais e salariais da massa trabalhadora enfrentam a deterioração do ambiente produtivo e o aumento da repressão estatal.",
+      "referencial": [
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "Explica a atuação da polícia e do sistema judiciário em Bangladesh como instrumentos do aparato estatal para reprimir oposições e conter antagonismos políticos."
+        },
+        {
+          "ficha_id": "T037",
+          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses, ponto 11",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "idioma": "en",
+          "como_se_aplica": "Ilumina como a tutela da segurança de Hasina por autoridades indianas reflete as assimetrias geopolíticas e a dependência regional de Bangladesh."
+        }
+      ],
+      "contradicao_principal": "A disputa intra-oligárquica pelo controle do aparato estatal entre a Liga Awami e a coligação governamental do BNP, num contexto de ingerência geopolítica regional.",
+      "analise_materialista": "A crise desencadeada pela tentativa de retorno de Sheikh Hasina expressa a fratura das superestruturas políticas em Bangladesh. A facilitação de segurança oferecida por autoridades indianas até a fronteira evidencia como o Estado vizinho busca preservar canais de influência sobre a política bengalesa. Internamente, o uso de acusações penais e a mobilização de aparatos policiais com promessa de repressão severa mostram o emprego do Estado como instrumento de contenção da fração partidária rival, enquanto amplos contingentes de trabalhadores urbanos e jovens permanecem expostos à violência política instrumentalizada.",
+      "explicacoes_alternativas": "Leituras institucionais apontam os acontecimentos como desdobramento necessário do Estado de Direito para aplicação de decisões judiciais por violações de direitos humanos ocorridas em 2024, atribuindo os distúrbios exclusivamente à recusa da liderança deposta em se submeter às autoridades legais.",
+      "hipoteses": [
+        "O agravamento dos confrontos na fronteira pode levar a restrições temporárias no fluxo de transporte de cargas e comércio entre Índia e Bangladesh.",
+        "A intensificação da violência partidária pode resultar no decreto de medidas de exceção ou maior protagonismo das Forças Armadas bengalesas na segurança interna."
+      ],
+      "limites_da_evidencia": "As matérias cobrem a preparação e a expectativa do retorno, mas não acompanharam o desfecho efetivo da travessia fronteiriça no momento das reportagens.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removida referência sem respaldo direto ao ano de emissão da sentença ('2025'), mantendo a menção aos fatos de 2024 constantes nas fontes.",
+        "Inseridas atribuições explícitas às estatísticas sobre mortes e detidos (citando a polícia e organizações de direitos humanos).",
+        "Ajustado o nível de confiança para 'média' diante da incerteza sobre a efetivação do desembarque físico de Hasina.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N009",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+          "publicado": "2026-12-27",
+          "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss"
+        },
+        {
+          "id": "N026",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+          "publicado": "2026-12-27",
+          "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence"
+        },
+        {
+          "id": "N032",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Hasina faces arrest threat from Bangladeshi government",
+          "publicado": "2026-12-27",
+          "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government"
+        }
+      ],
+      "cobertura": {
+        "fontes": 2,
+        "artigos": 3,
+        "campos": 2
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Europa",
+      "titulo": "Vitória do movimento estudantil na eleição presidencial sérvia",
+      "paises_iso3": [
+        "SRB"
+      ],
+      "fontes_ids": [
+        "N004",
+        "N014",
+        "N030",
+        "N031",
+        "N037",
+        "N054"
+      ],
+      "fatos_verificaveis": [
+        "Radomir Saičić, professor universitário apoiado pelo movimento estudantil Lista Estudantil, venceu a eleição presidencial na Sérvia com estimativas de 83,7% a 86,6% dos votos, segundo dados da CRTA e da própria Lista Estudantil citados por BBC, DW e France 24.",
+        "A participação eleitoral ficou em 33,2%, segundo o instituto CRTA, valor significativamente menor do que os 69% registrados nas eleições parlamentares de outubro, conforme BBC e DW.",
+        "O partido SNS, do ex-presidente Aleksandar Vučić, não apresentou candidato na disputa presidencial em protesto contra o que classificou de perseguição política, segundo a BBC e a DW.",
+        "Uma série de explosões em 12 de dezembro de 2026 na fábrica de explosivos Prva Iskra em Barič deixou 20 mortos e mais de 1.700 feridos, gerando suspeitas de inteligência ocidental sobre sabotagem russa, acusação categoricamente negada por Moscou, segundo a BBC, DW e NPR."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A mídia pública ocidental (BBC, DW, NPR) destaca o processo como transição democrática e fim de 14 anos de domínio autocrático do SNS, salientando as incertezas geopolíticas e a investigação sobre a fábrica de munições. A Al Jazeera enfatiza a consolidação política do movimento originado nos protestos estudantis.",
+      "citacao": "democracy is returning to our country",
+      "citacao_fonte_id": "N014",
+      "contexto_historico": "O movimento estudantil ganhou impulso após o desabamento do teto da estação ferroviária de Novi Sad em novembro de 2024, que matou 16 pessoas e desencadeou protestos contra a corrupção. Em outubro de 2026, a Lista Estudantil venceu as eleições parlamentares, levando Aleksandar Vučić a renunciar à presidência para tentar o cargo de primeiro-ministro. A Sérvia mantém historicamente uma posição de equilíbrio geopolítico entre a candidatura à União Europeia e parcerias com Rússia e China.",
+      "relacoes_de_trabalho": "A vitória reflete a mobilização de estudantes, acadêmicos e setores urbanos contra o aparelhamento estatal. No setor industrial de defesa, as explosões na fábrica de Barič — uma das poucas produtoras de TNT na Europa — evidenciam os riscos laborais e as exigências de produtividade associadas ao reabastecimento militar internacional.",
+      "referencial": [
+        {
+          "ficha_id": "T037",
+          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses, ponto 11",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia na compreensão da autonomia política limitada da Sérvia diante de pressões geopolíticas de grandes potências e de sua dependência econômica externa."
+        }
+      ],
+      "contradicao_principal": "A contradição entre as demandas sociais internas por reformas institucionais e os limites impostos pela inserção periférica do país no cenário geopolítico e econômico europeu.",
+      "analise_materialista": "A eleição de Radomir Saičić assinala uma reorganização no aparato político governamental sérvio após a vitória parlamentar da oposição. Contudo, a acentuada queda na participação eleitoral (33,2%) sugere limites na mobilização popular para um cargo de atribuições predominantemente cerimoniais. Sob uma perspectiva materialista, a nova administração enfrenta condicionantes da divisão internacional do trabalho: a busca pela adesão à União Europeia exige reformas alinhadas ao capital europeu, ao passo que a dependência energética e laços diplomáticos explicam a recusa em adotar sanções à Rússia. A destruição da fábrica em Barič também expõe a vulnerabilidade da infraestrutura industrial frente às pressões da economia de guerra europeia.",
+      "explicacoes_alternativas": "Leituras liberal-institucionais interpretam a eleição como o triunfo da mobilização da sociedade civil sobre um regime autocrático, enfatizando o restabelecimento da integridade eleitoral e do Estado de Direito.",
+      "hipoteses": [
+        "A baixa afluência às urnas pode enfraquecer o apoio popular necessário para implementar reformas exigidas pelo processo de adesão à UE.",
+        "A manutenção da neutralidade em relação às sanções russas visa preservar o suprimento de energia e a estabilidade econômica interna."
+      ],
+      "limites_da_evidencia": "As fontes não apresentam o plano econômico detalhado do novo governo nem laudos conclusivos sobre a causa das explosões em Barič.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Removida a ficha Karl Marx e Friedrich Engels, A Ideologia Alemã do referencial teórico por aplicação genérica.",
+        "Ajustado o texto da análise materialista para explicitar o caráter interpretativo da leitura sobre dependência energética e alinhamento econômico.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+      ],
+      "fontes": [
+        {
+          "id": "N004",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Serbia’s Saicic set to win presidential vote",
+          "publicado": "2026-12-28",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
+        },
+        {
+          "id": "N014",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Serbia's student-led movement declares victory in presidential election",
+          "publicado": "2026-12-27",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N030",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+          "publicado": "2026-12-27",
+          "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
+        },
+        {
+          "id": "N031",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Inside the student movement reshaping Serbia",
+          "publicado": "2026-12-27",
+          "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia"
+        },
+        {
+          "id": "N037",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Serbia's student movement declares victory in presidential election",
+          "publicado": "2026-12-27",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-xml-mrss"
+        },
+        {
+          "id": "N054",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Serbia votes in presidential election in the wake of deadly factory blasts",
+          "publicado": "2026-12-27",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+        }
+      ],
+      "cobertura": {
+        "fontes": 5,
+        "artigos": 6,
+        "campos": 5
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "América Latina",
+      "titulo": "Impactos do El Niño e desastre ambiental no Equador",
+      "paises_iso3": [
+        "ECU"
+      ],
+      "fontes_ids": [
+        "N059"
+      ],
+      "fatos_verificaveis": [
+        "Fortes chuvas associadas ao fenômeno El Niño deixaram mais de 100 mortos e afetaram mais de 373.000 pessoas no Equador, segundo a UN News.",
+        "As temporais provocaram um vazamento de petróleo e levaram agências da ONU a mobilizar assistência de emergência no domingo, segundo a UN News."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A única fonte disponível (UN News) adota um enquadramento institucional humanitário, focando no número de vítimas e no acionamento do socorro internacional.",
+      "citacao": "triggered an oil spill and left more than 100 dead",
+      "citacao_fonte_id": "N059",
+      "contexto_historico": "O Equador apresenta vulnerabilidades históricas a eventos climáticos associados ao El Niño, que atingem ciclicamente a infraestrutura produtiva do país. A economia equatoriana é dependente da exportação de petróleo e produtos primários, expondo o território a riscos ambientais recorrentes.",
+      "relacoes_de_trabalho": "Os impactos das chuvas e da contaminação por petróleo recaem diretamente sobre populações rurais e locais, prejudicando os meios de subsistência e a infraestrutura comunitária.",
+      "referencial": [],
+      "contradicao_principal": "A contradição entre o modelo econômico focado na extração primário-exportadora e a vulnerabilidade socioambiental das populações locais.",
+      "analise_materialista": "Análise preliminar: Com base em fonte única, a leitura materialista aponta que desastres climáticos associados ao El Niño evidenciam a vulnerabilidade de economias dependentes orientadas à extração primária. O vazamento de petróleo decorrente das chuvas transfere os custos socioambientais da infraestrutura extrativa para as comunidades locais e trabalhadores da região, revelando as contradições entre a exploração de recursos e a segurança da população.",
+      "explicacoes_alternativas": "Abordagens institucionais tratam o evento primordialmente como um desastre natural provocado por anomalias meteorológicas severas, destacando a necessidade de apoio humanitário imediato.",
+      "hipoteses": [
+        "A ocorrência simultânea de alagamentos e vazamentos sugere deficiências de manutenção e contingência na infraestrutura petroleira."
+      ],
+      "limites_da_evidencia": "Disponibilidade de apenas uma notícia curta da ONU, impedindo a checagem cruzada das causas exatas do vazamento e da dimensão dos danos.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Corrigido nome da chave 'fatos_verificables' para 'fatos_verificaveis'.",
+        "Reduzida a análise materialista para menos de 80 palavras e sinalizada explicitamente como preliminar, conforme regra de evidência escassa."
+      ],
+      "fontes": [
+        {
+          "id": "N059",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+          "publicado": "2026-12-27",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169077"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
+    }
+  ],
+  "data": "2026-12-27",
+  "gerado_em": "2026-12-28T02:59:59+00:00",
+  "modo": "completo",
+  "modelos": [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash"
+  ],
+  "modelo": "gemini-3.8-flash, gemini-3.6-flash",
+  "fontes_consultadas": {
+    "Brasil de Fato": "erro_http_404",
+    "Peoples Dispatch": "desatualizado",
+    "TeleSUR English": "erro_http_404",
+    "Africa Is a Country": "desatualizado",
+    "Al Jazeera English": "ok",
+    "BBC World": "ok",
+    "The Guardian World": "erro_http_403",
+    "France 24": "ok",
+    "Deutsche Welle": "ok",
+    "NPR World": "ok",
+    "UN News": "ok"
+  },
+  "total_noticias_coletadas": 64,
+  "textos_integrais_lidos": 20,
+  "fatos_verificados_na_web": 0,
+  "duracao_minutos": 47.2,
+  "aviso_metodologico": "Referencial teórico declarado: marxismo-leninismo-maoísmo (Marx, Engels, Lenin, Mao Tsé-Tung e Ho Chi Minh). Os trechos citados são curtos e conferidos nas páginas do Marxists Internet Archive; os conceitos são ferramentas de leitura, não provas. Análise gerada por IA a partir de notícias de fontes com perfis editoriais distintos. Números vêm do Banco Mundial (preenchidos pelo código, não pelo modelo). Links e citações são conferidos automaticamente. A verificação na web é uma checagem auxiliar. O contexto histórico vem do conhecimento geral do modelo e deve ser conferido. A análise materialista é uma interpretação, não um fato."
+}
