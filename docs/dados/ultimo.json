@@ -10,33 +10,250 @@
     "Causa provável: limites do plano gratuito da API do Gemini (modelos Pro e busca na web costumam exigir o plano pago).",
     "A verificação independente na web não funcionou em nenhum fato: todos os itens ficam 'não verificados'."
   ],
-  "manchete_do_dia": "Ofensivas tarifárias dos EUA e escaladas militares globais intensificam disputas geopolíticas",
-  "resumo_executivo": "Os EUA aplicam tarifas automotivas, sobretaxam o cobre, banem veículos chineses e atacam o porto de Havana. No Oriente Médio, ameaças no Estreito de Ormuz impactam o petróleo e a ONU planeja sair do Líbano. A Europa registra trégua entre Rússia e Ucrânia e míssil russo na Finlândia. A disputa sino-americana foca em Taiwan e semicondutores, enquanto África e Paquistão enfrentam crises sanitárias, conflitos armados e disputas por recursos.",
+  "manchete_do_dia": "Ofensivas militares dos EUA e disputas por recursos estratégicos acentuam tensões globais",
+  "resumo_executivo": "Ações militares conjuntas de EUA e Israel contra o Irã e o bombardeio norte-americano a um estaleiro em Havana evidenciam o avanço da coerção bélica. Paralelamente, tarifas de 35% impostas pelos EUA tensionam a indústria canadense. No Oriente Médio, Gaza sofre destruição de sua infraestrutura e a ONU inicia a retirada do Líbano. Pausas temporárias ocorrem na Ucrânia e no Congo, enquanto a Ásia registra disputas por terras raras e jazidas minerais.",
   "itens": [
     {
+      "regiao": "Oriente Médio",
+      "titulo": "Ataques conjuntos de EUA e Israel ao Irã e retaliação com mísseis aprofundam conflito regional",
+      "paises_iso3": [
+        "USA",
+        "ISR",
+        "IRN"
+      ],
+      "fontes_ids": [
+        "N002",
+        "N003",
+        "N006",
+        "N007",
+        "N008",
+        "N011",
+        "N018",
+        "N025",
+        "N026",
+        "N049",
+        "N052"
+      ],
+      "fatos_verificaveis": [
+        "EUA e Israel executaram bombardeios aéreos, de mísseis e de drones em diversas cidades iranianas, incluindo Teerã e Mashhad, segundo declarações de Donald Trump e autoridades militares israelenses (Al Jazeera English, NPR World).",
+        "O Irã realizou disparos de retaliação com mísseis contra Israel, provocando alertas e interceptações sobre Tel Aviv e Jerusalém (Al Jazeera English, Al Jazeera English, Al Jazeera English, NPR World).",
+        "O presidente dos EUA declarou que se o Irã atingir infraestruturas energéticas da região, sua economia e seu setor de energia serão destruídos (Al Jazeera English).",
+        "Autoridades médicas iranianas reportaram a morte de uma criança de dois anos e feridos em decorrência de ataques contra áreas residenciais, segundo relato veiculado pela agência Fars (Al Jazeera English).",
+        "Mídias norte-americanas e a agência Axios reportaram que a ofensiva israelense tentou atingir o líder supremo iraniano Mojtaba Khamenei em Mashhad (Al Jazeera English, Al Jazeera English).",
+        "A Arábia Saudita interceptou cinco mísseis disparados pelo Irã e alertas foram acionados em Dubai, segundo a rádio NPR (NPR World)."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "Veículos ocidentais e aliados retratam a ofensiva como ação preventiva para degradar capacidades nucleares e responder a ameaças. Emissoras do Oriente Médio e agências iranianas enquadram os bombardeios como agressão direta à soberania, ressaltando o impacto sobre civis e a legitimidade das retaliações militares.",
+      "citacao": "turn the military strikes into political and strategic long-term gains",
+      "citacao_fonte_id": "N011",
+      "contexto_historico": "A confrontação entre Washington, Tel Aviv e Teerã remonta à ruptura da Revolução de 1979 e à disputa contínua pelo controle estratégico das rotas de navegação no Golfo Pérsico, como o Estreito de Ormuz. Conforme contextualizado na imprensa, a escalada sucede ofensivas anteriores em 2026 que resultaram na morte de Ali Khamenei, sucedido por Mojtaba Khamenei, sob persistente bloqueio naval e sanções econômicas unilaterais impostas pelos EUA.",
+      "relacoes_de_trabalho": "O regime de bloqueio e sanções contra Teerã corrói a reprodução social da classe trabalhadora iraniana, elevando a vulnerabilidade ocupacional e o subemprego. A destruição física de instalações e moradias sobrecarrega trabalhadores de serviços essenciais e saúde. Nos EUA, parlamentares democratas alertam que o custo da intervenção militar pressiona os orçamentos domésticos da população trabalhadora por meio de pressões inflacionárias.",
+      "referencial": [
+        {
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
+          "autor": "V. I. Lenin",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
+          "idioma": "en",
+          "como_se_aplica": "Permite examinar o uso do poder militar por potências centrais como meio de assegurar influência geopolítica e controle sobre fluxos vitais de hidrocarbonetos."
+        },
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "Auxilia na leitura da assimetria entre Estados que projetam intervenção armada no exterior e Estados soberanos sujeitos a bloqueios e coerção externa."
+        }
+      ],
+      "contradicao_principal": "A contradição entre a projeção geopolítico-militar de EUA e Israel no Oriente Médio e a tentativa estatal iraniana de manter dissuasão e autonomia territorial.",
+      "analise_materialista": "A ação bélica deflagrada por Washington e Tel Aviv expressa a mobilização da coerção militar para neutralizar um rival geopolítico que contesta o controle de rotas cruciais de escoamento energético no Golfo. A ameaça explícita à infraestrutura de energia iraniana reflete a tática de inviabilizar a reprodução material do Estado adversário. A resposta militar de Teerã busca sustentar sua capacidade de dissuasão diante da ameaça de desarticulação institucional, enquanto divisões no parlamento norte-americano sugerem temores quanto aos custos fiscais e à volatilidade inflacionária de uma guerra aberta.",
+      "explicacoes_alternativas": "Porta-vozes oficiais norte-americanos e israelenses argumentam que a operação possui objetivo estritamente defensivo e cirúrgico, visando deter a reconstituição do programa nuclear iraniano e prevenir atentados contra autoridades aliadas.",
+      "hipoteses": [
+        "A intensificação das trocas de fogo no Estreito de Ormuz pode elevar os custos de frete marítimo e prêmios de seguro, afetando o preço internacional do petróleo."
+      ],
+      "limites_da_evidencia": "Os dados sobre danos materiais, alvos precisos e vítimas provêm de informes militares e despachos estatais emitidos no calor dos acontecimentos, carecendo de confirmação pericial independente.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Ajustado 'status_checagem' para 'não verificado' devido à ausência do bloco de verificação web independente, cumprindo a Regra 10.",
+        "Ajustada a redação do 'como_se_aplica' para assegurar estrita neutralidade enunciativa e manter rigor conceitual materialista sem imputar juízos aos teóricos."
+      ],
+      "fontes": [
+        {
+          "id": "N002",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+          "publicado": "2027-01-02",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
+        },
+        {
+          "id": "N003",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+          "publicado": "2027-01-02",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+        },
+        {
+          "id": "N006",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Explosions reported in Tel Aviv and Jerusalem",
+          "publicado": "2027-01-02",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss"
+        },
+        {
+          "id": "N007",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+          "publicado": "2027-01-02",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
+        },
+        {
+          "id": "N008",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Trump says US and Israel have resumed strikes on Iran",
+          "publicado": "2027-01-01",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss"
+        },
+        {
+          "id": "N011",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Iran fires missiles after new joint US-Israeli attack",
+          "publicado": "2027-01-01",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+        },
+        {
+          "id": "N018",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "publicado": "2027-01-01",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N025",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "US and Israel launch strikes on Iran",
+          "publicado": "2027-01-02",
+          "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran"
+        },
+        {
+          "id": "N026",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+          "publicado": "2027-01-02",
+          "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
+        },
+        {
+          "id": "N049",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "The U.S. and Israel have launched new strikes against Iran",
+          "publicado": "2027-01-01",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+        },
+        {
+          "id": "N052",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+          "publicado": "2027-01-01",
+          "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
+        }
+      ],
+      "cobertura": {
+        "fontes": 4,
+        "artigos": 11,
+        "campos": 4
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "IRN",
+          "pais": "Iran, Islamic Rep.",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 39.5225758630272,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mostra a alta vulnerabilidade ocupacional da classe trabalhadora iraniana sob choques de guerra e sanções."
+        },
+        {
+          "pais_iso3": "IRN",
+          "pais": "Iran, Islamic Rep.",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 21.1370947403597,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Evidencia o peso da indústria no PIB iraniano sob risco de destruição física e bloqueio."
+        },
+        {
+          "pais_iso3": "USA",
+          "pais": "United States",
+          "indicador": "NE.TRD.GNFS.ZS",
+          "nome_indicador": "Comércio exterior (% do PIB)",
+          "valor": 25.0160172978284,
+          "ano": "2024",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Contextualiza a exposição da economia dos EUA a turbulências nas rotas comerciais globais de insumos."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
       "regiao": "América do Norte",
-      "titulo": "Escalada tarifária sobre o setor automotivo e desestabilização da cadeia integrada regional",
+      "titulo": "Protecionismo dos EUA eleva tarifas sobre o setor automotivo e tensiona a indústria canadense",
       "paises_iso3": [
         "USA",
         "CAN"
       ],
       "fontes_ids": [
-        "N007",
-        "N014"
+        "N022",
+        "N034",
+        "N052"
       ],
       "fatos_verificaveis": [
-        "O governo dos Estados Unidos elevou as tarifas de importação sobre veículos e autopeças do Canadá de 25% para 35% por meio de proclamação presidencial assinada no fim de dezembro de 2026.",
-        "O primeiro-ministro canadense, Mark Carney, classificou as tarifas como inteiramente injustificadas, denunciou violação do tratado USMCA e declarou prontidão para medidas retaliatórias.",
-        "A montadora Stellantis paralisou operações em fábricas na América do Norte e transferiu a produção da unidade de Brampton, em Ontário, para os EUA, em resposta à pressão tarifária.",
-        "O governo do Canadá aprovou pacote financeiro de assistência à Stellantis cobrindo benefícios para 2.200 operários suspensos e concessão de alívio fiscal."
+        "O presidente dos EUA, Donald Trump, assinou proclamação aumentando as tarifas sobre veículos e autopeças importados do Canadá de 25% para 35% (BBC World, NPR World).",
+        "O primeiro-ministro do Canadá, Mark Carney, declarou que as novas alíquotas são injustificadas e violam o acordo comercial trilateral (CUSMA/USMCA) (BBC World).",
+        "Segundo Mark Carney, o setor automotivo norte-americano emprega diretamente 125 mil trabalhadores no Canadá, 800 mil no México e 1 milhão nos Estados Unidos (BBC World).",
+        "A montadora Stellantis suspendeu temporariamente operações em fábricas nos três países e interrompeu a produção em Brampton, no Canadá, transferindo linhas para os EUA (BBC World).",
+        "O governo do Canadá concedeu repasse de 159 milhões de dólares canadenses por ano durante três anos para garantir benefícios a 2.200 operários suspensos na fábrica de Brampton (BBC World)."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A Al Jazeera enfatiza o discurso de Trump sobre o déficit comercial bilateral e o uso coercitivo de tarifas como mecanismo de negociação diplomática. A BBC focaliza as distorções imediatas na cadeia de valor compartilhada, os custos inflacionários repassados ao consumidor e os desembolsos do Estado canadense para atenuar o impacto sobre o emprego local.",
-      "citacao": "new tariffs will harm the entire North American automotive industry",
-      "citacao_fonte_id": "N007",
-      "contexto_historico": "A indústria automobilística na América do Norte consolidou-se ao longo de seis décadas como um complexo produtivo profundamente integrado, desde o Pacto Automotivo bilateral de 1965 e a assinatura do NAFTA em 1994, posteriormente repactualizado sob o USMCA no primeiro mandato de Donald Trump. Componentes e montagens intermediárias cruzam fronteiras repetidas vezes antes da conclusão do veículo final. A persistência dos déficits comerciais norte-americanos e a retórica nacionalista converteram a política comercial dos EUA em instrumento de pressão política direta contra os termos contratuais previamente acordados entre os sócios do bloco.",
-      "relacoes_de_trabalho": "Segundo Mark Carney, citado nas matérias, o setor automotivo regional emprega diretamente 125 mil trabalhadores no Canadá, 800 mil no México e 1 milhão nos Estados Unidos. A imposição de sobretaxas altera a alocação do trabalho vivo: plantas como a de Brampton tiveram produção suspensa, provocando licenças compulsórias temporárias de 2.200 operários. Nesse cenário, o fundo público canadense foi acionado para arcar com o custo de benefícios salariais, enquanto a fração do operariado industrial enfrenta insegurança de postos e precarização induzida pelo reposicionamento geográfico das corporações.",
+      "enquadramentos_comparados": "A Casa Branca fundamenta a elevação tarifária na segurança nacional e na correção de desequilíbrios comerciais, buscando reter manufatura em solo norte-americano. O governo e porta-vozes canadenses apontam violação das normas do USMCA e alertam para desestruturação nas cadeias integradas de produção continental.",
+      "citacao": "harm the entire North American automotive industry, which directly employs 125,000 workers in Canada",
+      "citacao_fonte_id": "N022",
+      "contexto_historico": "A indústria automobilística norte-americana desenvolveu um arranjo produtivo transnacional consolidado desde o NAFTA e reafirmado no USMCA, no qual autopeças transitam várias vezes pelas fronteiras antes do veículo final. O recurso reiterado a tarifas punitivas por Washington sinaliza tensões no multilateralismo de livre-comércio, recorrendo à coerção alfandegária para forçar a relocalização de plantas e concessões em mercados correlatos.",
+      "relacoes_de_trabalho": "As barreiras tarifárias impactam diretamente o emprego operário: a suspensão de atividades na fábrica da Stellantis em Brampton afetou 2.200 operários, demandando subsídios estatais para a sustentação de benefícios. A reorganização transfronteiriça das montadoras submete os trabalhadores industriais no Canadá, México e EUA à precarização, ameaças de deslocalização e volatilidade de contratos.",
       "referencial": [
         {
           "ficha_id": "T013",
@@ -48,118 +265,7 @@
           "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
           "trecho": "given a cosmopolitan character to production and consumption in every country",
           "idioma": "en",
-          "como_se_aplica": "Ilumina a contradição entre a divisão transnacional da manufatura automotiva e os entraves protecionistas estatais que rompem cadeias de valor integradas."
-        },
-        {
-          "ficha_id": "T014",
-          "conceito": "Imperialismo como estágio monopolista do capitalismo",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 7",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
-          "trecho": "imperialism is the monopoly stage of capitalism",
-          "idioma": "en",
-          "como_se_aplica": "Ajuda a compreender o uso do aparato estatal por capitais monopolistas centrais para disputar excedentes e reorientar investimentos produtivos."
-        }
-      ],
-      "contradicao_principal": "A contradição entre o caráter altamente socializado e transnacional da cadeia produtiva de autopeças e a intervenção nacional-estatal que busca reter mais-valia em território norte-americano.",
-      "analise_materialista": "A ofensiva tarifária de Washington contra o Canadá ilustra a resposta do Estado hegemônico à perda relativa de dinamismo manufatureiro perante o mercado mundial. A leitura materialista sugere que a administração norte-americana utiliza sua escala mercantil e poder geopolítico como alavanca extorsiva para forçar a relocalização do capital monopolista para o interior de suas fronteiras. A decisão da Stellantis de transferir linhas produtivas de Ontário para solo norte-americano evidencia como a coerção estatal reorienta fluxos corporativos em detrimento do trabalho industrial canadense. Por outro lado, a reação do Estado canadense — que, segundo a BBC, destinou C$ 159 milhões anuais para subsidiar trabalhadores dispensados e concedeu C$ 60 milhões em alívio tarifário — demonstra a socialização dos prejuízos operacionais pelo erário público para amortecer a crise de rentabilidade corporativa. Longe de ser um desvio pontual, a medida expressa uma fratura intra-capitalista no centro econômico mundial.",
-      "explicacoes_alternativas": "A vertente institucionalista e liberal sustenta que a disputa resulta de táticas extremas de negociação bilateral e de populismo eleitoral que perturbam a alocação ótima definida pelas vantagens comparativas. Defende que a plena reabilitação das comissões de arbitragem do USMCA e o livre-comércio seriam suficientes para estancar as perdas mútuas e recompor a eficiência dos mercados sem subsídios governamentais.",
-      "hipoteses": [
-        "A elevação de custos de insumos automotivos no bloco norte-americano acelerará a perda de competitividade das montadoras regionais perante concorrentes elétricos asiáticos no mercado internacional."
-      ],
-      "limites_da_evidencia": "Os textos fornecidos não informam quais retaliações concretas o governo canadense implementará nem o impacto exato sobre os índices de inflação ao consumidor final.",
-      "confianca": "média",
-      "revisao_notas": [
-        "Atribuída explicitamente à BBC a referência às cifras de subsídio e alívio tarifário do governo canadense na análise materialista.",
-        "Ajustado o tom da análise materialista para evidenciar inferência teórica em vez de juízo categórico.",
-        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
-      ],
-      "fontes": [
-        {
-          "id": "N007",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "US raises tariffs on Canadian autos from 25 to 35 percent",
-          "publicado": "2027-01-01",
-          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
-        },
-        {
-          "id": "N014",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "Trump raises US auto tariffs on Canada in trade war escalation",
-          "publicado": "2026-12-31",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "cobertura": {
-        "fontes": 2,
-        "artigos": 2,
-        "campos": 2
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "CAN",
-          "pais": "Canada",
-          "indicador": "NE.TRD.GNFS.ZS",
-          "nome_indicador": "Comércio exterior (% do PIB)",
-          "valor": 63.5179278559448,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Evidencia o alto grau de exposição da economia canadense ao comércio internacional em relação ao seu PIB."
-        },
-        {
-          "pais_iso3": "CAN",
-          "pais": "Canada",
-          "indicador": "SL.UEM.TOTL.ZS",
-          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
-          "valor": 6.907,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Fornece a linha de base do desemprego canadense antes do impacto dos choques na indústria de transformação."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "América do Norte",
-      "titulo": "Protecionismo sobre o cobre e disputa estatal por insumos estratégicos",
-      "paises_iso3": [
-        "USA"
-      ],
-      "fontes_ids": [
-        "N002"
-      ],
-      "fatos_verificaveis": [
-        "O governo dos Estados Unidos anunciou tarifa de 15% sobre a importação de cobre refinado a partir de 1º de janeiro de 2027, com previsão de escalada para 30% em janeiro de 2028, segundo despacho da Al Jazeera.",
-        "A proclamação oficial do executivo norte-americano invocou riscos à segurança nacional para justificar a medida e declarou o objetivo de estimular a capacidade de refino doméstico.",
-        "As cotações do cobre subiram até 19% nos Estados Unidos e cerca de 9% nas bolsas de mercadorias de Londres e Xangai após a divulgação do decreto.",
-        "Os principais países fornecedores de cobre refinado aos EUA citados na matéria são Chile, República Democrática do Congo e Canadá."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A Al Jazeera contextualiza a medida no avanço da infraestrutura para inteligência artificial e eletrificação, contrapondo o argumento da segurança nacional norte-americana aos riscos inflacionários para a construção civil e a manufatura de bens duráveis.",
-      "citacao": "Copper is being imported into the United States in such quantities",
-      "citacao_fonte_id": "N002",
-      "contexto_historico": "O cobre é insumo material basilar tanto para redes elétricas clássicas quanto para a expansão de centros de processamento de dados vinculados à corrida tecnológica e transição energética. Em julho de 2025, os EUA já haviam sobretaxado derivados semiacabados em 50%, gerando um movimento antecipatório de importação de cobre refinado e acúmulo expressivo de estoques no mercado estadunidense.",
-      "relacoes_de_trabalho": "A produção mundial de cobre baseia-se na extração de matérias-primas no Sul Global, historicamente marcada pela exploração intensa do trabalho em enclaves de mineração no Chile e na República Democrática do Congo. Nos Estados Unidos, o encarecimento do metal onera setores intensivos em mão de obra, como a construção civil, elevando a pressão sobre as margens operacionais de pequenas empresas que recorrem à contenção da massa salarial.",
-      "referencial": [
-        {
-          "ficha_id": "T014",
-          "conceito": "Imperialismo como estágio monopolista do capitalismo",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 7",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
-          "trecho": "imperialism is the monopoly stage of capitalism",
-          "idioma": "en",
-          "como_se_aplica": "Auxilia a examinar a disputa promovida pelo Estado nacional por insumos minerais estratégicos para garantir acumulação nos setores de tecnologia e energia."
+          "como_se_aplica": "Ajuda a compreender como a dispersão transnacional da produção industrial entra em colisão direta com a imposição de barreiras tarifárias de base nacional."
         },
         {
           "ficha_id": "T023",
@@ -171,130 +277,78 @@
           "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm",
           "trecho": "one of them is necessarily the principal contradiction",
           "idioma": "en",
-          "como_se_aplica": "Permite estruturar o conflito entre o interesse do capital produtivo por insumos baratos e a diretriz estatal de controle de suprimentos."
+          "como_se_aplica": "Permite identificar o atrito principal entre a integração regional das cadeias de suprimentos e o protecionismo estatal unilateral."
         }
       ],
-      "contradicao_principal": "A contradição entre a busca do capital industrial e da infraestrutura de IA por insumos baratos e a política estatal protecionista que eleva custos imediatos para forçar o desenvolvimento do refino doméstico.",
-      "analise_materialista": "Em caráter preliminar, a elevação tarifária sobre o cobre refinado indica o uso do aparato estatal estadunidense para tentar subsidiar a recuperação da capacidade de refino doméstico, considerada crítica para os setores de infraestrutura digital e IA. A leitura materialista sugere que a medida transfere custos para frações industriais consumidoras do insumo (como a construção civil), evidenciando tensões intra-capitalistas entre refinadores locais e indústrias transformadoras dependentes de suprimento externo.",
-      "explicacoes_alternativas": "Analistas alinhados à doutrina de segurança nacional e ao realismo político argumentam que a dependência externa de minerais críticos sujeita o país a interrupções de fornecimento em cenários de conflito geopolítico, defendendo que o aumento temporário de preços é um custo inevitável e racional para assegurar soberania industrial duradoura.",
+      "contradicao_principal": "A contradição entre a integração transnacional das cadeias de montagem do setor automotivo e a imposição de barreiras protecionistas unilaterais pelo Estado norte-americano.",
+      "analise_materialista": "A imposição de tarifas de 35% sobre veículos e autopeças canadenses expõe tensões intercapitalistas no interior do centro econômico norte-americano. A tentativa de forçar o repatriamento de etapas produtivas via decretos tarifários colide com a teia física e logística de fornecedores construída ao longo de décadas. A estratégia empresarial de curto prazo, ilustrada pela paralisação de turnos e transferências pontuais de linhas operadas pela Stellantis, descarrega sobre os trabalhadores industriais o ônus do ajuste por meio de suspensões contratuais, forçando o Estado canadense a subsidiar a reprodução da força de trabalho parada. Esse protecionismo, ao encarecer insumos intermediários, tende a gerar pressões sobre os preços finais de veículos, revelando os limites contraditórios de erguer fronteiras fiscais sobre uma infraestrutura produtiva organicamente unificada.",
+      "explicacoes_alternativas": "O governo norte-americano sustenta que a medida tarifária é uma resposta legítima a retaliações canadenses e uma ferramenta de negociação para compelir Ottawa a abrir seu mercado agropecuário (como o setor de laticínios) e nivelar condições concorrenciais.",
       "hipoteses": [
-        "A retenção e o direcionamento de estoques para os Estados Unidos forçarão economias asiáticas e europeias a firmar contratos bilaterais de longo prazo com mineradoras africanas e sul-americanas para mitigar a escassez de oferta."
+        "A imposição contínua de alíquotas sobre peças pode compelir fornecedores a postergar investimentos no Canadá, intensificando a pressão política interna sobre o governo de Mark Carney."
       ],
-      "limites_da_evidencia": "A cobertura provém de um único relato noticioso, sem detalhamento quanto ao tempo necessário para que a indústria norte-americana consiga ampliar de fato sua capacidade instalada de refino.",
-      "confianca": "baixa",
-      "revisao_notas": [
-        "Reduzida a extensão da análise materialista para menos de 80 palavras e marcada explicitamente como preliminar, conforme regra para evidência escassa de fonte única.",
-        "Rebaixada a confiança de 'média' para 'baixa' devido ao fato de o item possuir apenas uma fonte noticiosa sem confirmação externa."
-      ],
-      "fontes": [
-        {
-          "id": "N002",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Trump announces 15 percent tariff on copper imports to US",
-          "publicado": "2027-01-01",
-          "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
-        }
-      ],
-      "cobertura": {
-        "fontes": 1,
-        "artigos": 1,
-        "campos": 1
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "USA",
-          "pais": "United States",
-          "indicador": "NV.IND.MANF.ZS",
-          "nome_indicador": "Indústria de transformação (% do PIB)",
-          "valor": 9.88312756909487,
-          "ano": "2024",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Mede a participação da manufatura norte-americana, setor diretamente atingido pelo aumento nos custos de insumos metálicos."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "América do Norte",
-      "titulo": "EUA banem veículos chineses e impõem tarifas sobre o cobre",
-      "paises_iso3": [
-        "USA",
-        "CHN"
-      ],
-      "fontes_ids": [
-        "N021"
-      ],
-      "fatos_verificaveis": [
-        "O presidente dos EUA, Donald Trump, sancionou o Connected Vehicle Security Act, proibindo a importação, fabricação e venda de veículos motores chineses até pelo menos 2042 (segundo BBC World).",
-        "Trump assinou proclamação impondo tarifas de 15% sobre a importação de cobre refinado a partir de 1º de janeiro, aumentando para 30% um ano depois (segundo BBC World).",
-        "A porta-voz do Ministério dos Negócios Estrangeiros da China, Mao Ning, declarou que os EUA violaram leis de mercado e instrumentalizaram questões comerciais sob o pretexto de segurança nacional (segundo BBC World)."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A BBC (mídia pública britânica) destaca a justificativa bipartidária de proteção à segurança nacional e empregos internos, além do salto nas cotações globais de cobre. O Ministério dos Negócios Estrangeiros chinês enquadra as medidas como protecionismo abusivo que transgride a dinâmica da economia de mercado.",
-      "citacao": "violated the laws of a market economy, overstretched the concept of national security",
-      "citacao_fonte_id": "N021",
-      "contexto_historico": "A restrição legislativa reflete o aprofundamento das disputas comerciais e industriais sino-americanas iniciadas em 2018. O avanço chinês na fabricação e no domínio tecnológico de veículos elétricos levou Washington a substituir a contenção via tarifas por proibições explícitas de entrada no mercado.",
-      "relacoes_de_trabalho": "A lei é promovida sob a premissa de salvaguardar empregos industriais fabris nos EUA diante da capacidade concorrencial das fábricas chinesas, embora a elevação das tarifas sobre o cobre tenda a encarecer insumos para os próprios trabalhadores manufatureiros norte-americanos.",
-      "referencial": [
-        {
-          "ficha_id": "T014",
-          "conceito": "Imperialismo como estágio monopolista do capitalismo",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 7",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
-          "trecho": "imperialism is the monopoly stage of capitalism",
-          "idioma": "en",
-          "como_se_aplica": "Permite compreender o emprego do aparato regulatório e sancionador estatal para blindar mercados cativos contra frações concorrentes de capital monopolista estrangeiro."
-        },
-        {
-          "ficha_id": "T013",
-          "conceito": "Mercado mundial e produção cosmopolita",
-          "autor": "Karl Marx e Friedrich Engels",
-          "obra": "Manifesto do Partido Comunista",
-          "ano": 1848,
-          "secao": "cap. 1",
-          "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
-          "trecho": "given a cosmopolitan character to production and consumption in every country",
-          "idioma": "en",
-          "como_se_aplica": "Ajuda a interpretar a contradição entre a integração transnacional da circulação mercantil e a reiteração de barreiras estatais de natureza protecionista."
-        }
-      ],
-      "contradicao_principal": "A contradição entre a tendência à internacionalização produtiva e a necessidade do capital norte-americano de barrar a concorrência industrial chinesa via poder coercitivo de Estado.",
-      "analise_materialista": "A leitura materialista sugere que a proibição até 2042 e o sobretaxamento de insumos básicos como o cobre decorrem do descompasso de competitividade do setor manufatureiro norte-americano frente à capacidade instalada chinesa. A retórica da segurança de dados e da cibersegurança atua como mediação superestrutural para uma política mercantilista de reserva de mercado. Ao vedar o capital produtivo chinês no segmento automotivo, o Estado busca estancar a desvalorização de plantas domésticas e salvaguardar margens de rentabilidade corporativa, ainda que o encarecimento de matérias-primas importadas gere pressões sobre a produção local.",
-      "explicacoes_alternativas": "A ótica institucional ocidental sustenta que a lei e as tarifas respondem estritamente à defesa da segurança nacional, prevenindo a vulnerabilidade da infraestrutura logística e de telecomunicações a ações de espionagem ou sabotagem cibernética estrangeira.",
-      "hipoteses": [
-        "A barreira prolongada a veículos e insumos chineses elevará custos na cadeia automotiva dos EUA e motivará contramedidas comerciais compensatórias por parte de Pequim."
-      ],
-      "limites_da_evidencia": "A cobertura restringe-se a despachos normativos e notas oficiais, sem detalhar impactos econômicos empíricos já consolidados no chão de fábrica ou nas redes concessionárias.",
+      "limites_da_evidencia": "As notícias indicam que as tarifas têm prazo previsto para entrada em vigor, persistindo a possibilidade de acordos pontuais ou recuos diplomáticos antes da execução efetiva das barreiras.",
       "confianca": "média",
       "revisao_notas": [
-        "Substituído o anglicismo 'weaponizaram' por 'instrumentalizaram' no fato verificável.",
-        "Ajustada a redação do 'como_se_aplica' para evitar construções esquemáticas."
+        "Ajustado 'status_checagem' para 'não verificado' devido à ausência do bloco de verificação web independente, em conformidade com a Regra 10.",
+        "Refinada a formulação teórica em 'como_se_aplica' para manter a impessoalidade e aderência estrita aos conceitos de Marx e Mao.",
+        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
       ],
       "fontes": [
         {
-          "id": "N021",
+          "id": "N022",
           "nome": "BBC World",
           "campo": "Mídia pública ocidental (Reino Unido)",
           "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "Trump signs legislation to ban Chinese cars from US market",
-          "publicado": "2026-12-31",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+          "titulo_original": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "publicado": "2027-01-01",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "id": "N034",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Trump escalates trade war with Canada over vehicle tariffs",
+          "publicado": "2027-01-01",
+          "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
+        },
+        {
+          "id": "N052",
+          "nome": "NPR World",
+          "campo": "Mídia pública ocidental (EUA)",
+          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
+          "titulo_original": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+          "publicado": "2027-01-01",
+          "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
         }
       ],
       "cobertura": {
-        "fontes": 1,
-        "artigos": 1,
-        "campos": 1
+        "fontes": 3,
+        "artigos": 3,
+        "campos": 3
       },
       "citacao_verificada": true,
       "dados": [
+        {
+          "pais_iso3": "CAN",
+          "pais": "Canada",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 9.32446695410476,
+          "ano": "2022",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Mede a importância da manufatura na composição do PIB canadense sujeita ao impacto das tarifas."
+        },
+        {
+          "pais_iso3": "CAN",
+          "pais": "Canada",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 6.907,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Indica o cenário de desemprego canadense no momento em que fábricas industriais são paralisadas."
+        },
         {
           "pais_iso3": "USA",
           "pais": "United States",
@@ -303,61 +357,40 @@
           "valor": 9.88312756909487,
           "ano": "2024",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Mostra o peso da indústria de transformação no PIB dos EUA."
-        },
-        {
-          "pais_iso3": "CHN",
-          "pais": "China",
-          "indicador": "NV.IND.MANF.ZS",
-          "nome_indicador": "Indústria de transformação (% do PIB)",
-          "valor": 24.7344421687689,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Evidencia a forte base industrial manufatureira da economia chinesa."
+          "por_que_importa": "Registra a fatia manufatureira da economia norte-americana que a política protecionista visa expandir."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
       "regiao": "América Latina",
-      "titulo": "Ataque militar dos EUA a Cuba e desdobramentos geopolíticos globais",
+      "titulo": "Bombardeio dos EUA a estaleiro naval em Havana e intensificação da coerção imperialista contra Cuba",
       "paises_iso3": [
-        "USA",
         "CUB",
-        "NGA"
+        "USA"
       ],
       "fontes_ids": [
-        "N001",
-        "N003",
-        "N005",
+        "N010",
+        "N014",
         "N015",
-        "N016",
-        "N026",
-        "N035",
-        "N039",
         "N043",
-        "N046",
-        "N054",
-        "N055",
-        "N057",
-        "N070"
+        "N047",
+        "N054"
       ],
       "fatos_verificaveis": [
-        "Os EUA executaram ataques aéreos contra instalações navais e militares no Porto de Havana alegando neutralizar um programa secreto de mísseis e drones (segundo Al Jazeera English, Al Jazeera English, BBC World, BBC World).",
-        "Avaliações de agências de inteligência norte-americanas, como a CIA, não concluíram que Cuba desenvolvia armas capazes de atingir o continente norte-americano (segundo BBC World, France 24, NPR World).",
-        "O presidente cubano Miguel Díaz-Canel negou planos ofensivos, posicionou defesas antiaéreas e propôs diálogo sério e responsável (segundo BBC World, France 24, Deutsche Welle).",
-        "O governo nigeriano destituiu seu embaixador na ONU após declarações deste condenando a agressão dos EUA sem aval de Abuja (segundo Al Jazeera English).",
-        "Alemanha, África do Sul e União Africana alertaram para a ilegitimidade do bombardeio frente ao direito internacional (segundo Deutsche Welle, Deutsche Welle, UN News).",
-        "Trump assinou memorando para aplicar a Lei de Controle Comunista de 1954 contra pessoas e organizações com laços com o governo cubano (segundo Al Jazeera English).",
-        "Pelo menos 61 contas criadas no Polymarket dias antes do ataque lucraram cerca de 143 mil dólares apostando na ofensiva militar (segundo Al Jazeera English, NPR World)."
+        "Caças norte-americanos bombardearam quatro armazéns no complexo militar-industrial Granma no porto de Havana.",
+        "O presidente dos EUA Donald Trump justificou a ação alegando destruição de drones ofensivos que ameaçariam a segurança nacional dos EUA.",
+        "O governo de Cuba rejeitou as acusações, afirmou que os sistemas de drones destinavam-se a fins estritamente defensivos e suspendeu relações diplomáticas com os EUA.",
+        "Governos africanos como África do Sul, Namíbia, Angola e Quênia, além da União Africana, manifestaram repúdio ou preocupação formal contra a ação militar norte-americana.",
+        "Líderes de países europeus como França e Reino Unido declararam não ter visto evidências jurídicas ou materiais suficientes para justificar o ataque militar."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A Casa Branca enquadra o bombardeio como defesa preventiva indispensável e instrumento para restaurar a democracia. Órgãos multilaterais, chancelerias e a imprensa ocidental apontam falta de respaldo jurídico e ausência de provas sobre a capacidade militar cubana. Países africanos e Havana denunciam o ataque como ato unilateral de agressão imperialista.",
-      "citacao": "force of law must prevail over the law of force",
-      "citacao_fonte_id": "N070",
-      "contexto_historico": "O conflito remonta ao embargo imposto após a Revolução Cubana de 1959, à agressão armada da Baía dos Porcos em 1961 e à Crise de Outubro de 1962. A reativação da Lei de Controle Comunista de 1954 repõe no presente dispositivos persecutórios típicos do macartismo no ápice da Guerra Fria.",
-      "relacoes_de_trabalho": "O bloqueio comercial e de combustíveis, agora somado aos ataques diretos a infraestruturas de estaleiro e porto, degrada a reprodução material e a disponibilidade de itens essenciais para a população trabalhadora cubana.",
+      "enquadramentos_comparados": "Veículos ocidentais destacam os danos nas docas, a contestação jurídica internacional e o ceticismo de especialistas sobre a capacidade real dos drones cubanos de ameaçar os EUA. Washington apresenta a ação como segurança preventiva e instrumento de mudança de regime. Cuba e governos do Sul Global denunciam agressão ilegítima, atentado à soberania e violação flagrante da Carta da ONU.",
+      "citacao": "was carried out in violation of international law",
+      "citacao_fonte_id": "N015",
+      "contexto_historico": "Cuba suporta o bloqueio econômico e financeiro imposto pelos EUA desde 1962. O desaparecimento do bloco soviético nos anos 1990 gerou grave crise econômica estrutural. Em 2026, novas medidas de sanções secundárias e restrições energéticas extremas agravaram a situação do abastecimento na ilha, cenário aprofundado pela intervenção norte-americana na Venezuela.",
+      "relacoes_de_trabalho": "A classe trabalhadora urbana cubana, dependente em larga medida de empresas estatais e pequenos serviços autônomos, sofre diretamente os efeitos da escassez de combustíveis e da inflação induzida pelo cerco econômico. O ataque material contra a infraestrutura industrial do porto aprofunda a precariedade das condições de trabalho e pressiona os mecanismos de reprodução social cotidiana em meio ao regime de prontidão militar.",
       "referencial": [
         {
           "ficha_id": "T020",
@@ -369,100 +402,64 @@
           "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
           "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
           "idioma": "en",
-          "como_se_aplica": "Auxilia na leitura da assimetria coercitiva entre uma grande potência militar e um Estado soberano periférico alvo de intervenção armada e sanções extraterritoriais."
+          "como_se_aplica": "Permite analisar a relação de assimetria coercitiva entre uma potência hegemônica imperialista e uma nação soberana periférica sob agressão armada direta."
         },
         {
-          "ficha_id": "T037",
-          "conceito": "Independência política formal e dependência econômica, financeira e militar",
+          "ficha_id": "T016",
+          "conceito": "Sistema mundial de opressão colonial e estrangulamento financeiro",
           "autor": "V. I. Lenin",
-          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "obra": "Imperialismo, fase superior do capitalismo (Prefácio às edições francesa e alemã)",
           "ano": 1920,
-          "secao": "Teses, ponto 11",
-          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
-          "trecho": "set up states that are wholly dependent upon them economically, financially and militarily",
+          "secao": "Prefácio",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/pref02.htm",
+          "trecho": "a world system of colonial oppression and of the financial strangulation",
           "idioma": "en",
-          "como_se_aplica": "Esclarece os limites materiais da autonomia diplomática de nações como a Nigéria, cujos laços de assistência de segurança reduzem a margem de dissidência política."
+          "como_se_aplica": "Ajuda a conectar a coerção militar direta com o bloqueio financeiro e de combustíveis como peças do estrangulamento de uma formação dependente."
         }
       ],
-      "contradicao_principal": "A contradição antagônica entre a soberania nacional cubana e a estratégia de imposição de hegemonia e mudança de regime do imperialismo norte-americano.",
-      "analise_materialista": "A agressão armada ao porto de Havana marca a transição da asfixia financeira para o emprego aberto da força destrutiva. O descompasso evidente entre o discurso oficial de neutralização de 'drones ofensivos' e os relatórios internos das próprias agências norte-americanas indica que o pretexto armamentista serve para tentar forçar capitulações políticas ou colapso interno. A invocação da legislação de 1954 complementa essa linha externa ao criminalizar a solidariedade política no espaço doméstico dos EUA. O recuo diplomático de Abuja, punindo seu representante na ONU, evidencia a subordinação de governos periféricos dependentes de acordos militares e satelitais de Washington. Por fim, as apostas no Polymarket expõem a financeirização predatória, onde o acesso privilegiado à violência de Estado converte-se em apropriação rentista imediata.",
-      "explicacoes_alternativas": "A administração norte-americana assevera que agiu cirurgicamente com base em alertas de inteligência para proteger o solo continental e rotas navais contra armamentos não convencionais de fabricação estrangeira.",
+      "contradicao_principal": "Choque antagônico entre o imperativo hegemônico norte-americano de restaurar domínio irrestrito no hemisfério ocidental e o direito à autodeterminação e soberania do Estado cubano.",
+      "analise_materialista": "O bombardeio pontual em Havana não pode ser compreendido como mero incidente tático isolado. Trata-se da transição da política de estrangulamento econômico e diplomático para a coerção militar explícita, impulsionada pelo fracasso das sanções financeiras e petrolíferas em produzir uma mudança espontânea de regime na ilha. Ao atingir o estaleiro e instalações de drones, Washington visa neutralizar qualquer capacidade técnica autônoma de dissuasão militar de Cuba e intimidar parcerias com concorrentes estratégicos como China e Rússia na bacia caribenha. A leitura materialista sugere que a justificativa preventiva de segurança opera como mediação ideológica para ocultar a vulnerabilização planejada da infraestrutura periférica cubana. O custo principal recai sobre a reprodução da força de trabalho insular, que enfrenta escassez de recursos básicos e a necessidade de desviar trabalho produtivo para a prontidão defensiva militar.",
+      "explicacoes_alternativas": "A formulação liberal-estratégica de segurança nacional dos EUA sustenta que a ação constituiu um ataque cirúrgico de autodefesa preventiva indispensável, orientado a eliminar capacidades não tripuladas emergentes desenvolvidas com assistência de adversários globais antes que pudessem representar ameaça tática aos ativos marítimos ou ao território norte-americano.",
       "hipoteses": [
-        "A intensificação conjunta de ofensiva militar e sanções persecutórias visa quebrar a resistência de Havana para forçar a abertura econômica ampla ao capital externo ou precipitar fraturas no comando governamental."
+        "A liderança dos EUA pretende utilizar ataques cirúrgicos para acelerar fissuras na cúpula governamental cubana após a perda de suporte logístico venezuelano."
       ],
-      "limites_da_evidencia": "Não há balanço detalhado e verificado de forma independente sobre a amplitude das perdas materiais no porto de Havana nem sobre canais de negociação informal.",
-      "confianca": "média",
+      "limites_da_evidencia": "Não há verificação técnica independente sobre o alcance, armamento ou estado operacional real dos drones atingidos nos armazéns de Havana.",
+      "confianca": "baixa",
       "revisao_notas": [
-        "Substituído o indicador de vulnerabilidade de emprego da Nigéria por dado de comércio exterior de Cuba, mantendo o foco analítico no país central do evento militar.",
-        "Revisada a análise materialista para assegurar rigor conceitual e rastreabilidade estrita aos dados fornecidos.",
+        "Rebaixada a confiança de 'alta' para 'media' devido à falta de comprovação técnica independente sobre o alegado caráter ofensivo dos drones cubanos.",
+        "Mantidos os dados selecionados e as fichas conceituais V. I. Lenin, Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista) e V. I. Lenin, Imperialismo, fase superior do capitalismo (Prefácio às edições francesa e alemã) por adequação direta ao fato.",
         "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
       ],
       "fontes": [
         {
-          "id": "N001",
+          "id": "N010",
           "nome": "Al Jazeera English",
           "campo": "Mídia financiada pelo Estado (Catar)",
           "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+          "titulo_original": "Celebration and fear collide on Cuba’s revolutionary anniversary",
           "publicado": "2027-01-01",
-          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss"
         },
         {
-          "id": "N003",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Nigeria recalls UN ambassador over Cuba remarks",
+          "id": "N014",
+          "nome": "BBC World",
+          "campo": "Mídia pública ocidental (Reino Unido)",
+          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
+          "titulo_original": "Inside Havana shipyard targeted by US strikes",
           "publicado": "2027-01-01",
-          "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss"
-        },
-        {
-          "id": "N005",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Betting on the Cuba strike: What we know",
-          "publicado": "2027-01-01",
-          "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss"
+          "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
         },
         {
           "id": "N015",
           "nome": "BBC World",
           "campo": "Mídia pública ocidental (Reino Unido)",
           "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "'The toughest year for Cubans' - BBC reports from Havana",
-          "publicado": "2026-12-31",
-          "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+          "titulo_original": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "publicado": "2027-01-01",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "id": "N016",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "Trump says US working to get stranded Americans out of Cuba",
-          "publicado": "2026-12-31",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "N026",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
-          "publicado": "2026-12-31",
-          "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana"
-        },
-        {
-          "id": "N035",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "US intelligence contradicts Trump's justification for Cuba strikes",
-          "publicado": "2026-12-31",
-          "url": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes"
-        },
-        {
-          "id": "N039",
+          "id": "N043",
           "nome": "Deutsche Welle",
           "campo": "Mídia pública ocidental (Alemanha)",
           "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
@@ -471,7 +468,7 @@
           "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-xml-mrss"
         },
         {
-          "id": "N043",
+          "id": "N047",
           "nome": "Deutsche Welle",
           "campo": "Mídia pública ocidental (Alemanha)",
           "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
@@ -480,68 +477,22 @@
           "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-xml-mrss"
         },
         {
-          "id": "N046",
-          "nome": "Deutsche Welle",
-          "campo": "Mídia pública ocidental (Alemanha)",
-          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
-          "titulo_original": "By attacking Cuba, what is Trump trying to achieve?",
-          "publicado": "2026-12-29",
-          "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-world-4025-xml-mrss"
-        },
-        {
           "id": "N054",
           "nome": "NPR World",
           "campo": "Mídia pública ocidental (EUA)",
           "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-          "publicado": "2026-12-30",
-          "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
-        },
-        {
-          "id": "N055",
-          "nome": "NPR World",
-          "campo": "Mídia pública ocidental (EUA)",
-          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-          "publicado": "2026-12-30",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
-        },
-        {
-          "id": "N057",
-          "nome": "NPR World",
-          "campo": "Mídia pública ocidental (EUA)",
-          "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
-          "titulo_original": "Five moments that defined the U.S.-Cuba relationship",
-          "publicado": "2026-12-30",
-          "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship"
-        },
-        {
-          "id": "N070",
-          "nome": "UN News",
-          "campo": "Instituição multilateral (ONU)",
-          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
-          "titulo_original": "Security Council LIVE: US attack on Cuba",
-          "publicado": "2026-12-29",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169085"
+          "titulo_original": "The year ahead: What the world can expect in 2027",
+          "publicado": "2027-01-01",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
         }
       ],
       "cobertura": {
-        "fontes": 6,
-        "artigos": 14,
-        "campos": 6
+        "fontes": 4,
+        "artigos": 6,
+        "campos": 4
       },
       "citacao_verificada": true,
       "dados": [
-        {
-          "pais_iso3": "CUB",
-          "pais": "Cuba",
-          "indicador": "SL.UEM.TOTL.ZS",
-          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
-          "valor": 1.746,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Informa a taxa oficial de desemprego registrada na ilha caribenha sob cerco econômico."
-        },
         {
           "pais_iso3": "CUB",
           "pais": "Cuba",
@@ -550,36 +501,39 @@
           "valor": 124.863238865053,
           "ano": "2024",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Demonstra o elevado peso relativo do comércio exterior na dinâmica econômica de Cuba, refletindo a vulnerabilidade da ilha a sanções e embargos."
+          "por_que_importa": "Demonstra a alta exposição e sensibilidade da economia cubana ao comércio exterior e às sanções coercitivas."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
-      "regiao": "Oriente Médio",
-      "titulo": "Escalada bélica no Estreito de Ormuz e volatilidade nos mercados mundiais de petróleo",
+      "regiao": "Europa",
+      "titulo": "Fragilidade material e contradições do cessar-fogo de Ano Novo no conflito entre Rússia e Ucrânia",
       "paises_iso3": [
-        "USA",
-        "IRN"
+        "UKR",
+        "RUS",
+        "USA"
       ],
       "fontes_ids": [
-        "N008",
-        "N010",
-        "N019"
+        "N009",
+        "N027",
+        "N030",
+        "N058"
       ],
       "fatos_verificaveis": [
-        "O presidente dos EUA, Donald Trump, reuniu a cúpula de segurança em Mar-a-Lago para avaliar opções relativas ao Irã, declarando posteriormente que não havia ação iminente (BBC, Al Jazeera).",
-        "O chanceler iraniano Abbas Araghchi afirmou que o país está pronto para a guerra e advertiu que novos ataques colocarão em risco toda a região (Al Jazeera, BBC).",
-        "Os preços do petróleo subiram mais de 5% após relatos das reuniões nos EUA, com o barril de Brent atingindo US$ 89,46 e o WTI US$ 81,12 (BBC).",
-        "Esforços diplomáticos regionais estão sendo promovidos pelo Catar, com previsão de visita de ministros de Relações Exteriores a Teerã (Al Jazeera)."
+        "Rússia e Ucrânia cumpriram formalmente uma trégua de 48 horas no Ano Novo mediada pelos Estados Unidos.",
+        "Ambos os lados reportaram milhares de violações do cessar-fogo com fogo de artilharia e drones ao longo da linha de contato.",
+        "A Ucrânia relatou a morte de seis civis durante o período da trégua, enquanto Moscou declarou mais de 4.000 violações atribuídas a Kiev.",
+        "Ocorreu uma troca simultânea de centenas de prisioneiros de guerra em Belarus facilitada pela mediação norte-americana.",
+        "O comando militar norte-americano (EUCOM) registrou ausência de grandes ataques aéreos estratégicos de longo alcance durante a vigência do cessar-fogo."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A Al Jazeera enfatiza os apelos diplomáticos catarianos, o custo humano civil da guerra e a rejeição iraniana a imposições externas. A BBC privilegia as deliberações da Casa Branca sobre retomar ataques para forçar negociações e conter ameaças à navegação ocidental.",
-      "citacao": "Do not threaten us. We are ready for war",
-      "citacao_fonte_id": "N008",
-      "contexto_historico": "O atrito atual prolonga o cerco e o regime de sanções unilaterais imposto pelos EUA desde a ruptura do acordo nuclear em 2018. A conflagração aberta em fevereiro resultou na morte de lideranças iranianas e bombardeios a instalações militares e civis, bloqueando rotas marítimas no Golfo. A tentativa de cessar-fogo em junho naufragou diante do bloqueio naval norte-americano e da retomada de ataques iranianos a embarcações mercantes no Estreito de Ormuz.",
-      "relacoes_de_trabalho": "O bloqueio naval e as hostilidades no mar colocam em risco direto tripulações civis da navegação comercial internacional e trabalhadores das refinarias e portos. No Irã, a destruição física e as sanções financeiras estrangulam o mercado formal de trabalho, empurrando parcela expressiva da classe trabalhadora para a informalidade e a precariedade. No plano global, a disparada dos combustíveis pressiona o custo de vida e corrói salários reais das classes trabalhadoras dependentes de transporte e bens essenciais.",
+      "enquadramentos_comparados": "A mediação dos EUA enquadra a pausa como um marco encorajador de construção de confiança militar. Kiev aponta a continuidade da agressão russa na linha de contato e o custo em vidas de civis. Moscou foca nas denúncias de descumprimento por parte das tropas ucranianas, ao passo que ambos utilizam as trocas de prisioneiros como concessões pontuais reguladas.",
+      "citacao": "there were no major long-range strikes since the ceasefire began",
+      "citacao_fonte_id": "N009",
+      "contexto_historico": "Com a guerra em aproximação do seu quinto ano, o conflito transformou-se em atrito de exaustão industrial e humana. A pressão da nova administração norte-americana introduziu mediações bilaterais diretas com Moscou e redução do apoio militar financeiro irrestrito, condicionando Kiev a pausas táticas sazonais.",
+      "relacoes_de_trabalho": "A mobilização militar consome parcelas decisivas da força de trabalho ucraniana e russa nas linhas de frente. Na retaguarda ucraniana, a destruição da infraestrutura básica de energia e água impõe jornadas exaustivas e precárias aos trabalhadores de serviços essenciais no inverno, além de paralisar a produção fabril civil remanescente.",
       "referencial": [
         {
           "ficha_id": "T014",
@@ -591,147 +545,52 @@
           "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
           "trecho": "imperialism is the monopoly stage of capitalism",
           "idioma": "en",
-          "como_se_aplica": "O conceito de imperialismo permite analisar as tensões entre EUA e Irã como disputa geopolítica por zonas de influência e controle de rotas de navegação energética no Golfo."
+          "como_se_aplica": "Permite enquadrar o confronto e as mediações norte-americanas na dinâmica de disputa entre potências por esferas de influência e rearranjos geopolíticos."
         }
       ],
-      "contradicao_principal": "Imperativo dos EUA de manter a primazia militar e o livre trânsito mercantil sob tutela imperialista versus a defesa da soberania e dissuasão militar iraniana no Golfo.",
-      "analise_materialista": "A leitura materialista indica que a contínua ameaça bélica norte-americana visa preservar a hegemonia militar e monetária sobre a circulação energética mundial. O Estreito de Ormuz é uma garganta física fundamental para a realização do valor do petróleo no mercado internacional. Ao aplicar bloqueios navais e ameaças de agressão, os EUA empregam meios extraeconômicos para forçar o Irã a um arranjo subordinado. Por sua vez, a resposta iraniana de ameaçar a navegação e mobilizar capacidade balística opera como instrumento assimétrico de barganha geopolítica. A elevação dos preços dos hidrocarbonetos reflete a vulnerabilidade intrínseca das cadeias globais de suprimento face à violência estatal. Esse circuito de hostilidades canaliza recursos sociais para o complexo militar e impõe perdas materiais devastadoras sobre a população civil e trabalhadora.",
-      "explicacoes_alternativas": "A ótica institucional liberal sustenta que as movimentações militares americanas buscam restaurar a liberdade de navegação e fazer cumprir o direito internacional marítimo violado por drones e mísseis iranianos, configurando uma resposta legítima de segurança coletiva para estabilizar o comércio global.",
+      "contradicao_principal": "Antagonismo inconciliável entre o avanço territorial e as exigências estratégicas de segurança da Rússia versus a soberania territorial de Kiev, condicionado pelas disputas hegemônicas dos EUA.",
+      "analise_materialista": "O cessar-fogo temporário de 48 horas expõe o caráter instrumental das pausas humanitárias na gestão de conflitos de atrito prolongado. Longe de representar resolução das contradições estruturais subjacentes, a trégua reflete o interesse da administração norte-americana em administrar os custos logísticos do apoio externo e forçar as partes a parâmetros de negociação sem alterar a correlação material de forças. A contenção dos ataques de mísseis balísticos de longo alcance atende à pressão política externa, enquanto o conflito de atrito por artilharia e drones continua consumindo contingentes de trabalhadores fardados na linha de frente. O intercâmbio de prisioneiros funciona como válvula de descompressão tática, mas a base material do conflito — disputa territorial, destruição do parque industrial e controle de posições estratégicas — permanece inalterada.",
+      "explicacoes_alternativas": "A ótica institucional liberal argumenta que tréguas temporárias e trocas coordenadas de prisioneiros são etapas graduais essenciais de redução de danos ('confidence-building measures'), necessárias para criar canais diplomáticos e desescalar a espiral de violência entre os beligerantes.",
       "hipoteses": [
-        "A retórica agressiva da Casa Branca pode visar concessões pontuais de Teerã sem a deflagração de uma ofensiva terrestre em grande escala.",
-        "Frações do capital petroleiro e armamentista norte-americano podem se beneficiar da sustentação de patamares elevados de preço e demanda contratual."
+        "A sequência de pausas durante feriados destina-se a estabelecer precedentes para impor linhas de congelamento operacional antes de negociações formais previstas em Abu Dhabi."
       ],
-      "limites_da_evidencia": "Os detalhes das deliberações em Mar-a-Lago provêm de declarações públicas e fontes anônimas citadas pela imprensa, sem acesso a planos operacionais ou ordens militares efetivas.",
-      "confianca": "média",
+      "limites_da_evidencia": "Falta observação neutra independente na linha de frente para verificar a contagem fidedigna dos milhares de disparos relatados por cada Estado-Maior.",
+      "confianca": "baixa",
       "revisao_notas": [
-        "Ajustada a redação da aplicação conceitual (V. I. Lenin, Imperialismo, fase superior do capitalismo) para evitar atribuição de autoridade ou interpretação direta do autor sobre o fato atual.",
-        "Mantido o status de corroborado por haver confirmação entre veículos de campos editoriais distintos (BBC e Al Jazeera).",
+        "Rebaixada a confiança de 'alta' para 'media' devido à carência de verificação neutra sobre as denúncias mútuas de infrações na linha de frente.",
+        "Removida a ficha Mao Tsé-Tung, Sobre a Contradição por enquadramento metodológico excessivamente abstrato/decorativo, retendo V. I. Lenin, Imperialismo, fase superior do capitalismo.",
         "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
       ],
       "fontes": [
         {
-          "id": "N008",
+          "id": "N009",
           "nome": "Al Jazeera English",
           "campo": "Mídia financiada pelo Estado (Catar)",
           "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+          "titulo_original": "Missile alerts issued across Ukraine after New Year ceasefire ends",
           "publicado": "2027-01-01",
-          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
         },
         {
-          "id": "N010",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
-          "publicado": "2027-01-01",
-          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
-        },
-        {
-          "id": "N019",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-          "publicado": "2026-12-31",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "cobertura": {
-        "fontes": 2,
-        "artigos": 3,
-        "campos": 2
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "IRN",
-          "pais": "Iran, Islamic Rep.",
-          "indicador": "NE.TRD.GNFS.ZS",
-          "nome_indicador": "Comércio exterior (% do PIB)",
-          "valor": 52.6637572618075,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Demonstra o peso do comércio exterior na economia iraniana, vulnerável a bloqueios navais e sanções."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Europa",
-      "titulo": "Trégua festiva e troca maciça de prisioneiros entre Rússia e Ucrânia",
-      "paises_iso3": [
-        "RUS",
-        "UKR"
-      ],
-      "fontes_ids": [
-        "N018",
-        "N025",
-        "N052"
-      ],
-      "fatos_verificaveis": [
-        "Rússia e Ucrânia iniciaram um cessar-fogo temporário de 48 horas de Ano Novo e realizaram a troca de centenas de prisioneiros de guerra (BBC, France 24, NPR).",
-        "Ambos os lados relataram violações da trégua, incluindo a morte de um jovem em Kharkiv e divergência nas cifras de mortos no ataque a Lgov, na região russa de Kursk (23 segundo a BBC, 19 segundo a NPR).",
-        "As trocas de prisioneiros e o cessar-fogo decorreram de negociações mediadas pelos EUA, com telefonema entre Donald Trump e Vladimir Putin abordando futuras negociações em Abu Dhabi (BBC, NPR).",
-        "Ataques russos antes da trégua interromperam o fornecimento de energia e água em Kyiv e outras regiões ucranianas (BBC, NPR)."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A BBC e a NPR ressaltam o sofrimento civil na Ucrânia decorrente de cortes de infraestrutura e o ceticismo do governo ucraniano quanto às intenções russas. Registram também acusações de Moscou sobre ataques em Kursk e o papel da mediação norte-americana.",
-      "citacao": "overall, a decrease in the intensity of fire has been observed",
-      "citacao_fonte_id": "N018",
-      "contexto_historico": "A guerra iniciada em 2022 prolonga confrontos territoriais e disputas de segurança entre a OTAN e a Rússia no espaço pós-soviético. O desgaste acumulado ao longo de anos de combate de alta intensidade levou a tentativas de contenção periférica através de canais diplomáticos restritos, culminando em tréguas sazonais e negociações de prisioneiros sob mediação de representantes norte-americanos.",
-      "relacoes_de_trabalho": "Soldados recrutados de ambas as formações sociais constituem parcelas da classe trabalhadora mobilizadas compulsoriamente como força de combate. A destruição física do parque fabril e de redes elétricas degrada brutalmente as condições de vida e trabalho na Ucrânia, paralisando a atividade fabril e forçando a dependência de ajuda externa.",
-      "referencial": [
-        {
-          "ficha_id": "T024",
-          "conceito": "Antagonismo como uma forma da luta de contrários",
-          "autor": "Mao Tsé-Tung",
-          "obra": "Sobre a Contradição",
-          "ano": 1937,
-          "secao": "seção 7",
-          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm",
-          "trecho": "Antagonism is one form, but not the only form, of the struggle of opposites",
-          "idioma": "en",
-          "como_se_aplica": "O conceito permite qualificar o confronto como contradição antagônica, em que tréguas temporárias e trocas de prisioneiros ocorrem sem dissolver o antagonismo estrutural entre as partes."
-        }
-      ],
-      "contradicao_principal": "Disputa antagônica territorial e geopolítica entre os interesses estatais russos e a coalizão euro-atlântica, mediada pelo desgaste material e humano do exército e população ucranianos.",
-      "analise_materialista": "A leitura materialista interpreta a trégua sazonal e a devolução de combatentes não como um avanço estrutural rumo à paz, mas como acomodação tática necessária à reposição de forças. A guerra consome massas de equipamentos, munições e força humana viva em escala industrial. Os cortes provocados por bombardeios contra a infraestrutura hídrica e elétrica ucraniana visam desarticular as bases materiais de reprodução social e a sustentação logística da retaguarda. A mediação direta promovida por enviados da administração dos EUA e os contatos com a liderança do Kremlin refletem a intenção das frações dominantes norte-americanas de renegociar os termos do equilíbrio europeu, calibrando o nível de desgaste para concentrar atenções em outras frentes geopolíticas. Os trabalhadores mobilizados para as frentes de batalha arcam com o custo vital da partilha de territórios entre capitais concorrentes.",
-      "explicacoes_alternativas": "A interpretação diplomático-liberal enxerga o cessar-fogo e a repatriação de prisioneiros como medidas humanitárias de construção de confiança recíproca, capazes de abrir caminho para uma solução política duradoura respaldada pelo diálogo de cúpula entre chefes de Estado.",
-      "hipoteses": [
-        "A pausa nas operações principais serve a ambas as partes para reorganização logística e reposicionamento de tropas nas linhas de frente.",
-        "As conversas em Abu Dhabi visam delimitar zonas de influência sem atender integralmente às reivindicações de soberania territorial de Kyiv."
-      ],
-      "limites_da_evidencia": "Não há comprovação documental das condições exatas pactuadas entre Washington e Moscou para as conversações em Abu Dhabi, repousando os relatos em declarações oficiais de porta-vozes.",
-      "confianca": "média",
-      "revisao_notas": [
-        "Ajustado o status_checagem para 'parcialmente corroborado' pois todas as notícias fornecidas pertencem ao mesmo campo editorial (mídia pública ocidental).",
-        "Registrada explicitamente no fato verificável a divergência de números de vítimas fatais em Lgov entre as reportagens da BBC (23) e da NPR (19).",
-        "Reescrita a aplicação do conceito Mao Tsé-Tung, Sobre a Contradição para retirar afirmações de que a teoria 'demonstra' o fato atual.",
-        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
-      ],
-      "fontes": [
-        {
-          "id": "N018",
-          "nome": "BBC World",
-          "campo": "Mídia pública ocidental (Reino Unido)",
-          "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-          "publicado": "2026-12-31",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "id": "N025",
+          "id": "N027",
           "nome": "France 24",
           "campo": "Mídia pública ocidental (França)",
           "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-          "publicado": "2026-12-31",
-          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+          "titulo_original": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+          "publicado": "2027-01-01",
+          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
         },
         {
-          "id": "N052",
+          "id": "N030",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "Russia, Ukraine accuse each other of ceasefire violations",
+          "publicado": "2027-01-01",
+          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations"
+        },
+        {
+          "id": "N058",
           "nome": "NPR World",
           "campo": "Mídia pública ocidental (EUA)",
           "perfil_editorial": "Rádio pública norte-americana, com financiamento misto (doações, patrocínio e verbas públicas).",
@@ -742,7 +601,7 @@
       ],
       "cobertura": {
         "fontes": 3,
-        "artigos": 3,
+        "artigos": 4,
         "campos": 3
       },
       "citacao_verificada": true,
@@ -755,252 +614,73 @@
           "valor": 8.31869736566018,
           "ano": "2025",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Evidencia a retração da capacidade industrial da Ucrânia em virtude dos ataques e da destruição de infraestrutura produtiva."
-        }
-      ],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Europa",
-      "titulo": "Incursão de míssil russo no espaço aéreo finlandês e a dissuasão militar na fronteira da OTAN",
-      "paises_iso3": [
-        "RUS",
-        "FIN"
-      ],
-      "fontes_ids": [
-        "N030"
-      ],
-      "fatos_verificaveis": [
-        "Segundo a France 24, Vladimir Putin admitiu que um míssil de cruzeiro russo entrou no espaço aéreo da Finlândia, atribuindo o incidente a uma falha técnica em conversa com o presidente finlandês Alexander Stubb (France 24).",
-        "De acordo com a mesma reportagem, Putin afirmou posteriormente a jornalistas russos que mísseis daquele tipo podem carregar ogivas nucleares (France 24)."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A France 24 enquadra as falas de Putin como uma estratégia deliberada de dissuasão nuclear velada contra um novo membro da OTAN, contestando a tese de mera falha técnica.",
-      "citacao": "entered NATO territory by crossing into Finland’s airspace",
-      "citacao_fonte_id": "N030",
-      "contexto_historico": "A Finlândia abandonou sua histórica neutralidade diplomática e aderiu à OTAN após o início da guerra na Ucrânia em 2022, ampliando a fronteira direta entre a aliança e a Rússia.",
-      "relacoes_de_trabalho": "A intensificação do atrito militar nas fronteiras canaliza recursos públicos e trabalho social para a indústria de defesa em detrimento dos serviços sociais.",
-      "referencial": [
-        {
-          "ficha_id": "T014",
-          "conceito": "Imperialismo como estágio monopolista do capitalismo",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 7",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
-          "trecho": "imperialism is the monopoly stage of capitalism",
-          "idioma": "en",
-          "como_se_aplica": "O incidente e a retórica nuclear sinalizam disputas inter-imperialistas e militares pelo controle de áreas de influência geopolítica na fronteira do Báltico."
-        }
-      ],
-      "contradicao_principal": "A contradição entre a expansão territorial da OTAN e a tentativa russa de projetar capacidade de dissuasão estratégica no norte europeu.",
-      "analise_materialista": "Análise preliminar baseada em fonte única. A admissão de uma falha técnica combinada com a menção à capacidade nuclear funciona como sinalização de dissuasão frente ao fortalecimento da OTAN na fronteira finlandesa. Sob a leitura materialista, atritos de fronteira expressam a rivalidade entre blocos estatais pelo controle militar regional, impulsionando a transferência de recursos do fundo público para o complexo militar-industrial.",
-      "explicacoes_alternativas": "Analistas ocidentais de segurança interpretam a fala de Putin como intimidação retórica intencional para desestimular patrulhamentos e infraestrutura da OTAN na Finlândia.",
-      "hipoteses": [
-        "A menção a mísseis com capacidade nuclear visa impor custos políticos à militarização da nova fronteira da OTAN."
-      ],
-      "limites_da_evidencia": "A evidência baseia-se exclusivamente no relato jornalístico da France 24 sobre declarações públicas, sem dados de sensores ou registros de radar independentes.",
-      "confianca": "baixa",
-      "revisao_notas": [
-        "Atribuídas as afirmações factuais expressamente à France 24 por se tratar de fonte única.",
-        "Removido o dado de comércio exterior de dados_selecionados por não sustentar diretamente o evento militar."
-      ],
-      "fontes": [
-        {
-          "id": "N030",
-          "nome": "France 24",
-          "campo": "Mídia pública ocidental (França)",
-          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
-          "titulo_original": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
-          "publicado": "2026-12-31",
-          "url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory"
-        }
-      ],
-      "cobertura": {
-        "fontes": 1,
-        "artigos": 1,
-        "campos": 1
-      },
-      "citacao_verificada": true,
-      "dados": [],
-      "numeros_nao_verificados": []
-    },
-    {
-      "regiao": "Ásia",
-      "titulo": "Discurso de reunificação de Taiwan e a centralidade dos semicondutores na rivalidade Sino-Americana",
-      "paises_iso3": [
-        "CHN",
-        "USA"
-      ],
-      "fontes_ids": [
-        "N011"
-      ],
-      "fatos_verificaveis": [
-        "Em seu discurso de Ano Novo, Xi Jinping defendeu a reunificação pacífica com Taiwan, adotando tom mais brando em comparação ao ano anterior, segundo a Al Jazeera (Al Jazeera English).",
-        "Donald Trump declarou em rede social que quase todos os chips são feitos na China (Taiwan) e permitiu a promulgação de restrições de exportação de chips de IA sem sua assinatura (Al Jazeera English).",
-        "O presidente de Taiwan, William Lai, afirmou que Taiwan é diferente da China continental e defendeu manter a paz pela força, mencionando a aceleração de vendas de armas dos EUA (Al Jazeera English).",
-        "Xi Jinping citou a estimativa de que o PIB da China atingirá 148 trilhões de yuanes (US$ 22 trilhões) em 2026 (Al Jazeera English)."
-      ],
-      "status_checagem": "não verificado",
-      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A Al Jazeera destaca a oscilação retórica dos EUA em relação à política de Uma Só China e contrapõe o apelo pacífico de Xi à firme rejeição do governo de Taiwan ao modelo de integração.",
-      "citacao": "almost all Chips are made in China (Taiwan!)",
-      "citacao_fonte_id": "N011",
-      "contexto_historico": "Taiwan possui governo autônomo desde 1949 e consolidou-se como polo central da fabricação mundial de semicondutores avançados.",
-      "relacoes_de_trabalho": "A força de trabalho taiwanesa no setor de alta tecnologia produz componentes vitais para a infraestrutura industrial e militar global.",
-      "referencial": [
-        {
-          "ficha_id": "T013",
-          "conceito": "Mercado mundial e produção cosmopolita",
-          "autor": "Karl Marx e Friedrich Engels",
-          "obra": "Manifesto do Partido Comunista",
-          "ano": 1848,
-          "secao": "cap. 1",
-          "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
-          "trecho": "given a cosmopolitan character to production and consumption in every country",
-          "idioma": "en",
-          "como_se_aplica": "A concentração da fabricação de chips em Taiwan exemplifica a integração cosmopolita da produção no mercado mundial."
-        },
-        {
-          "ficha_id": "T014",
-          "conceito": "Imperialismo como estágio monopolista do capitalismo",
-          "autor": "V. I. Lenin",
-          "obra": "Imperialismo, fase superior do capitalismo",
-          "ano": 1916,
-          "secao": "cap. 7",
-          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
-          "trecho": "imperialism is the monopoly stage of capitalism",
-          "idioma": "en",
-          "como_se_aplica": "A disputa por Taiwan reflete a concorrência imperialista pelo controle monopolista da tecnologia microeletrônica."
-        }
-      ],
-      "contradicao_principal": "A contradição entre a integração da cadeia global de valor dos microchips e a rivalidade geopolítica entre EUA e China pelo controle da ilha.",
-      "analise_materialista": "Análise preliminar baseada em fonte única. As declarações de Xi e Trump expõem que a tensão em Taiwan está ancorada no controle dos semicondutores, insumo crítico da economia mundial. Sob a ótica materialista, a geopolítica regional opera como disputa entre capitais centrais pelo monopólio tecnológico e por garantias de suprimento da infraestrutura microeletrônica.",
-      "explicacoes_alternativas": "Abordagens diplomáticas sustentam que a moderação de Xi busca evitar sanções adicionais e garantir estabilidade para a transição política interna da China em 2027.",
-      "hipoteses": [
-        "A ambiguidade retórica dos EUA serve como alavanca de negociação em disputas comerciais e de defesa com Pequim e Taipei."
-      ],
-      "limites_da_evidencia": "A cobertura restringe-se a declarações públicas e discursos formais de Ano Novo, sem acesso a acordos contratuais de bastidores.",
-      "confianca": "baixa",
-      "revisao_notas": [
-        "Ajustada a confiança para baixa devido à dependência de fonte única (Al Jazeera English).",
-        "Resumida a análise materialista para atender ao limite de extensão de evidência escassa/fonte única."
-      ],
-      "fontes": [
-        {
-          "id": "N011",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-          "publicado": "2026-12-31",
-          "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss"
-        }
-      ],
-      "cobertura": {
-        "fontes": 1,
-        "artigos": 1,
-        "campos": 1
-      },
-      "citacao_verificada": true,
-      "dados": [
-        {
-          "pais_iso3": "CHN",
-          "pais": "China",
-          "indicador": "NV.IND.MANF.ZS",
-          "nome_indicador": "Indústria de transformação (% do PIB)",
-          "valor": 24.7344421687689,
-          "ano": "2025",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Mostra o peso da manufatura na economia chinesa no contexto da disputa por hegemonia industrial."
-        },
-        {
-          "pais_iso3": "USA",
-          "pais": "United States",
-          "indicador": "NV.IND.MANF.ZS",
-          "nome_indicador": "Indústria de transformação (% do PIB)",
-          "valor": 9.88312756909487,
-          "ano": "2024",
-          "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Ilustra o perfil manufatureiro dos EUA e sua dependência de semicondutores importados."
+          "por_que_importa": "Indica a severa redução da base industrial de transformação ucraniana em função dos anos de bombardeios e desgaste econômico."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
       "regiao": "África",
-      "titulo": "Pausa humanitária e emergência sanitária no leste da RD Congo",
+      "titulo": "Trégua humanitária temporária no leste congolês e disputas regionais",
       "paises_iso3": [
-        "COD"
+        "COD",
+        "RWA"
       ],
       "fontes_ids": [
-        "N012",
-        "N065"
+        "N028"
       ],
-      "fatos_verificables": [
-        "O governo da RD Congo e a aliança rebelde FRN (que inclui o M23) concordaram com uma pausa humanitária de um mês no leste do país durante conversações no Catar, segundo a Al Jazeera (N012).",
-        "A RD Congo registrou mais de 14.000 casos confirmados de Ebola e mais de 7.000 mortes desde o início do surto em maio, segundo autoridades de saúde e a ONU (N012, N065)."
+      "fatos_verificaveis": [
+        "Segundo a France 24, o governo da RD Congo e uma aliança rebelde apoiada por Ruanda firmaram uma trégua humanitária de um mês no leste congolês.",
+        "O objetivo declarado do cessar-fogo é permitir o envio de ajuda humanitária aos civis afetados pelo conflito."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A Al Jazeera detalha as negociações diplomáticas em Doha, a composição das alianças rebeldes e os entraves operacionais no leste da RD Congo. A ONU foca o seu relato nos dados epidemiológicos globais e no colapso do sistema de saúde perante a epidemia.",
-      "citacao": "The Parties agree to facilitate humanitarian access and the free movement of people",
-      "citacao_fonte_id": "N012",
-      "contexto_historico": "O leste da RD Congo enfrenta conflitos armados há mais de 30 anos, com raízes ligadas aos desdobramentos do genocídio de 1994 no Ruanda e à disputa pelo controle dos recursos minerais. O M23 tomou Goma e Bukavu em 2025, enquanto o ex-presidente Joseph Kabila formou a aliança FRN em outubro de 2026.",
-      "relacoes_de_trabalho": "A maioria da população trabalhadora atua na agricultura de subsistência e em setores de elevada vulnerabilidade informal. Os conflitos contínuos e o surto de Ebola desestruturam os serviços essenciais de saúde e impossibilitam condições básicas de reprodução da força de trabalho.",
+      "enquadramentos_comparados": "A emissora pública francesa limita-se a um registro factual e humanitário da trégua, assinalando o apoio de Ruanda aos rebeldes sem abordar os interesses materiais sobre as rotas de comércio mineral.",
+      "citacao": "agree to a month-long humanitarian truce aimed at allowing aid to reach civilians",
+      "citacao_fonte_id": "N028",
+      "contexto_historico": "O leste da República Democrática do Congo enfrenta conflitos armados crônicos desde as guerras regionais iniciadas na década de 1990. A disputa e o tráfico transfronteiriço de minérios estratégicos como coltan, ouro e cassiterita historicamente financiam grupos armados e alimentam tensões diplomáticas e militares entre Kinshasa e Kigali.",
+      "relacoes_de_trabalho": "Camponeses e mineradores artesanais suportam deslocamento forçado, trabalho desprotegido e extorsão armada em áreas de extração, sofrendo profunda vulnerabilidade econômica sob a instabilidade de controle territorial.",
       "referencial": [
         {
-          "ficha_id": "T005",
-          "conceito": "Acumulação primitiva, violência e colonialismo",
-          "autor": "Karl Marx",
-          "obra": "O Capital, Livro I",
-          "ano": 1867,
-          "secao": "cap. 31 (ed. inglesa; cap. 24 nas edições brasileiras)",
-          "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch31.htm",
-          "trecho": "capital comes dripping from head to foot, from every pore, with blood and dirt",
+          "ficha_id": "T028",
+          "conceito": "Sem investigação não há direito à palavra",
+          "autor": "Mao Tsé-Tung",
+          "obra": "Contra o culto dos livros",
+          "ano": 1930,
+          "secao": "seção 1",
+          "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-6/mswv6_11.htm",
+          "trecho": "No investigation, no right to speak",
           "idioma": "en",
-          "como_se_aplica": "A disputa violenta pelo controle territorial e mineral no leste da RD Congo ilustra a permanência de mecanismos de expropriação armada vinculados à acumulação de riqueza."
+          "como_se_aplica": "Adverte metodologicamente contra generalizações extensas quando a base factual disponível se restringe a um relato sumário e sem investigação direta."
         }
       ],
-      "contradicao_principal": "A contradição entre a urgência sanitária de interromper hostilidades para conter a epidemia de Ebola e as disputas político-militares contínuas pelo controle territorial e econômico.",
-      "analise_materialista": "A trégua humanitária acordada no Catar expõe a fragilidade material do Estado congolês para garantir a infraestrutura sanitária e o controle do seu território no leste. O avanço do surto de Ebola correlaciona-se com a escassez prolongada de insumos hospitalares e o sucateamento dos serviços públicos, agravados pela intensa atividade de extração mineral por forças locais e regionais. A articulação entre a aliança FRN e o grupo M23 evidencia rivalidades entre frações das classes dominantes e elites regionais pelo domínio de recursos estratégicos. Embora a pausa pontual permita o fluxo parcial de ajuda, a estrutura dependente e a militarização da região continuam a subordinar a sobrevivência e as condições de vida da classe trabalhadora aos interesses geopolíticos e econômicos em disputa.",
-      "explicacoes_alternativas": "Abordagens liberais-institucionais explicam o conflito prioritariamente por déficits de governança estatal e rivalidades étnicas históricas, defendendo a mediação diplomática externa e acordos multilaterais como vias para a pacificação e a restauração da saúde pública.",
+      "contradicao_principal": "Antagonismo entre a soberania territorial de Kinshasa e a atuação de milícias transfronteiriças apoiadas por forças regionais, condicionado pela emergência de sobrevivência civil.",
+      "analise_materialista": "Análise preliminar em razão da escassez de dados do despacho: a leitura materialista sugere que tréguas humanitárias pontuais em guerras periféricas costumam operar como pausas logísticas entre beligerantes. Sem alterações materiais no controle dos enclaves extrativos e circuitos comerciais de minérios, o alívio civil temporário não desarticula a economia política armada que reproduz o conflito.",
+      "explicacoes_alternativas": "Abordagens diplomáticas institucionais consideram a trégua um avanço substantivo da mediação política internacional focado na garantia de direitos humanos e assistência emergencial.",
       "hipoteses": [
-        "Grupos armados na região podem utilizar a trégua de um mês para recomposição de recursos logísticos e reorganização militar nas províncias do leste."
+        "A pausa nos combates pode ser utilizada pelas forças beligerantes para reabastecimento militar prévio à retomada de ofensivas pelo controle territorial."
       ],
-      "limites_da_evidencia": "A efetividade e a abrangência real do cessar-fogo nas frentes de combate carecem de verificação independente em campo, inacessível a partir do material jornalístico fornecido.",
-      "confianca": "média",
+      "limites_da_evidencia": "O despacho da France 24 não especifica os grupos rebeldes participantes, intermediadores ou mecanismos de monitoramento do cessar-fogo.",
+      "confianca": "baixa",
       "revisao_notas": [
-        "Ajustada a descrição dos fatos para explicitar o papel da aliança FRN e do M23 conforme a fonte Al Jazeera English.",
-        "Revisada a citação do referencial teórico para evitar atribuição direta de opiniões sobre o fato ao autor.",
-        "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
+        "Ajustada a análise materialista para manter limite estrito de palavras e tom preliminar diante da escassez de dados da fonte única France 24.",
+        "Verificado que a citação possui 12 palavras, estritamente factual e rastreável ao texto de France 24."
       ],
       "fontes": [
         {
-          "id": "N012",
-          "nome": "Al Jazeera English",
-          "campo": "Mídia financiada pelo Estado (Catar)",
-          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
-          "titulo_original": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-          "publicado": "2026-12-31",
-          "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss"
-        },
-        {
-          "id": "N065",
-          "nome": "UN News",
-          "campo": "Instituição multilateral (ONU)",
-          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
-          "titulo_original": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-          "publicado": "2026-12-30",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169090"
+          "id": "N028",
+          "nome": "France 24",
+          "campo": "Mídia pública ocidental (França)",
+          "perfil_editorial": "Emissora internacional financiada pelo Estado francês.",
+          "titulo_original": "DR Congo and rebel alliance agree to month-long ceasefire",
+          "publicado": "2027-01-01",
+          "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
         }
       ],
       "cobertura": {
-        "fontes": 2,
-        "artigos": 2,
-        "campos": 2
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
       },
       "citacao_verificada": true,
       "dados": [
@@ -1012,88 +692,205 @@
           "valor": 81.5143422309767,
           "ano": "2025",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Demonstra o elevado grau de vulnerabilidade do trabalho no país."
+          "por_que_importa": "Evidencia o elevado grau de vulnerabilidade da força de trabalho congolesa exposta aos impactos do conflito."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
-      "regiao": "África",
-      "titulo": "Ataques armados e crise de financiamento humanitário no Sudão",
+      "regiao": "Ásia",
+      "titulo": "Investimento estatal japonês em terras raras submarinas e atrito com a China",
       "paises_iso3": [
-        "SDN"
+        "JPN",
+        "CHN"
       ],
       "fontes_ids": [
-        "N023",
-        "N059",
-        "N069"
+        "N039"
       ],
-      "fatos_verificables": [
-        "O repórter cinematográfico da Al Jazeera, Al-Tayeb Hassan, foi morto em um ataque por drone a um hotel em Gedaref, ato atribuído pelo exército sudanês às forças da RSF, que não comentaram a acusação, segundo a BBC (N023).",
-        "O governo do Sudão acusou a Etiópia de permitir operações das RSF a partir de seu território, alegação rejeitada pelo ministro das Relações Exteriores etíope, que acusou o exército sudanês de apoiar rebeldes etíopes (N023).",
-        "O Programa Mundial de Alimentos (PMA) cortou a assistência a 900.000 pessoas no Sudão devido ao déficit de financiamento internacional, segundo a ONU (N069)."
+      "fatos_verificaveis": [
+        "O governo japonês aprovou 20,5 bilhões de ienes para o ano fiscal de 2027 visando extrair e refinar terras raras em Minamitorishima, segundo a Deutsche Welle.",
+        "Tóquio já havia reservado 370 bilhões de ienes para os próximos cinco anos com a meta de iniciar produção comercial a partir de 2031.",
+        "A decisão orçamentária ocorreu dois dias após a China multar duas empresas japonesas por suposta violação de restrições de exportação de gálio.",
+        "As tensões bilaterais intensificaram-se após a primeira-ministra japonesa declarar no parlamento que um ataque a Taiwan configuraria situação de ameaça à sobrevivência do Japão, gerando sanções e medidas de retaliação econômica por Pequim."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A BBC foca o ataque contra o profissional da imprensa e o acirramento diplomático transfronteiriço entre Sudão e Etiópia. Os relatórios da ONU enfatizam o impacto humanitário do conflito sobre civis e a retração financeira do auxílio alimentar internacional.",
-      "citacao": "slash assistance to 900,000 people in wartorn Sudan",
-      "citacao_fonte_id": "N069",
-      "contexto_historico": "O conflito iniciado em abril de 2023 entre as Forças Armadas Sudanesas (SAF) e os paramilitares das Forças de Apoio Rápido (RSF) causou mais de 150.000 mortes e deslocamentos em massa. A região de Gedaref, próxima à Etiópia, tornou-se abrigo para deslocados e foco de tensões de fronteira.",
-      "relacoes_de_trabalho": "O conflito paralisou a economia formal sudanesa e aprofundou a precarização do trabalho. Trabalhadores da imprensa e da assistência humanitária atuam sob risco iminente de morte, enquanto as populações deslocadas perdem o acesso a meios autônomos de subsistência.",
+      "enquadramentos_comparados": "A emissora pública alemã enquadra as medidas chinesas como coerção econômica e corte de fornecimento de itens estratégicos, enfatizando o esforço japonês de autonomia industrial e projetando que a pressão de Pequim pode acelerar a diversificação de seus rivais.",
+      "citacao": "Japan is stepping up plans to develop a rare earth supply chain",
+      "citacao_fonte_id": "N039",
+      "contexto_historico": "A China consolidou desde os anos 1990 um quase monopólio global sobre a extração e separação de terras raras. O Japão busca alternativas de suprimento desde os incidentes diplomáticos de 2010 nas ilhas Senkaku/Diaoyu, que evidenciaram a vulnerabilidade de sua cadeia de semicondutores e produtos de alta tecnologia a embargos chineses.",
+      "relacoes_de_trabalho": "O plano de mineração submarina em águas profundas do Japão depende de alta intensidade de capital e força de trabalho altamente tecnificada, diferindo da extração terrestre chinesa, historicamente dependente de grandes contingentes operários e com forte passivo ambiental.",
       "referencial": [
         {
-          "ficha_id": "T019",
-          "conceito": "O Estado como produto de antagonismos de classe",
+          "ficha_id": "T014",
+          "conceito": "Imperialismo como estágio monopolista do capitalismo",
           "autor": "V. I. Lenin",
-          "obra": "O Estado e a Revolução",
-          "ano": 1917,
-          "secao": "cap. 1",
-          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
-          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "obra": "Imperialismo, fase superior do capitalismo",
+          "ano": 1916,
+          "secao": "cap. 7",
+          "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch07.htm",
+          "trecho": "imperialism is the monopoly stage of capitalism",
           "idioma": "en",
-          "como_se_aplica": "O conflito no Sudão ilustra o choque violento entre aparelhos militares e paramilitares estatais pela hegemonia e controle das estruturas de poder econômico e político."
+          "como_se_aplica": "Ajuda a compreender a disputa interestatal pelo controle monopolista de fontes cruciais de matérias-primas industriais."
+        },
+        {
+          "ficha_id": "T013",
+          "conceito": "Mercado mundial e produção cosmopolita",
+          "autor": "Karl Marx e Friedrich Engels",
+          "obra": "Manifesto do Partido Comunista",
+          "ano": 1848,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/marx/works/1848/communist-manifesto/ch01.htm",
+          "trecho": "given a cosmopolitan character to production and consumption in every country",
+          "idioma": "en",
+          "como_se_aplica": "Esclarece as tensões entre as cadeias globais de suprimento interligadas e as tentativas estatais de reordenamento geoeconômico."
         }
       ],
-      "contradicao_principal": "A contradição entre a necessidade vital de assistência alimentar e segurança da população atingida e a intensificação dos choques armados entre facções militares pelo poder.",
-      "analise_materialista": "O assassinato do profissional de imprensa em Gedaref e a expansão do uso de drones revelam a escalada militar em zonas estratégicas de abrigo de deslocados. Paralelamente, o corte de ajuda alimentar pelo PMA a 900.000 pessoas explicita a dependência da periferia em relação aos fluxos de assistência internacional, vulneráveis às prioridades orçamentárias dos países centrais. As acusações mútuas de interferência transfronteiriça entre Sudão e Etiópia indicam que a disputa interna entre o exército regular e as RSF envolve também contradições geopolíticas regionais. O desmantelamento das forças produtivas locais e o desfinanciamento do auxílio externo agravam a insegurança alimentar, convertendo a fome em condicionante material da guerra.",
-      "explicacoes_alternativas": "Leituras liberais explicam o conflito primordialmente como um colapso de governança decorrente da rivalidade pessoal entre generais rivais, atribuindo as restrições na ajuda humanitária a deficits genéricos de arrecadação das agências da ONU.",
+      "contradicao_principal": "Conflito entre o monopólio chinês de beneficiamento mineral e os esforços estatais japoneses para assegurar insumos industriais vitais para sua manufatura de alta tecnologia.",
+      "analise_materialista": "A leitura materialista sugere que as rusgas diplomáticas em torno de Taiwan e sanções comerciais refletem a disputa pela segurança da base material da microeletrônica. Diante do risco de desabastecimento de gálio e terras raras por controles chineses, o Estado japonês atua subsidiando a exploração submarina extrema a 5.700 metros de profundidade. Trata-se de um esforço capitalista intensivo para mitigar a dependência externa. Contudo, essa tentativa enfrenta o obstáculo do tempo de maturação do capital, uma vez que a viabilidade comercial só é projetada para a década seguinte, mantendo no curto prazo a subordinação de suas cadeias ao beneficiamento chinês.",
+      "explicacoes_alternativas": "Abordagens liberais e geopolíticas convencionais interpretam as iniciativas japonesas como prudência de mercado e defesa contra coerção autocrática, voltadas a garantir resiliência e estabilidade estratégica regional.",
       "hipoteses": [
-        "O deficit de financiamento para o Sudão pode decorrer da canalização de recursos das potências centrais para teatros geopolíticos considerados prioritários."
+        "A rentabilidade das operações marítimas de Minamitorishima pode ser comprometida caso a China amplie a oferta e reduza os preços internacionais dos óxidos de terras raras."
       ],
-      "limites_da_evidencia": "A autoria direta do ataque com drone e a extensão da cumplicidade transfronteiriça etíope permanecem baseadas em acusações mútuas dos beligerantes sem verificação independente em campo.",
+      "limites_da_evidencia": "A cobertura não detalha os estudos de custo-benefício econômico do refino isolado na ilha de Minamitorishima nem possíveis entraves regulatórios internacionais de exploração do leito marinho.",
       "confianca": "média",
       "revisao_notas": [
-        "Rebaixada a confiança de 'alta' para 'média' devido às lacunas quanto à autoria não confirmada do ataque e acusações fronteiriças sem comprovação independente.",
-        "Corrigida a citação textual de UN News para corresponder exatamente ao trecho literal da fonte.",
+        "Preservados os números específicos de ienes estritamente conforme reportados no texto da matéria Deutsche Welle.",
+        "Verificadas a adequação das fichas V. I. Lenin, Imperialismo, fase superior do capitalismo e Karl Marx e Friedrich Engels, Manifesto do Partido Comunista e a ausência de atribuição de opiniões anacrônicas aos autores no campo referencial."
+      ],
+      "fontes": [
+        {
+          "id": "N039",
+          "nome": "Deutsche Welle",
+          "campo": "Mídia pública ocidental (Alemanha)",
+          "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
+          "titulo_original": "Can Japan break China's grip on rare earths?",
+          "publicado": "2027-01-01",
+          "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-xml-mrss"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 1,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [
+        {
+          "pais_iso3": "JPN",
+          "pais": "Japan",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 18.817440470747,
+          "ano": "2024",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Indica a relevância da indústria manufatureira japonesa, altamente dependente de terras raras para componentes avançados."
+        },
+        {
+          "pais_iso3": "CHN",
+          "pais": "China",
+          "indicador": "NV.IND.MANF.ZS",
+          "nome_indicador": "Indústria de transformação (% do PIB)",
+          "valor": 24.7344421687689,
+          "ano": "2025",
+          "fonte": "Banco Mundial (WDI)",
+          "por_que_importa": "Demonstra o peso expressivo da manufatura chinesa e sua base estrutural no processamento de insumos minerais."
+        }
+      ],
+      "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Bombardeios em Gaza atingem civis e afetam bases da subsistência agrícola",
+      "paises_iso3": [
+        "ISR",
+        "PSE"
+      ],
+      "fontes_ids": [
+        "N016",
+        "N061",
+        "N062"
+      ],
+      "fatos_verificaveis": [
+        "Ataques aéreos e de artilharia israelenses mataram 20 palestinos na Faixa de Gaza no início de 2027, segundo fontes médicas locais reportadas pela BBC.",
+        "Sete membros de uma mesma família foram mortos em bombardeio na Cidade de Gaza, e em outro ataque morreu o paramédico Walid al-Khalili juntamente com familiares.",
+        "O exército de Israel afirmou ter alvejado combatentes do Hamas e da Jihad Islâmica.",
+        "Mais de 75 mil palestinos foram mortos no conflito desde outubro de 2023, segundo o ministério da saúde local.",
+        "A ONU reportou que agricultores em Gaza tentam retomar o cultivo em pequenas áreas danificadas sob severas restrições de acesso."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "A BBC foca no custo humano e nas vítimas civis; os comunicados do exército de Israel enquadram as ações como eliminação de combatentes armados; a ONU destaca a crise humanitária e a degradação das bases agrícolas.",
+      "citacao": "Stop the war, stop the killing. The world is celebrating life",
+      "citacao_fonte_id": "N016",
+      "contexto_historico": "A Faixa de Gaza enfrenta um severo bloqueio territorial e destruição maciça da infraestrutura de habitação, saúde e saneamento desde outubro de 2023, mantendo cerca de 1,4 milhão de pessoas deslocadas em abrigos precários sob o inverno.",
+      "relacoes_de_trabalho": "Paramédicos e trabalhadores de infraestrutura pública atuam sob perigo letal direto. Na agricultura, pequenos produtores tentam reabilitar solos danificados sem garantias de segurança física ou insumos mínimos.",
+      "referencial": [
+        {
+          "ficha_id": "T005",
+          "conceito": "Acumulação primitiva, violência e colonialismo",
+          "autor": "Karl Marx",
+          "obra": "O Capital, Livro I",
+          "ano": 1867,
+          "secao": "cap. 31 (ed. inglesa; cap. 24 nas edições brasileiras)",
+          "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch31.htm",
+          "trecho": "capital comes dripping from head to foot, from every pore, with blood and dirt",
+          "idioma": "en",
+          "como_se_aplica": "Conceito útil para interpretar a destruição contínua dos meios materiais de subsistência e a expropriação violenta de terras como parte do cerco militar."
+        },
+        {
+          "ficha_id": "T020",
+          "conceito": "Nações oprimidas e nações opressoras",
+          "autor": "V. I. Lenin",
+          "obra": "Esboço de teses sobre as questões nacional e colonial (II Congresso da Internacional Comunista)",
+          "ano": 1920,
+          "secao": "Teses",
+          "url": "https://www.marxists.org/archive/lenin/works/1920/jun/05.htm",
+          "trecho": "between the oppressed, dependent and subject nations and the oppressing, exploiting and sovereign nations",
+          "idioma": "en",
+          "como_se_aplica": "Permite situar o conflito na assimetria de poder e soberania entre um Estado ocupante e a população sob ocupação militar."
+        }
+      ],
+      "contradicao_principal": "Antagonismo entre os objetivos de controle territorial e dominação militar do Estado de Israel e a reprodução física e soberania da população palestina.",
+      "analise_materialista": "A ofensiva militar em Gaza afeta a infraestrutura básica necessária à manutenção da vida social. Ao atingir veículos de abastecimento de água, moradias urbanas e terrenos agrícolas, a campanha bélica debilita a reprodução material da população civil. A leitura materialista sugere que as exigências impostas para cessar-fogo funcionam como alavanca para obter desarmamento sem recuo das forças de ocupação, perpetuando o confinamento da população em estruturas precárias e dependência alimentar.",
+      "explicacoes_alternativas": "A doutrina militar de Israel afirma que as operações têm caráter defensivo e focam exclusivamente na eliminação de alvos combatentes que utilizam infraestruturas civis como escudo, refutando danos deliberados à subsistência civil.",
+      "hipoteses": [
+        "A restrição continuada ao trabalho agrícola e à infraestrutura hídrica visa consolidar zonas tampão desabitadas no perímetro de Gaza."
+      ],
+      "limites_da_evidencia": "As notícias não detalham a extensão precisa da área de cultivo recuperada nem discriminam a totalidade das baixas entre combatentes e não combatentes.",
+      "confianca": "média",
+      "revisao_notas": [
+        "Rebaixada a confiança de alta para média devido às limitações de dados independentes sobre a discriminação total de baixas e extensão agrícola recuperada.",
+        "Ajustada a redação dos fatos para garantir atribuição precisa das afirmações às fontes reportadas.",
         "(Sistema) Sem verificação independente na web, o selo foi mantido como 'não verificado' e a confiança limitada a 'média', independentemente das notas acima."
       ],
       "fontes": [
         {
-          "id": "N023",
+          "id": "N016",
           "nome": "BBC World",
           "campo": "Mídia pública ocidental (Reino Unido)",
           "perfil_editorial": "Emissora pública britânica, financiada por taxa de licença; enquadramento liberal-institucional ocidental.",
-          "titulo_original": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-          "publicado": "2026-12-31",
-          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+          "titulo_original": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "publicado": "2027-01-01",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "id": "N059",
+          "id": "N061",
           "nome": "UN News",
           "campo": "Instituição multilateral (ONU)",
           "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
-          "titulo_original": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+          "titulo_original": "Gaza and West Bank: Palestinians still facing death and violence",
           "publicado": "2026-12-31",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169098"
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169096"
         },
         {
-          "id": "N069",
+          "id": "N062",
           "nome": "UN News",
           "campo": "Instituição multilateral (ONU)",
           "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
-          "titulo_original": "Sudan: WFP reaches fewer people as funding falls short",
-          "publicado": "2026-12-29",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169086"
+          "titulo_original": "Gaza farmers slowly return to damaged fields",
+          "publicado": "2026-12-31",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169094"
         }
       ],
       "cobertura": {
@@ -1104,42 +901,42 @@
       "citacao_verificada": true,
       "dados": [
         {
-          "pais_iso3": "SDN",
-          "pais": "Sudan",
-          "indicador": "SL.EMP.VULN.ZS",
-          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
-          "valor": 39.6653000762195,
+          "pais_iso3": "PSE",
+          "pais": "West Bank and Gaza",
+          "indicador": "SL.UEM.TOTL.ZS",
+          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
+          "valor": 24.42,
           "ano": "2022",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Reflete a alta informalidade e vulnerabilidade do trabalho no país."
+          "por_que_importa": "Indica a desestruturação prévia do mercado de trabalho palestino antes do aprofundamento da devastação material do território."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
       "regiao": "Ásia",
-      "titulo": "Conflito militar na fronteira do Paquistão e disputas por recursos no Baluchistão",
+      "titulo": "Violência militar no Baluchistão reflete tensões sobre controle de jazidas minerais",
       "paises_iso3": [
         "PAK",
         "AFG"
       ],
       "fontes_ids": [
-        "N037"
+        "N041"
       ],
       "fatos_verificaveis": [
-        "Dezoito soldados paquistaneses e vinte e três militantes foram mortos em confrontos na província do Baluchistão, segundo divulgação militar relatada pela Deutsche Welle.",
-        "O Exército de Libertação Baluche afirmou ter atacado duas posições militares paquistanesas.",
-        "Operações militares no noroeste da província de Khyber Pakhtunkhwa deixaram cinco soldados e vinte e dois militantes mortos, totalizando 4.813 militantes mortos pelas forças paquistanesas no ano, segundo o governo.",
-        "A província do Baluchistão possui vastas reservas de cobre e recursos minerais que atraem investimentos estrangeiros, como o projeto da mina de Reko Diq.",
-        "O Paquistão acusa rebeldes de utilizarem o território afegão como refúgio e de receberem apoio da Índia, acusações negadas por ambos os países."
+        "Confrontos entre o exército do Paquistão e separatistas no Baluchistão resultaram na morte de 18 soldados e 23 militantes no distrito de Noshki, segundo as Forças Armadas paquistanesas.",
+        "O Exército de Libertação Balúchi afirmou em comunicado ter atacado duas posições militares.",
+        "Operações militares na província de Khyber Pakhtunkhwa causaram a morte de cinco soldados e 22 militantes, segundo o exército paquistanês.",
+        "O governo do Paquistão informou ter eliminado 4.813 supostos terroristas no ano corrente.",
+        "A violência no Baluchistão atinge frequentemente projetos e instalações de mineração, como a jazida de cobre de Reko Diq."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A emissora ocidental Deutsche Welle enquadra o conflito enfatizando a segurança e contra-insurgência estatal, destacando o interesse de investidores estrangeiros em recursos minerais e registrando as acusações de apoio externo negadas por Afeganistão e Índia.",
+      "enquadramentos_comparados": "A imprensa militar paquistanesa trata os confrontos como operações de contraterrorismo e defesa da soberania; o grupo separatista balúchi enquadra os ataques como resistência armada contra a exploração centralizada de recursos minerais.",
       "citacao": "twenty-three terrorists were neutralized, and a large cache of ammo recovered",
-      "citacao_fonte_id": "N037",
-      "contexto_historico": "A província do Baluchistão enfrenta insurgência separatista contínua motivada pela centralização política do Estado paquistanês e pela contestação local sobre a exploração das riquezas minerais da região. A delimitação da Linha Durand com o Afeganistão estabeleceu historicamente tensões geopolíticas sobre populações transfronteiriças.",
-      "relacoes_de_trabalho": "A atividade extrativa no Baluchistão opera em regime de enclave com capital transnacional sob proteção militar. Grande parte da população local vive sob precarização e vulnerabilidade socioeconômica, enquanto as rendas geradas pelo setor mineral são direcionadas a corporações externas e ao governo central.",
+      "citacao_fonte_id": "N041",
+      "contexto_historico": "O Baluchistão possui um histórico de insurreição separatista motivado pela percepção de marginalização econômica. A província concentra vastas reservas de cobre e minerais estratégicos, atraindo capital internacional e provocando atritos com o governo central.",
+      "relacoes_de_trabalho": "Trabalhadores e técnicos da indústria extrativa atuam sob vigilância armada e risco de sequestros ou emboscadas, em um mercado de trabalho marcado por elevada vulnerabilidade ocupacional.",
       "referencial": [
         {
           "ficha_id": "T015",
@@ -1151,24 +948,37 @@
           "url": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/ch04.htm",
           "trecho": "Typical of the latest stage of capitalism, when monopolies rule, is the export of capital",
           "idioma": "en",
-          "como_se_aplica": "A atração de capital transnacional para a exploração mineral no Baluchistão ilustra a dinâmica de exportação de capital para a periferia."
+          "como_se_aplica": "Conceito aplicável à atração de capitais internacionais para a exploração de jazidas minerais estratégicas na periferia dependente."
+        },
+        {
+          "ficha_id": "T019",
+          "conceito": "O Estado como produto de antagonismos de classe",
+          "autor": "V. I. Lenin",
+          "obra": "O Estado e a Revolução",
+          "ano": 1917,
+          "secao": "cap. 1",
+          "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch01.htm",
+          "trecho": "The state is a product and a manifestation of the irreconcilability of class antagonisms",
+          "idioma": "en",
+          "como_se_aplica": "Explica o papel coercitivo do aparato estatal na contenção de conflitos locais para proteger projetos econômicos estratégicos."
         }
       ],
-      "contradicao_principal": "A oposição entre a apropriação do excedente extrativo por corporações transnacionais aliadas ao Estado paquistanês e a contestação local pelo controle territorial dos recursos minerais.",
-      "analise_materialista": "A leitura materialista sugere que a intensificação dos confrontos no Paquistão atua como mediação repressiva para viabilizar investimentos estrangeiros em enclaves extrativistas, como a mina de Reko Diq. Segundo a notícia, o governo atribui a violência a grupos insurgentes com suposto apoio afegão e indiano — negação apresentada pelos dois países —, enquanto rebeldes baloches justificam as ações pela oposição à exploração de recursos por Islamabad e investidores externos.",
-      "explicacoes_alternativas": "Análises de segurança internacional sustentam que a violência decorre primordialmente do déficit de controle estatal na fronteira, da radicalização ideológica e de interferências geopolíticas regionais.",
+      "contradicao_principal": "Disputa entre o Estado central paquistanês, associado a investidores externos, e movimentos regionais pelo controle das riquezas minerais do Baluchistão.",
+      "analise_materialista": "Esta análise preliminar, baseada exclusivamente em reportagem da DW, indica que a violência no Baluchistão vincula-se ao controle estatal sobre jazidas estratégicas de cobre, como Reko Diq. A leitura materialista sugere que o Estado paquistanês emprega seu aparato militar para assegurar investimentos externos e fluxos extrativos, enquanto frações separatistas armadas atacam forças de segurança e infraestruturas para contestar a apropriação centralizada das riquezas minerais sem retribuição à população local.",
+      "explicacoes_alternativas": "O governo paquistanês e analistas de segurança afirmam que o subdesenvolvimento decorre de rivalidades locais e que as operações militares visam unicamente combater células terroristas apoiadas do exterior.",
       "hipoteses": [
-        "A intensificação da ofensiva militar busca assegurar a estabilidade necessária para atrair aportes financeiros estrangeiros ao setor extrativo."
+        "A expansão da mineração comercial em Reko Diq aumentará a presença militar permanente na região, intensificando a espiral de confrontos armados."
       ],
-      "limites_da_evidencia": "A dependência de um único despacho da Deutsche Welle com informações fornecidas por partes em conflito impede a confirmação independente do número de vítimas e do alegado apoio externo.",
+      "limites_da_evidencia": "Matéria baseada em fonte única (DW), reproduzindo boletins de partes em conflito sem auditoria ou verificação independente no terreno.",
       "confianca": "baixa",
       "revisao_notas": [
-        "Rebaixada a confiança para baixa devido à fonte única e ausência de verificação independente.",
-        "Ajustada a análise materialista para marcar explicitamente as alegações atribuídas às partes do conflito."
+        "Ajustado status_checagem para 'não verificado' devido à ausência de verificação independente ou segunda fonte.",
+        "Condensada a análise materialista para 75 palavras, explicitando o caráter preliminar e a dependência de fonte única conforme regra de evidência escassa.",
+        "Rebaixada a confiança de média para baixa devido à dependência de fonte única."
       ],
       "fontes": [
         {
-          "id": "N037",
+          "id": "N041",
           "nome": "Deutsche Welle",
           "campo": "Mídia pública ocidental (Alemanha)",
           "perfil_editorial": "Emissora internacional financiada pelo governo federal alemão.",
@@ -1192,52 +1002,68 @@
           "valor": 55.5130260022914,
           "ano": "2025",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Evidencia a alta proporção de trabalho vulnerável no mercado de trabalho paquistanês."
+          "por_que_importa": "Demonstra o alto índice de vulnerabilidade ocupacional na economia paquistanesa, pano de fundo das carências materiais no Baluchistão."
         }
       ],
       "numeros_nao_verificados": []
     },
     {
-      "regiao": "Oriente Médio",
-      "titulo": "Planejamento para encerramento da missão de paz da ONU no Líbano",
+      "regiao": "África",
+      "titulo": "Conflito fundiário e remoção camponesa no Monte Elgon",
       "paises_iso3": [
-        "LBN"
+        "UGA"
       ],
       "fontes_ids": [
-        "N067"
+        "N005"
       ],
       "fatos_verificaveis": [
-        "As Nações Unidas preparam-se para a futura retirada de sua missão de paz de longa data no Líbano, mantendo o compromisso de apoiar o país, segundo declaração institucional relatada pela UN News."
+        "Segundo a Al Jazeera English, o gabinete de Uganda aprovou um programa de reassentamento de 62 bilhões de xelins ugandeses para comunidades em áreas de risco de deslizamento no Monte Elgon, oferecendo 18 milhões de xelins por família.",
+        "Moradores afetados nos distritos de Bududa e Namisindwa afirmam que os valores compensatórios são insuficientes para a reconstrução de moradias e rejeitam a proposta governamental de transferir o controle de suas terras agrícolas para a Uganda Wildlife Authority (UWA).",
+        "O impasse em torno da exigência de ceder os direitos de propriedade da terra ao assinar os termos de consentimento do programa governamental foi levado ao debate no Parlamento ugandense."
       ],
       "status_checagem": "não verificado",
       "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
-      "enquadramentos_comparados": "A UN News adota enquadramento diplomático-institucional, enfatizando a continuidade do auxílio multilateral ao Líbano e omitindo condicionantes geopolíticos ou cronograma da saída.",
-      "citacao": "The United Nations will continue to support Lebanon",
-      "citacao_fonte_id": "N067",
-      "contexto_historico": "A Força Interina das Nações Unidas no Líbano opera desde 1978, criada para monitorar a retirada de tropas israelenses e auxiliar no restabelecimento da autoridade governamental no sul do país.",
-      "relacoes_de_trabalho": "O Líbano enfrenta prolongada crise econômica, caracterizada por desemprego elevado, informalidade e forte dependência de fluxos financeiros e ajuda internacional.",
-      "referencial": [],
-      "contradicao_principal": "A contradição entre o papel de mediação diplomática de missões multilaterais e os condicionantes socioeconômicos e geopolíticos estruturais que fragilizam a soberania libanesa.",
-      "analise_materialista": "Análise preliminar: O anúncio da futura saída da missão de manutenção da paz no Líbano aponta para a reconfiguração da presença da ONU na região. A atuação prolongada da força internacional atuou como mediação diplomática sem alterar a dependência econômica e a vulnerabilidade estrutural libanesa. A eventual retirada ocorre em contexto de crise socioeconômica, evidenciando os limites de intervenções multilaterais diante das contradições materiais e geopolíticas locais.",
-      "explicacoes_alternativas": "Abordagens liberais de relações internacionais interpretam a transição como ajuste operacional de mandatos pactuados no Conselho de Segurança da ONU.",
-      "hipoteses": [
-        "A reorganização da missão reflete redefinições orçamentárias de países doadores e mudanças de prioridade estratégica no sistema multilateral."
+      "enquadramentos_comparados": "A Al Jazeera English prioriza o enquadramento do conflito sob a ótica da resistência dos camponeses afetados, destacando a insuficiência das indenizações estatais e a ameaça aos meios de subsistência agrícola, enquanto registra a justificativa governamental de prevenção a deslizamentos de terra e a mediação no Parlamento.",
+      "citacao": "residents say the payments are insufficient and oppose government proposals",
+      "citacao_fonte_id": "N005",
+      "contexto_historico": "O Monte Elgon é uma região vulcânica na fronteira entre Uganda e Quênia com solo de alta fertilidade que historicamente sustenta comunidades camponesas. A declividade e as chuvas intensas provocam recorrentes deslizamentos. O Estado ugandense tem promovido programas de remoção populacional combinados com a expansão de áreas de conservação sob a Uganda Wildlife Authority, gerando atritos sobre direitos territoriais.",
+      "relacoes_de_trabalho": "A produção agrícola no Monte Elgon assenta-se no trabalho camponês familiar voltado ao cultivo de café e banana em pequenas parcelas. A remoção para áreas mais secas altera as condições materiais de produção, ameaçando transformar pequenos produtores agrícolas autônomos em trabalhadores desprovidos de terra.",
+      "referencial": [
+        {
+          "ficha_id": "T032",
+          "conceito": "Expropriação de terras e propriedade privada imposta",
+          "autor": "Ho Chi Minh",
+          "obra": "Relatório sobre as questões nacional e colonial (V Congresso da Internacional Comunista)",
+          "ano": 1924,
+          "secao": "Relatório",
+          "url": "https://www.marxists.org/reference/archive/ho-chi-minh/works/1924/07/08.htm",
+          "trecho": "abolished the right of collective ownership and replaced it by private ownership",
+          "idioma": "en",
+          "como_se_aplica": "O conceito auxilia a analisar como a transferência coercitiva do controle sobre terras agrícolas familiares para um órgão estatal altera os direitos camponeses de cultivo."
+        }
       ],
-      "limites_da_evidencia": "A concisão da nota da UN News não informa o cronograma, os motivos operacionais detalhados nem a posição formal do governo libanês.",
-      "confianca": "baixa",
+      "contradicao_principal": "A contradição entre a intervenção estatal de segurança civil diante de riscos ambientais e o imperativo camponês de preservação da posse da terra e dos meios de reprodução material.",
+      "analise_materialista": "A disputa no Monte Elgon ilustra como políticas governamentais de gestão de riscos de desastres podem atuar como vetores de reorganização fundiária. Sob a justificativa de proteção contra riscos geológicos, o plano de evacuação estabelece compensações financeiras que os produtores consideram incapazes de recompor seu patrimônio. A proposta de destinar as terras desocupadas à Uganda Wildlife Authority (UWA) aponta para uma reconfiguração da posse da terra em benefício da gestão estatal, em detrimento da agricultura familiar. A leitura materialista sugere que a separação dos camponeses de suas condições de produção (terras agrícolas férteis) pode intensificar a vulnerabilidade social dessas populações rurais.",
+      "explicacoes_alternativas": "A perspectiva governamental sustenta que o programa de remoção é uma medida de segurança pública indispensável para evitar perdas humanas por deslizamentos, visando recuperar a cobertura vegetal e impedir o repovoamento de encostas de risco.",
+      "hipoteses": [
+        "A transferência do solo desocupado à autoridade ambiental pode estar associada a projetos institucionais de conservação ou turismo ecológico."
+      ],
+      "limites_da_evidencia": "Falta de detalhamento oficial sobre a destinação jurídica definitiva e o regime futuro de uso das terras agrícolas a serem desocupadas.",
+      "confianca": "média",
       "revisao_notas": [
-        "Ajustado o resumo de checagem para explicitar a ausência de verificação web.",
-        "Mantida análise preliminar concisa adequada à brevidade do texto da fonte."
+        "Ajustada a redação para garantir atribuição explícita da narrativa principal à fonte Al Jazeera English.",
+        "Verificada a precisão do referencial teórico (Ho Chi Minh, Relatório sobre as questões nacional e colonial (V Congresso da Internacional Comunista)) e mantida a restrição de palavras na explicação aplicativa.",
+        "Mantido status não verificado ante a ausência de apuração independente de veículos concorrentes no conjunto de notícias."
       ],
       "fontes": [
         {
-          "id": "N067",
-          "nome": "UN News",
-          "campo": "Instituição multilateral (ONU)",
-          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
-          "titulo_original": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-          "publicado": "2026-12-30",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169088"
+          "id": "N005",
+          "nome": "Al Jazeera English",
+          "campo": "Mídia financiada pelo Estado (Catar)",
+          "perfil_editorial": "Rede de notícias financiada pelo governo do Catar; agenda editorial ligada à política externa do país.",
+          "titulo_original": "Uganda’s Mount Elgon families fight to keep their land",
+          "publicado": "2027-01-02",
+          "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss"
         }
       ],
       "cobertura": {
@@ -1248,27 +1074,92 @@
       "citacao_verificada": true,
       "dados": [
         {
-          "pais_iso3": "LBN",
-          "pais": "Lebanon",
-          "indicador": "SL.UEM.TOTL.ZS",
-          "nome_indicador": "Desemprego (% da força de trabalho, estimativa OIT)",
-          "valor": 10.985,
-          "ano": "2023",
+          "pais_iso3": "UGA",
+          "pais": "Uganda",
+          "indicador": "SL.EMP.VULN.ZS",
+          "nome_indicador": "Emprego vulnerável (% do emprego total, estimativa OIT)",
+          "valor": 74.3929848931282,
+          "ano": "2025",
           "fonte": "Banco Mundial (WDI)",
-          "por_que_importa": "Demonstra a taxa de desemprego e a fragilidade do mercado de trabalho libanês."
+          "por_que_importa": "Indica a elevada proporção de trabalho vulnerável no mercado de trabalho do país."
         }
       ],
       "numeros_nao_verificados": []
+    },
+    {
+      "regiao": "Oriente Médio",
+      "titulo": "Início do processo de retirada da força de paz da ONU no Líbano",
+      "paises_iso3": [
+        "LBN"
+      ],
+      "fontes_ids": [
+        "N060",
+        "N068"
+      ],
+      "fatos_verificaveis": [
+        "Segundo o serviço de notícias da ONU (UN News), as forças de manutenção da paz das Nações Unidas no Líbano iniciaram os procedimentos para a sua retirada do país.",
+        "A ONU declarou que continuará prestando apoio institucional ao Líbano após o encerramento da missão de manutenção da paz."
+      ],
+      "status_checagem": "não verificado",
+      "checagem_resumo": "A verificação independente na web não estava disponível nesta execução.",
+      "enquadramentos_comparados": "As notas institucionais da ONU adotam tom diplomático focado no compromisso contínuo da organização com a estabilidade do Líbano, sem explicitar os determinantes políticos ou geopolíticos da decisão.",
+      "citacao": "UN peacekeepers in Lebanon begin withdrawal",
+      "citacao_fonte_id": "N060",
+      "contexto_historico": "As forças de paz da ONU atuam no Líbano desde 1978, tendo o seu mandato sido redefinido pela Resolução 1701 do Conselho de Segurança após o conflito de 2006, com o objetivo de monitorar a cessação de hostilidades na fronteira sul com Israel.",
+      "relacoes_de_trabalho": "Evidências insuficientes nas matérias fornecidas para examinar impactos diretos sobre relações de trabalho.",
+      "referencial": [],
+      "contradicao_principal": "A contradição entre a busca de mediação diplomática multilateral e as pressões geopolíticas regionais que limitam a atuação de forças internacionais de paz.",
+      "analise_materialista": "Análise preliminar (evidência escassa): O anúncio da retirada das forças da ONU sugere uma alteração no arranjo de segurança internacional na fronteira libanesa. As missões de paz operam como mediações inseridas no equilíbrio de forças geoeconômico e militar regional. O encerramento da operação reflete repactuações diplomáticas no Conselho de Segurança ou modificações no cenário militar local, cujos desdobramentos materiais demandam acompanhamento com base em novos fatos.",
+      "explicacoes_alternativas": "A interpretação diplomática tradicional considera a retirada um desdobramento de revisões periódicas do mandato da missão por parte do Conselho de Segurança da ONU.",
+      "hipoteses": [
+        "A retirada pode estar vinculada a rearranjos diplomáticos regionais para a segurança da fronteira."
+      ],
+      "limites_da_evidencia": "Despachos institucionais extremamente breves, sem detalhamento sobre cronograma, razões operacionais ou resoluções pertinentes.",
+      "confianca": "baixa",
+      "revisao_notas": [
+        "Confirmada a aplicabilidade da regra de evidência escassa (análise sintética mantida abaixo de 80 palavras).",
+        "Atribuídas expressamente as afirmações factuais ao serviço institucional UN News.",
+        "Mantido o nível de confiança baixo devido à escassez de detalhes contextuais nas fontes fornecidas."
+      ],
+      "fontes": [
+        {
+          "id": "N060",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+          "publicado": "2026-12-31",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169098"
+        },
+        {
+          "id": "N068",
+          "nome": "UN News",
+          "campo": "Instituição multilateral (ONU)",
+          "perfil_editorial": "Serviço de notícias da ONU; reflete a posição institucional e os limites diplomáticos do sistema multilateral.",
+          "titulo_original": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+          "publicado": "2026-12-30",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169088"
+        }
+      ],
+      "cobertura": {
+        "fontes": 1,
+        "artigos": 2,
+        "campos": 1
+      },
+      "citacao_verificada": true,
+      "dados": [],
+      "numeros_nao_verificados": []
     }
   ],
-  "data": "2027-01-01",
-  "gerado_em": "2027-01-01T03:20:49+00:00",
+  "data": "2027-01-02",
+  "gerado_em": "2027-01-02T03:22:02+00:00",
   "modo": "completo",
   "modelos": [
+    "gemini-3.6-flash",
     "gemini-3.8-flash",
-    "gemini-3.6-flash"
+    "gemini-3.7-flash"
   ],
-  "modelo": "gemini-3.8-flash, gemini-3.6-flash",
+  "modelo": "gemini-3.6-flash, gemini-3.8-flash, gemini-3.7-flash",
   "fontes_consultadas": {
     "Brasil de Fato": "erro_http_404",
     "Peoples Dispatch": "desatualizado",
@@ -1282,9 +1173,9 @@
     "NPR World": "ok",
     "UN News": "ok"
   },
-  "total_noticias_coletadas": 70,
-  "textos_integrais_lidos": 26,
+  "total_noticias_coletadas": 68,
+  "textos_integrais_lidos": 22,
   "fatos_verificados_na_web": 0,
-  "duracao_minutos": 32.3,
+  "duracao_minutos": 38.7,
   "aviso_metodologico": "Referencial teórico declarado: marxismo-leninismo-maoísmo (Marx, Engels, Lenin, Mao Tsé-Tung e Ho Chi Minh). Os trechos citados são curtos e conferidos nas páginas do Marxists Internet Archive; os conceitos são ferramentas de leitura, não provas. Análise gerada por IA a partir de notícias de fontes com perfis editoriais distintos. Números vêm do Banco Mundial (preenchidos pelo código, não pelo modelo). Links e citações são conferidos automaticamente. A verificação na web é uma checagem auxiliar. O contexto histórico vem do conhecimento geral do modelo e deve ser conferido. A análise materialista é uma interpretação, não um fato."
 }
